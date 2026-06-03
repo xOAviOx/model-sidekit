@@ -9,6 +9,10 @@ Run `python3 run.py` to browse projects, then `python3 run.py PROJECT` for comma
 Pass one JSON value as the last argument or pipe JSON into standard input.
 Each guide includes runnable examples. Array indices start at zero unless indicated.
 
+```sh
+python3 run.py vectors dot '[[1,0],[0,1]]'
+```
+
 Run all tests with `python3 -m unittest discover -s tests`.
 These utilities are for small, well-formed inputs. Check the guides for units and conventions.
 
@@ -22,3 +26,4 @@ when the commits were created.
 
 | Project | Purpose |
 | --- | --- |
+| [vectors](guides/vectors.md) | Compare embedding vectors |
