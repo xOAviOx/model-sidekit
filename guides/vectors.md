@@ -13,3 +13,15 @@ python3 run.py vectors dot '[[1,0],[0,1]]'
 ```json
 0
 ```
+
+## `distance`
+
+Measure Euclidean distance.
+
+```sh
+python3 run.py vectors distance '[[1,0],[0,1]]'
+```
+
+```json
+1.4142135623730951
+```
