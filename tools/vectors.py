@@ -11,3 +11,8 @@ def dot(pair):
 def distance(pair):
     """Measure Euclidean distance."""
     return math.dist(*pair)
+
+
+def cosine(pair):
+    """Compare directions of nonzero vectors."""
+    return dot(pair) / (math.hypot(*pair[0]) * math.hypot(*pair[1]))
