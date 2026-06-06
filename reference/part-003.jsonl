@@ -21,3 +21,4 @@
 {"index": "U+0154", "entries": [{"character": "\u0154", "name": "LATIN CAPITAL LETTER R WITH ACUTE", "nfd": "R\u0301", "nfc": "\u0154", "utf8_bytes": [2, 3]}]}
 {"index": "U+0155", "entries": [{"character": "\u0155", "name": "LATIN SMALL LETTER R WITH ACUTE", "nfd": "r\u0301", "nfc": "\u0155", "utf8_bytes": [2, 3]}]}
 {"index": "U+0156", "entries": [{"character": "\u0156", "name": "LATIN CAPITAL LETTER R WITH CEDILLA", "nfd": "R\u0327", "nfc": "\u0156", "utf8_bytes": [2, 3]}]}
+{"index": "U+0157", "entries": [{"character": "\u0157", "name": "LATIN SMALL LETTER R WITH CEDILLA", "nfd": "r\u0327", "nfc": "\u0157", "utf8_bytes": [2, 3]}]}
