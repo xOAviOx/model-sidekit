@@ -23,3 +23,4 @@
 {"index": "U+00DA", "entries": [{"character": "\u00da", "name": "LATIN CAPITAL LETTER U WITH ACUTE", "nfd": "U\u0301", "nfc": "\u00da", "utf8_bytes": [2, 3]}]}
 {"index": "U+00DB", "entries": [{"character": "\u00db", "name": "LATIN CAPITAL LETTER U WITH CIRCUMFLEX", "nfd": "U\u0302", "nfc": "\u00db", "utf8_bytes": [2, 3]}]}
 {"index": "U+00DC", "entries": [{"character": "\u00dc", "name": "LATIN CAPITAL LETTER U WITH DIAERESIS", "nfd": "U\u0308", "nfc": "\u00dc", "utf8_bytes": [2, 3]}]}
+{"index": "U+00DD", "entries": [{"character": "\u00dd", "name": "LATIN CAPITAL LETTER Y WITH ACUTE", "nfd": "Y\u0301", "nfc": "\u00dd", "utf8_bytes": [2, 3]}]}
