@@ -10,3 +10,4 @@
 {"index": "U+0144", "entries": [{"character": "\u0144", "name": "LATIN SMALL LETTER N WITH ACUTE", "nfd": "n\u0301", "nfc": "\u0144", "utf8_bytes": [2, 3]}]}
 {"index": "U+0145", "entries": [{"character": "\u0145", "name": "LATIN CAPITAL LETTER N WITH CEDILLA", "nfd": "N\u0327", "nfc": "\u0145", "utf8_bytes": [2, 3]}]}
 {"index": "U+0146", "entries": [{"character": "\u0146", "name": "LATIN SMALL LETTER N WITH CEDILLA", "nfd": "n\u0327", "nfc": "\u0146", "utf8_bytes": [2, 3]}]}
+{"index": "U+0147", "entries": [{"character": "\u0147", "name": "LATIN CAPITAL LETTER N WITH CARON", "nfd": "N\u030c", "nfc": "\u0147", "utf8_bytes": [2, 3]}]}
