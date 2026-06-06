@@ -88,3 +88,4 @@
 {"code": 93543, "members": ["\ud81b\udd68", "\ud81b\udd69", "\ud81b\udd6a"], "name": "KIRAT RAI VOWEL SIGN E", "combining_class": 0}
 {"code": 119141, "members": ["\ud834\udd5e", "\ud834\udd5f", "\ud834\udd60", "\ud834\udd61", "\ud834\udd62", "\ud834\udd63", "\ud834\udd64", "\ud834\uddbb", "\ud834\uddbc", "\ud834\uddbd", "\ud834\uddbe", "\ud834\uddbf", "\ud834\uddc0"], "name": "MUSICAL SYMBOL COMBINING STEM", "combining_class": 216}
 {"code": 119150, "members": ["\ud834\udd60", "\ud834\uddbd", "\ud834\uddbe"], "name": "MUSICAL SYMBOL COMBINING FLAG-1", "combining_class": 216}
+{"code": 119151, "members": ["\ud834\udd61", "\ud834\uddbf", "\ud834\uddc0"], "name": "MUSICAL SYMBOL COMBINING FLAG-2", "combining_class": 216}
