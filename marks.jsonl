@@ -21,3 +21,4 @@
 {"code": 806, "members": ["\u0218", "\u0219", "\u021a", "\u021b"], "name": "COMBINING COMMA BELOW", "combining_class": 220}
 {"code": 807, "members": ["\u00c7", "\u00e7", "\u0122", "\u0123", "\u0136", "\u0137", "\u013b", "\u013c", "\u0145", "\u0146", "\u0156", "\u0157", "\u015e", "\u015f", "\u0162", "\u0163", "\u0228", "\u0229", "\u1e08", "\u1e09", "\u1e10", "\u1e11", "\u1e1c", "\u1e1d", "\u1e28", "\u1e29"], "name": "COMBINING CEDILLA", "combining_class": 202}
 {"code": 808, "members": ["\u0104", "\u0105", "\u0118", "\u0119", "\u012e", "\u012f", "\u0172", "\u0173", "\u01ea", "\u01eb", "\u01ec", "\u01ed"], "name": "COMBINING OGONEK", "combining_class": 202}
+{"code": 813, "members": ["\u1e12", "\u1e13", "\u1e18", "\u1e19", "\u1e3c", "\u1e3d", "\u1e4a", "\u1e4b", "\u1e70", "\u1e71", "\u1e76", "\u1e77"], "name": "COMBINING CIRCUMFLEX ACCENT BELOW", "combining_class": 220}
