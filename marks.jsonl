@@ -53,3 +53,4 @@
 {"code": 3158, "members": ["\u0c48"], "name": "TELUGU AI LENGTH MARK", "combining_class": 91}
 {"code": 3266, "members": ["\u0cca", "\u0ccb"], "name": "KANNADA VOWEL SIGN UU", "combining_class": 0}
 {"code": 3285, "members": ["\u0cc0", "\u0cc7", "\u0ccb"], "name": "KANNADA LENGTH MARK", "combining_class": 0}
+{"code": 3286, "members": ["\u0cc8"], "name": "KANNADA AI LENGTH MARK", "combining_class": 0}
