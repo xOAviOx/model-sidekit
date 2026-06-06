@@ -33,3 +33,4 @@
 {"code": 1464, "members": ["\ufb2f"], "name": "HEBREW POINT QAMATS", "combining_class": 18}
 {"code": 1465, "members": ["\ufb4b"], "name": "HEBREW POINT HOLAM", "combining_class": 19}
 {"code": 1468, "members": ["\ufb2c", "\ufb2d", "\ufb30", "\ufb31", "\ufb32", "\ufb33", "\ufb34", "\ufb35", "\ufb36", "\ufb38", "\ufb39", "\ufb3a", "\ufb3b", "\ufb3c", "\ufb3e", "\ufb40", "\ufb41", "\ufb43", "\ufb44", "\ufb46", "\ufb47", "\ufb48", "\ufb49", "\ufb4a"], "name": "HEBREW POINT DAGESH OR MAPIQ", "combining_class": 21}
+{"code": 1471, "members": ["\ufb4c", "\ufb4d", "\ufb4e"], "name": "HEBREW POINT RAFE", "combining_class": 23}
