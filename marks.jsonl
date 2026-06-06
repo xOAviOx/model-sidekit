@@ -59,3 +59,4 @@
 {"code": 3530, "members": ["\u0dda", "\u0ddd"], "name": "SINHALA SIGN AL-LAKUNA", "combining_class": 9}
 {"code": 3535, "members": ["\u0ddc", "\u0ddd"], "name": "SINHALA VOWEL SIGN AELA-PILLA", "combining_class": 0}
 {"code": 3551, "members": ["\u0dde"], "name": "SINHALA VOWEL SIGN GAYANUKITTA", "combining_class": 0}
+{"code": 3954, "members": ["\u0f73"], "name": "TIBETAN VOWEL SIGN I", "combining_class": 130}
