@@ -11,3 +11,4 @@
 {"index": "U+00CB", "entries": [{"character": "\u00cb", "name": "LATIN CAPITAL LETTER E WITH DIAERESIS", "nfd": "E\u0308", "nfc": "\u00cb", "utf8_bytes": [2, 3]}]}
 {"index": "U+00CC", "entries": [{"character": "\u00cc", "name": "LATIN CAPITAL LETTER I WITH GRAVE", "nfd": "I\u0300", "nfc": "\u00cc", "utf8_bytes": [2, 3]}]}
 {"index": "U+00CD", "entries": [{"character": "\u00cd", "name": "LATIN CAPITAL LETTER I WITH ACUTE", "nfd": "I\u0301", "nfc": "\u00cd", "utf8_bytes": [2, 3]}]}
+{"index": "U+00CE", "entries": [{"character": "\u00ce", "name": "LATIN CAPITAL LETTER I WITH CIRCUMFLEX", "nfd": "I\u0302", "nfc": "\u00ce", "utf8_bytes": [2, 3]}]}
