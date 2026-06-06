@@ -15,3 +15,9 @@ class TestVectors(unittest.TestCase):
     def test_cosine(self):
         result = vectors.cosine([[1, 2], [3, 4]])
         self.assertAlmostEqual(result, 0.9838699100999074)
+
+    def test_unit(self):
+        result = vectors.unit([3, 4])
+        self.assertEqual(len(result), 2)
+        for value, target in zip(result, [0.6, 0.8], strict=True):
+            self.assertAlmostEqual(value, target)
