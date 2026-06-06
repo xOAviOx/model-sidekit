@@ -6,3 +6,4 @@
 {"index": "U+013C", "entries": [{"character": "\u013c", "name": "LATIN SMALL LETTER L WITH CEDILLA", "nfd": "l\u0327", "nfc": "\u013c", "utf8_bytes": [2, 3]}]}
 {"index": "U+013D", "entries": [{"character": "\u013d", "name": "LATIN CAPITAL LETTER L WITH CARON", "nfd": "L\u030c", "nfc": "\u013d", "utf8_bytes": [2, 3]}]}
 {"index": "U+013E", "entries": [{"character": "\u013e", "name": "LATIN SMALL LETTER L WITH CARON", "nfd": "l\u030c", "nfc": "\u013e", "utf8_bytes": [2, 3]}]}
+{"index": "U+0143", "entries": [{"character": "\u0143", "name": "LATIN CAPITAL LETTER N WITH ACUTE", "nfd": "N\u0301", "nfc": "\u0143", "utf8_bytes": [2, 3]}]}
