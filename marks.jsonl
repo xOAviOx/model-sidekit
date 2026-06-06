@@ -41,3 +41,4 @@
 {"code": 1621, "members": ["\u0625"], "name": "ARABIC HAMZA BELOW", "combining_class": 220}
 {"code": 2364, "members": ["\u0929", "\u0931", "\u0934", "\u0958", "\u0959", "\u095a", "\u095b", "\u095c", "\u095d", "\u095e", "\u095f"], "name": "DEVANAGARI SIGN NUKTA", "combining_class": 7}
 {"code": 2492, "members": ["\u09dc", "\u09dd", "\u09df"], "name": "BENGALI SIGN NUKTA", "combining_class": 7}
+{"code": 2494, "members": ["\u09cb"], "name": "BENGALI VOWEL SIGN AA", "combining_class": 0}
