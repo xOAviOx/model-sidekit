@@ -29,3 +29,4 @@
 {"index": "U+00E2", "entries": [{"character": "\u00e2", "name": "LATIN SMALL LETTER A WITH CIRCUMFLEX", "nfd": "a\u0302", "nfc": "\u00e2", "utf8_bytes": [2, 3]}]}
 {"index": "U+00E3", "entries": [{"character": "\u00e3", "name": "LATIN SMALL LETTER A WITH TILDE", "nfd": "a\u0303", "nfc": "\u00e3", "utf8_bytes": [2, 3]}]}
 {"index": "U+00E4", "entries": [{"character": "\u00e4", "name": "LATIN SMALL LETTER A WITH DIAERESIS", "nfd": "a\u0308", "nfc": "\u00e4", "utf8_bytes": [2, 3]}]}
+{"index": "U+00E5", "entries": [{"character": "\u00e5", "name": "LATIN SMALL LETTER A WITH RING ABOVE", "nfd": "a\u030a", "nfc": "\u00e5", "utf8_bytes": [2, 3]}]}
