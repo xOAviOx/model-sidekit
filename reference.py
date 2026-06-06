@@ -33,6 +33,23 @@ def find(query):
             yield row
 
 
+def related(query):
+    """Find probes containing this code point after the first NFD position."""
+    if query.upper().startswith("U+"):
+        code = int(query.partition("+")[2], 16)
+    elif len(query) == 1:
+        code = ord(query)
+    else:
+        raise ValueError("Expected one character or a U+ code point")
+    with (SOURCE.parent / "marks.jsonl").open(encoding="utf-8") as stream:
+        for line in stream:
+            row = json.loads(line)
+            if row["code"] == code:
+                ids = set(row["members"])
+                yield from (r for r in records() if r["character"] in ids)
+                return
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
@@ -41,11 +58,17 @@ def main():
     parser.add_argument(
         "--limit", type=int, default=10, help="Maximum results (default 10)"
     )
+    parser.add_argument(
+        "--mark",
+        action="store_true",
+        help="Find probes containing this code point after the first NFD position",
+    )
     args = parser.parse_args()
     if args.limit < 1:
         parser.error("Expected a positive limit")
     try:
-        result = list(find(" ".join(args.query)))
+        lookup = related if args.mark else find
+        result = list(lookup(" ".join(args.query)))
     except ValueError as error:
         parser.error(str(error))
     print(
