@@ -70,3 +70,4 @@
 {"code": 12442, "members": ["\u3071", "\u3074", "\u3077", "\u307a", "\u307d", "\u30d1", "\u30d4", "\u30d7", "\u30da", "\u30dd"], "name": "COMBINING KATAKANA-HIRAGANA SEMI-VOICED SOUND MARK", "combining_class": 8}
 {"code": 69818, "members": ["\ud804\udc9a", "\ud804\udc9c", "\ud804\udcab"], "name": "KAITHI SIGN NUKTA", "combining_class": 7}
 {"code": 69927, "members": ["\ud804\udd2e", "\ud804\udd2f"], "name": "CHAKMA VOWEL SIGN A", "combining_class": 0}
+{"code": 70462, "members": ["\ud804\udf4b"], "name": "GRANTHA VOWEL SIGN AA", "combining_class": 0}
