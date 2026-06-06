@@ -25,3 +25,4 @@
 {"index": "U+0117", "entries": [{"character": "\u0117", "name": "LATIN SMALL LETTER E WITH DOT ABOVE", "nfd": "e\u0307", "nfc": "\u0117", "utf8_bytes": [2, 3]}]}
 {"index": "U+0118", "entries": [{"character": "\u0118", "name": "LATIN CAPITAL LETTER E WITH OGONEK", "nfd": "E\u0328", "nfc": "\u0118", "utf8_bytes": [2, 3]}]}
 {"index": "U+0119", "entries": [{"character": "\u0119", "name": "LATIN SMALL LETTER E WITH OGONEK", "nfd": "e\u0328", "nfc": "\u0119", "utf8_bytes": [2, 3]}]}
+{"index": "U+011A", "entries": [{"character": "\u011a", "name": "LATIN CAPITAL LETTER E WITH CARON", "nfd": "E\u030c", "nfc": "\u011a", "utf8_bytes": [2, 3]}]}
