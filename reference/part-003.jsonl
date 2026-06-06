@@ -18,3 +18,4 @@
 {"index": "U+014F", "entries": [{"character": "\u014f", "name": "LATIN SMALL LETTER O WITH BREVE", "nfd": "o\u0306", "nfc": "\u014f", "utf8_bytes": [2, 3]}]}
 {"index": "U+0150", "entries": [{"character": "\u0150", "name": "LATIN CAPITAL LETTER O WITH DOUBLE ACUTE", "nfd": "O\u030b", "nfc": "\u0150", "utf8_bytes": [2, 3]}]}
 {"index": "U+0151", "entries": [{"character": "\u0151", "name": "LATIN SMALL LETTER O WITH DOUBLE ACUTE", "nfd": "o\u030b", "nfc": "\u0151", "utf8_bytes": [2, 3]}]}
+{"index": "U+0154", "entries": [{"character": "\u0154", "name": "LATIN CAPITAL LETTER R WITH ACUTE", "nfd": "R\u0301", "nfc": "\u0154", "utf8_bytes": [2, 3]}]}
