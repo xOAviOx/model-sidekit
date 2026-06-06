@@ -23,3 +23,4 @@
 {"code": 808, "members": ["\u0104", "\u0105", "\u0118", "\u0119", "\u012e", "\u012f", "\u0172", "\u0173", "\u01ea", "\u01eb", "\u01ec", "\u01ed"], "name": "COMBINING OGONEK", "combining_class": 202}
 {"code": 813, "members": ["\u1e12", "\u1e13", "\u1e18", "\u1e19", "\u1e3c", "\u1e3d", "\u1e4a", "\u1e4b", "\u1e70", "\u1e71", "\u1e76", "\u1e77"], "name": "COMBINING CIRCUMFLEX ACCENT BELOW", "combining_class": 220}
 {"code": 814, "members": ["\u1e2a", "\u1e2b"], "name": "COMBINING BREVE BELOW", "combining_class": 220}
+{"code": 816, "members": ["\u1e1a", "\u1e1b", "\u1e2c", "\u1e2d", "\u1e74", "\u1e75"], "name": "COMBINING TILDE BELOW", "combining_class": 220}
