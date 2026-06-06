@@ -64,3 +64,4 @@
 {"code": 3968, "members": ["\u0f76", "\u0f78", "\u0f81"], "name": "TIBETAN VOWEL SIGN REVERSED I", "combining_class": 130}
 {"code": 4021, "members": ["\u0f69", "\u0fb9"], "name": "TIBETAN SUBJOINED LETTER SSA", "combining_class": 0}
 {"code": 4023, "members": ["\u0f43", "\u0f4d", "\u0f52", "\u0f57", "\u0f5c", "\u0f93", "\u0f9d", "\u0fa2", "\u0fa7", "\u0fac"], "name": "TIBETAN SUBJOINED LETTER HA", "combining_class": 0}
+{"code": 4142, "members": ["\u1026"], "name": "MYANMAR VOWEL SIGN II", "combining_class": 0}
