@@ -57,6 +57,13 @@ spread across earlier calendar dates for the profile graph. These dates
 do not represent separate work sessions. The committer timestamps record
 the actual import date.
 
+### Reverse lookup by component
+
+Run `python3 reference.py --mark U+0301` to find probes with a combining
+acute accent. Supply a literal character or a U+ code point. The index
+covers every character after the first in the decomposed sequence,
+including components with a canonical combining class of zero.
+
 ## History
 
 This collection was generated with Codex on December 17, 2026. Earlier Git author
