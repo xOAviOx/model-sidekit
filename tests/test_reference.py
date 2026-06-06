@@ -1,7 +1,7 @@
 import unicodedata
 import unittest
 
-from reference import find, records
+from reference import find, records, related
 
 
 class ReferenceTests(unittest.TestCase):
@@ -24,3 +24,9 @@ class ReferenceTests(unittest.TestCase):
         self.assertEqual(by_point, list(find("e\u0301")))
         self.assertEqual(by_point[0]["character"], "é")
         self.assertIn(by_point[0], list(find("latin small acute")))
+
+    def test_acute(self):
+        rows = list(related("U+0301"))
+        self.assertEqual(rows, list(related("́")))
+        self.assertIn("é", [r["character"] for r in rows])
+        self.assertTrue(all("\u0301" in r["nfd"][1:] for r in rows))
