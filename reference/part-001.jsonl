@@ -39,3 +39,4 @@
 {"index": "U+00ED", "entries": [{"character": "\u00ed", "name": "LATIN SMALL LETTER I WITH ACUTE", "nfd": "i\u0301", "nfc": "\u00ed", "utf8_bytes": [2, 3]}]}
 {"index": "U+00EE", "entries": [{"character": "\u00ee", "name": "LATIN SMALL LETTER I WITH CIRCUMFLEX", "nfd": "i\u0302", "nfc": "\u00ee", "utf8_bytes": [2, 3]}]}
 {"index": "U+00EF", "entries": [{"character": "\u00ef", "name": "LATIN SMALL LETTER I WITH DIAERESIS", "nfd": "i\u0308", "nfc": "\u00ef", "utf8_bytes": [2, 3]}]}
+{"index": "U+00F1", "entries": [{"character": "\u00f1", "name": "LATIN SMALL LETTER N WITH TILDE", "nfd": "n\u0303", "nfc": "\u00f1", "utf8_bytes": [2, 3]}]}
