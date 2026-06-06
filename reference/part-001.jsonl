@@ -26,3 +26,4 @@
 {"index": "U+00DD", "entries": [{"character": "\u00dd", "name": "LATIN CAPITAL LETTER Y WITH ACUTE", "nfd": "Y\u0301", "nfc": "\u00dd", "utf8_bytes": [2, 3]}]}
 {"index": "U+00E0", "entries": [{"character": "\u00e0", "name": "LATIN SMALL LETTER A WITH GRAVE", "nfd": "a\u0300", "nfc": "\u00e0", "utf8_bytes": [2, 3]}]}
 {"index": "U+00E1", "entries": [{"character": "\u00e1", "name": "LATIN SMALL LETTER A WITH ACUTE", "nfd": "a\u0301", "nfc": "\u00e1", "utf8_bytes": [2, 3]}]}
+{"index": "U+00E2", "entries": [{"character": "\u00e2", "name": "LATIN SMALL LETTER A WITH CIRCUMFLEX", "nfd": "a\u0302", "nfc": "\u00e2", "utf8_bytes": [2, 3]}]}
