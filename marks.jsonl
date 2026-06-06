@@ -24,3 +24,4 @@
 {"code": 813, "members": ["\u1e12", "\u1e13", "\u1e18", "\u1e19", "\u1e3c", "\u1e3d", "\u1e4a", "\u1e4b", "\u1e70", "\u1e71", "\u1e76", "\u1e77"], "name": "COMBINING CIRCUMFLEX ACCENT BELOW", "combining_class": 220}
 {"code": 814, "members": ["\u1e2a", "\u1e2b"], "name": "COMBINING BREVE BELOW", "combining_class": 220}
 {"code": 816, "members": ["\u1e1a", "\u1e1b", "\u1e2c", "\u1e2d", "\u1e74", "\u1e75"], "name": "COMBINING TILDE BELOW", "combining_class": 220}
+{"code": 817, "members": ["\u1e06", "\u1e07", "\u1e0e", "\u1e0f", "\u1e34", "\u1e35", "\u1e3a", "\u1e3b", "\u1e48", "\u1e49", "\u1e5e", "\u1e5f", "\u1e6e", "\u1e6f", "\u1e94", "\u1e95", "\u1e96"], "name": "COMBINING MACRON BELOW", "combining_class": 220}
