@@ -23,3 +23,4 @@
 {"index": "U+0115", "entries": [{"character": "\u0115", "name": "LATIN SMALL LETTER E WITH BREVE", "nfd": "e\u0306", "nfc": "\u0115", "utf8_bytes": [2, 3]}]}
 {"index": "U+0116", "entries": [{"character": "\u0116", "name": "LATIN CAPITAL LETTER E WITH DOT ABOVE", "nfd": "E\u0307", "nfc": "\u0116", "utf8_bytes": [2, 3]}]}
 {"index": "U+0117", "entries": [{"character": "\u0117", "name": "LATIN SMALL LETTER E WITH DOT ABOVE", "nfd": "e\u0307", "nfc": "\u0117", "utf8_bytes": [2, 3]}]}
+{"index": "U+0118", "entries": [{"character": "\u0118", "name": "LATIN CAPITAL LETTER E WITH OGONEK", "nfd": "E\u0328", "nfc": "\u0118", "utf8_bytes": [2, 3]}]}
