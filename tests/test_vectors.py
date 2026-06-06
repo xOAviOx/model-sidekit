@@ -25,3 +25,7 @@ class TestVectors(unittest.TestCase):
     def test_l1(self):
         result = vectors.l1([3, 4])
         self.assertEqual(result, 7)
+
+    def test_peak(self):
+        result = vectors.peak([3, 4])
+        self.assertEqual(result, 1)
