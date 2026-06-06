@@ -5,3 +5,4 @@
 {"index": "U+00C4", "entries": [{"character": "\u00c4", "name": "LATIN CAPITAL LETTER A WITH DIAERESIS", "nfd": "A\u0308", "nfc": "\u00c4", "utf8_bytes": [2, 3]}]}
 {"index": "U+00C5", "entries": [{"character": "\u00c5", "name": "LATIN CAPITAL LETTER A WITH RING ABOVE", "nfd": "A\u030a", "nfc": "\u00c5", "utf8_bytes": [2, 3]}]}
 {"index": "U+00C7", "entries": [{"character": "\u00c7", "name": "LATIN CAPITAL LETTER C WITH CEDILLA", "nfd": "C\u0327", "nfc": "\u00c7", "utf8_bytes": [2, 3]}]}
+{"index": "U+00C8", "entries": [{"character": "\u00c8", "name": "LATIN CAPITAL LETTER E WITH GRAVE", "nfd": "E\u0300", "nfc": "\u00c8", "utf8_bytes": [2, 3]}]}
