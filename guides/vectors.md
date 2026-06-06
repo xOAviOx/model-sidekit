@@ -49,3 +49,15 @@ python3 run.py vectors unit '[6,8]'
 ```json
 [0.6, 0.8]
 ```
+
+## `l1`
+
+Measure total absolute magnitude.
+
+```sh
+python3 run.py vectors l1 '[6,8]'
+```
+
+```json
+14
+```
