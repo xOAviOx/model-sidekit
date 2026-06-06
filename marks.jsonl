@@ -74,3 +74,4 @@
 {"code": 70487, "members": ["\ud804\udf4c"], "name": "GRANTHA AU LENGTH MARK", "combining_class": 0}
 {"code": 70584, "members": ["\ud804\udfc7"], "name": "TULU-TIGALARI VOWEL SIGN AA", "combining_class": 0}
 {"code": 70587, "members": ["\ud804\udf85"], "name": "TULU-TIGALARI VOWEL SIGN U", "combining_class": 0}
+{"code": 70594, "members": ["\ud804\udf8e", "\ud804\udfc5"], "name": "TULU-TIGALARI VOWEL SIGN EE", "combining_class": 0}
