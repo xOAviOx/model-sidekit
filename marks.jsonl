@@ -19,3 +19,4 @@
 {"code": 804, "members": ["\u1e72", "\u1e73"], "name": "COMBINING DIAERESIS BELOW", "combining_class": 220}
 {"code": 805, "members": ["\u1e00", "\u1e01"], "name": "COMBINING RING BELOW", "combining_class": 220}
 {"code": 806, "members": ["\u0218", "\u0219", "\u021a", "\u021b"], "name": "COMBINING COMMA BELOW", "combining_class": 220}
+{"code": 807, "members": ["\u00c7", "\u00e7", "\u0122", "\u0123", "\u0136", "\u0137", "\u013b", "\u013c", "\u0145", "\u0146", "\u0156", "\u0157", "\u015e", "\u015f", "\u0162", "\u0163", "\u0228", "\u0229", "\u1e08", "\u1e09", "\u1e10", "\u1e11", "\u1e1c", "\u1e1d", "\u1e28", "\u1e29"], "name": "COMBINING CEDILLA", "combining_class": 202}
