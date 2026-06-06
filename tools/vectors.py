@@ -26,3 +26,8 @@ def unit(vector):
 def l1(vector):
     """Measure total absolute magnitude."""
     return sum(map(abs, vector))
+
+
+def peak(vector):
+    """Locate the largest absolute component."""
+    return max(range(len(vector)), key=lambda i: abs(vector[i]))
