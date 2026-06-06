@@ -36,3 +36,4 @@
 {"code": 1471, "members": ["\ufb4c", "\ufb4d", "\ufb4e"], "name": "HEBREW POINT RAFE", "combining_class": 23}
 {"code": 1473, "members": ["\ufb2a", "\ufb2c"], "name": "HEBREW POINT SHIN DOT", "combining_class": 24}
 {"code": 1474, "members": ["\ufb2b", "\ufb2d"], "name": "HEBREW POINT SIN DOT", "combining_class": 25}
+{"code": 1619, "members": ["\u0622"], "name": "ARABIC MADDAH ABOVE", "combining_class": 230}
