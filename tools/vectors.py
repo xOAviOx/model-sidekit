@@ -16,3 +16,8 @@ def distance(pair):
 def cosine(pair):
     """Compare directions of nonzero vectors."""
     return dot(pair) / (math.hypot(*pair[0]) * math.hypot(*pair[1]))
+
+
+def unit(vector):
+    """Scale a vector to unit length."""
+    return [x / math.hypot(*vector) for x in vector]
