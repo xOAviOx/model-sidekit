@@ -33,3 +33,4 @@
 {"index": "U+0160", "entries": [{"character": "\u0160", "name": "LATIN CAPITAL LETTER S WITH CARON", "nfd": "S\u030c", "nfc": "\u0160", "utf8_bytes": [2, 3]}]}
 {"index": "U+0161", "entries": [{"character": "\u0161", "name": "LATIN SMALL LETTER S WITH CARON", "nfd": "s\u030c", "nfc": "\u0161", "utf8_bytes": [2, 3]}]}
 {"index": "U+0162", "entries": [{"character": "\u0162", "name": "LATIN CAPITAL LETTER T WITH CEDILLA", "nfd": "T\u0327", "nfc": "\u0162", "utf8_bytes": [2, 3]}]}
+{"index": "U+0163", "entries": [{"character": "\u0163", "name": "LATIN SMALL LETTER T WITH CEDILLA", "nfd": "t\u0327", "nfc": "\u0163", "utf8_bytes": [2, 3]}]}
