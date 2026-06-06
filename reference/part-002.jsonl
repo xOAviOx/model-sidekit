@@ -5,3 +5,4 @@
 {"index": "U+0101", "entries": [{"character": "\u0101", "name": "LATIN SMALL LETTER A WITH MACRON", "nfd": "a\u0304", "nfc": "\u0101", "utf8_bytes": [2, 3]}]}
 {"index": "U+0102", "entries": [{"character": "\u0102", "name": "LATIN CAPITAL LETTER A WITH BREVE", "nfd": "A\u0306", "nfc": "\u0102", "utf8_bytes": [2, 3]}]}
 {"index": "U+0103", "entries": [{"character": "\u0103", "name": "LATIN SMALL LETTER A WITH BREVE", "nfd": "a\u0306", "nfc": "\u0103", "utf8_bytes": [2, 3]}]}
+{"index": "U+0104", "entries": [{"character": "\u0104", "name": "LATIN CAPITAL LETTER A WITH OGONEK", "nfd": "A\u0328", "nfc": "\u0104", "utf8_bytes": [2, 3]}]}
