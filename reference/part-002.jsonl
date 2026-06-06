@@ -46,3 +46,4 @@
 {"index": "U+012E", "entries": [{"character": "\u012e", "name": "LATIN CAPITAL LETTER I WITH OGONEK", "nfd": "I\u0328", "nfc": "\u012e", "utf8_bytes": [2, 3]}]}
 {"index": "U+012F", "entries": [{"character": "\u012f", "name": "LATIN SMALL LETTER I WITH OGONEK", "nfd": "i\u0328", "nfc": "\u012f", "utf8_bytes": [2, 3]}]}
 {"index": "U+0130", "entries": [{"character": "\u0130", "name": "LATIN CAPITAL LETTER I WITH DOT ABOVE", "nfd": "I\u0307", "nfc": "\u0130", "utf8_bytes": [2, 3]}]}
+{"index": "U+0134", "entries": [{"character": "\u0134", "name": "LATIN CAPITAL LETTER J WITH CIRCUMFLEX", "nfd": "J\u0302", "nfc": "\u0134", "utf8_bytes": [2, 3]}]}
