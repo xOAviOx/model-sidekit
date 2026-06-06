@@ -33,3 +33,4 @@
 {"index": "U+011F", "entries": [{"character": "\u011f", "name": "LATIN SMALL LETTER G WITH BREVE", "nfd": "g\u0306", "nfc": "\u011f", "utf8_bytes": [2, 3]}]}
 {"index": "U+0120", "entries": [{"character": "\u0120", "name": "LATIN CAPITAL LETTER G WITH DOT ABOVE", "nfd": "G\u0307", "nfc": "\u0120", "utf8_bytes": [2, 3]}]}
 {"index": "U+0121", "entries": [{"character": "\u0121", "name": "LATIN SMALL LETTER G WITH DOT ABOVE", "nfd": "g\u0307", "nfc": "\u0121", "utf8_bytes": [2, 3]}]}
+{"index": "U+0122", "entries": [{"character": "\u0122", "name": "LATIN CAPITAL LETTER G WITH CEDILLA", "nfd": "G\u0327", "nfc": "\u0122", "utf8_bytes": [2, 3]}]}
