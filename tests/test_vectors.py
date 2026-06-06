@@ -21,3 +21,7 @@ class TestVectors(unittest.TestCase):
         self.assertEqual(len(result), 2)
         for value, target in zip(result, [0.6, 0.8], strict=True):
             self.assertAlmostEqual(value, target)
+
+    def test_l1(self):
+        result = vectors.l1([3, 4])
+        self.assertEqual(result, 7)
