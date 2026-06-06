@@ -43,3 +43,4 @@
 {"code": 2492, "members": ["\u09dc", "\u09dd", "\u09df"], "name": "BENGALI SIGN NUKTA", "combining_class": 7}
 {"code": 2494, "members": ["\u09cb"], "name": "BENGALI VOWEL SIGN AA", "combining_class": 0}
 {"code": 2519, "members": ["\u09cc"], "name": "BENGALI AU LENGTH MARK", "combining_class": 0}
+{"code": 2620, "members": ["\u0a33", "\u0a36", "\u0a59", "\u0a5a", "\u0a5b", "\u0a5e"], "name": "GURMUKHI SIGN NUKTA", "combining_class": 7}
