@@ -82,3 +82,4 @@
 {"code": 71087, "members": ["\ud805\uddba", "\ud805\uddbb"], "name": "SIDDHAM VOWEL SIGN AA", "combining_class": 0}
 {"code": 71984, "members": ["\ud806\udd38"], "name": "DIVES AKURU VOWEL SIGN AA", "combining_class": 0}
 {"code": 90398, "members": ["\ud818\udd21", "\ud818\udd26", "\ud818\udd28"], "name": "GURUNG KHEMA VOWEL SIGN AA", "combining_class": 0}
+{"code": 90399, "members": ["\ud818\udd23", "\ud818\udd24", "\ud818\udd26", "\ud818\udd27"], "name": "GURUNG KHEMA VOWEL SIGN I", "combining_class": 0}
