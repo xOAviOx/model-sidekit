@@ -18,3 +18,4 @@
 {"index": "U+00D3", "entries": [{"character": "\u00d3", "name": "LATIN CAPITAL LETTER O WITH ACUTE", "nfd": "O\u0301", "nfc": "\u00d3", "utf8_bytes": [2, 3]}]}
 {"index": "U+00D4", "entries": [{"character": "\u00d4", "name": "LATIN CAPITAL LETTER O WITH CIRCUMFLEX", "nfd": "O\u0302", "nfc": "\u00d4", "utf8_bytes": [2, 3]}]}
 {"index": "U+00D5", "entries": [{"character": "\u00d5", "name": "LATIN CAPITAL LETTER O WITH TILDE", "nfd": "O\u0303", "nfc": "\u00d5", "utf8_bytes": [2, 3]}]}
+{"index": "U+00D6", "entries": [{"character": "\u00d6", "name": "LATIN CAPITAL LETTER O WITH DIAERESIS", "nfd": "O\u0308", "nfc": "\u00d6", "utf8_bytes": [2, 3]}]}
