@@ -31,3 +31,4 @@
 {"code": 1460, "members": ["\ufb1d"], "name": "HEBREW POINT HIRIQ", "combining_class": 14}
 {"code": 1463, "members": ["\ufb1f", "\ufb2e"], "name": "HEBREW POINT PATAH", "combining_class": 17}
 {"code": 1464, "members": ["\ufb2f"], "name": "HEBREW POINT QAMATS", "combining_class": 18}
+{"code": 1465, "members": ["\ufb4b"], "name": "HEBREW POINT HOLAM", "combining_class": 19}
