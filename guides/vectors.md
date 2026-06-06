@@ -37,3 +37,15 @@ python3 run.py vectors cosine '[[1,0],[0,1]]'
 ```json
 0.0
 ```
+
+## `unit`
+
+Scale a vector to unit length.
+
+```sh
+python3 run.py vectors unit '[6,8]'
+```
+
+```json
+[0.6, 0.8]
+```
