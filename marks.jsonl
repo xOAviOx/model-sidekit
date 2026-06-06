@@ -61,3 +61,4 @@
 {"code": 3551, "members": ["\u0dde"], "name": "SINHALA VOWEL SIGN GAYANUKITTA", "combining_class": 0}
 {"code": 3954, "members": ["\u0f73"], "name": "TIBETAN VOWEL SIGN I", "combining_class": 130}
 {"code": 3956, "members": ["\u0f75"], "name": "TIBETAN VOWEL SIGN U", "combining_class": 132}
+{"code": 3968, "members": ["\u0f76", "\u0f78", "\u0f81"], "name": "TIBETAN VOWEL SIGN REVERSED I", "combining_class": 130}
