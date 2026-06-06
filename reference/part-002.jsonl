@@ -1,1 +1,2 @@
 {"index": "U+00FC", "entries": [{"character": "\u00fc", "name": "LATIN SMALL LETTER U WITH DIAERESIS", "nfd": "u\u0308", "nfc": "\u00fc", "utf8_bytes": [2, 3]}]}
+{"index": "U+00FD", "entries": [{"character": "\u00fd", "name": "LATIN SMALL LETTER Y WITH ACUTE", "nfd": "y\u0301", "nfc": "\u00fd", "utf8_bytes": [2, 3]}]}
