@@ -22,3 +22,4 @@
 {"index": "U+0114", "entries": [{"character": "\u0114", "name": "LATIN CAPITAL LETTER E WITH BREVE", "nfd": "E\u0306", "nfc": "\u0114", "utf8_bytes": [2, 3]}]}
 {"index": "U+0115", "entries": [{"character": "\u0115", "name": "LATIN SMALL LETTER E WITH BREVE", "nfd": "e\u0306", "nfc": "\u0115", "utf8_bytes": [2, 3]}]}
 {"index": "U+0116", "entries": [{"character": "\u0116", "name": "LATIN CAPITAL LETTER E WITH DOT ABOVE", "nfd": "E\u0307", "nfc": "\u0116", "utf8_bytes": [2, 3]}]}
+{"index": "U+0117", "entries": [{"character": "\u0117", "name": "LATIN SMALL LETTER E WITH DOT ABOVE", "nfd": "e\u0307", "nfc": "\u0117", "utf8_bytes": [2, 3]}]}
