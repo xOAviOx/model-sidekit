@@ -37,3 +37,4 @@
 {"index": "U+0123", "entries": [{"character": "\u0123", "name": "LATIN SMALL LETTER G WITH CEDILLA", "nfd": "g\u0327", "nfc": "\u0123", "utf8_bytes": [2, 3]}]}
 {"index": "U+0124", "entries": [{"character": "\u0124", "name": "LATIN CAPITAL LETTER H WITH CIRCUMFLEX", "nfd": "H\u0302", "nfc": "\u0124", "utf8_bytes": [2, 3]}]}
 {"index": "U+0125", "entries": [{"character": "\u0125", "name": "LATIN SMALL LETTER H WITH CIRCUMFLEX", "nfd": "h\u0302", "nfc": "\u0125", "utf8_bytes": [2, 3]}]}
+{"index": "U+0128", "entries": [{"character": "\u0128", "name": "LATIN CAPITAL LETTER I WITH TILDE", "nfd": "I\u0303", "nfc": "\u0128", "utf8_bytes": [2, 3]}]}
