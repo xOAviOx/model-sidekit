@@ -21,3 +21,8 @@ def cosine(pair):
 def unit(vector):
     """Scale a vector to unit length."""
     return [x / math.hypot(*vector) for x in vector]
+
+
+def l1(vector):
+    """Measure total absolute magnitude."""
+    return sum(map(abs, vector))
