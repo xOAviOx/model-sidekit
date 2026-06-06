@@ -13,3 +13,4 @@
 {"index": "U+0109", "entries": [{"character": "\u0109", "name": "LATIN SMALL LETTER C WITH CIRCUMFLEX", "nfd": "c\u0302", "nfc": "\u0109", "utf8_bytes": [2, 3]}]}
 {"index": "U+010A", "entries": [{"character": "\u010a", "name": "LATIN CAPITAL LETTER C WITH DOT ABOVE", "nfd": "C\u0307", "nfc": "\u010a", "utf8_bytes": [2, 3]}]}
 {"index": "U+010B", "entries": [{"character": "\u010b", "name": "LATIN SMALL LETTER C WITH DOT ABOVE", "nfd": "c\u0307", "nfc": "\u010b", "utf8_bytes": [2, 3]}]}
+{"index": "U+010C", "entries": [{"character": "\u010c", "name": "LATIN CAPITAL LETTER C WITH CARON", "nfd": "C\u030c", "nfc": "\u010c", "utf8_bytes": [2, 3]}]}
