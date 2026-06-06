@@ -47,3 +47,4 @@
 {"index": "U+00F6", "entries": [{"character": "\u00f6", "name": "LATIN SMALL LETTER O WITH DIAERESIS", "nfd": "o\u0308", "nfc": "\u00f6", "utf8_bytes": [2, 3]}]}
 {"index": "U+00F9", "entries": [{"character": "\u00f9", "name": "LATIN SMALL LETTER U WITH GRAVE", "nfd": "u\u0300", "nfc": "\u00f9", "utf8_bytes": [2, 3]}]}
 {"index": "U+00FA", "entries": [{"character": "\u00fa", "name": "LATIN SMALL LETTER U WITH ACUTE", "nfd": "u\u0301", "nfc": "\u00fa", "utf8_bytes": [2, 3]}]}
+{"index": "U+00FB", "entries": [{"character": "\u00fb", "name": "LATIN SMALL LETTER U WITH CIRCUMFLEX", "nfd": "u\u0302", "nfc": "\u00fb", "utf8_bytes": [2, 3]}]}
