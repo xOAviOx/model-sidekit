@@ -61,3 +61,15 @@ python3 run.py vectors l1 '[6,8]'
 ```json
 14
 ```
+
+## `peak`
+
+Locate the largest absolute component.
+
+```sh
+python3 run.py vectors peak '[6,8]'
+```
+
+```json
+1
+```
