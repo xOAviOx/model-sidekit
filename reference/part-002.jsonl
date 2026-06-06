@@ -9,3 +9,4 @@
 {"index": "U+0105", "entries": [{"character": "\u0105", "name": "LATIN SMALL LETTER A WITH OGONEK", "nfd": "a\u0328", "nfc": "\u0105", "utf8_bytes": [2, 3]}]}
 {"index": "U+0106", "entries": [{"character": "\u0106", "name": "LATIN CAPITAL LETTER C WITH ACUTE", "nfd": "C\u0301", "nfc": "\u0106", "utf8_bytes": [2, 3]}]}
 {"index": "U+0107", "entries": [{"character": "\u0107", "name": "LATIN SMALL LETTER C WITH ACUTE", "nfd": "c\u0301", "nfc": "\u0107", "utf8_bytes": [2, 3]}]}
+{"index": "U+0108", "entries": [{"character": "\u0108", "name": "LATIN CAPITAL LETTER C WITH CIRCUMFLEX", "nfd": "C\u0302", "nfc": "\u0108", "utf8_bytes": [2, 3]}]}
