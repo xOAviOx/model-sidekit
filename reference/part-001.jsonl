@@ -33,3 +33,4 @@
 {"index": "U+00E7", "entries": [{"character": "\u00e7", "name": "LATIN SMALL LETTER C WITH CEDILLA", "nfd": "c\u0327", "nfc": "\u00e7", "utf8_bytes": [2, 3]}]}
 {"index": "U+00E8", "entries": [{"character": "\u00e8", "name": "LATIN SMALL LETTER E WITH GRAVE", "nfd": "e\u0300", "nfc": "\u00e8", "utf8_bytes": [2, 3]}]}
 {"index": "U+00E9", "entries": [{"character": "\u00e9", "name": "LATIN SMALL LETTER E WITH ACUTE", "nfd": "e\u0301", "nfc": "\u00e9", "utf8_bytes": [2, 3]}]}
+{"index": "U+00EA", "entries": [{"character": "\u00ea", "name": "LATIN SMALL LETTER E WITH CIRCUMFLEX", "nfd": "e\u0302", "nfc": "\u00ea", "utf8_bytes": [2, 3]}]}
