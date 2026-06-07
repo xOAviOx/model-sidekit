@@ -7,3 +7,7 @@ class TestNeighbors(unittest.TestCase):
     def test_distances(self):
         result = neighbors.distances({"query": [0, 0], "items": [[3, 4], [0, 1]]})
         self.assertEqual(result, [5, 1])
+
+    def test_order(self):
+        result = neighbors.order({"query": [0, 0], "items": [[3, 4], [0, 1]]})
+        self.assertEqual(result, [1, 0])
