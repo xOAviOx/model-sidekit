@@ -7,3 +7,4 @@
 {"index": "U+017A", "entries": [{"character": "\u017a", "name": "LATIN SMALL LETTER Z WITH ACUTE", "nfd": "z\u0301", "nfc": "\u017a", "utf8_bytes": [2, 3]}]}
 {"index": "U+017B", "entries": [{"character": "\u017b", "name": "LATIN CAPITAL LETTER Z WITH DOT ABOVE", "nfd": "Z\u0307", "nfc": "\u017b", "utf8_bytes": [2, 3]}]}
 {"index": "U+017C", "entries": [{"character": "\u017c", "name": "LATIN SMALL LETTER Z WITH DOT ABOVE", "nfd": "z\u0307", "nfc": "\u017c", "utf8_bytes": [2, 3]}]}
+{"index": "U+017D", "entries": [{"character": "\u017d", "name": "LATIN CAPITAL LETTER Z WITH CARON", "nfd": "Z\u030c", "nfc": "\u017d", "utf8_bytes": [2, 3]}]}
