@@ -42,3 +42,4 @@
 {"index": "U+016B", "entries": [{"character": "\u016b", "name": "LATIN SMALL LETTER U WITH MACRON", "nfd": "u\u0304", "nfc": "\u016b", "utf8_bytes": [2, 3]}]}
 {"index": "U+016C", "entries": [{"character": "\u016c", "name": "LATIN CAPITAL LETTER U WITH BREVE", "nfd": "U\u0306", "nfc": "\u016c", "utf8_bytes": [2, 3]}]}
 {"index": "U+016D", "entries": [{"character": "\u016d", "name": "LATIN SMALL LETTER U WITH BREVE", "nfd": "u\u0306", "nfc": "\u016d", "utf8_bytes": [2, 3]}]}
+{"index": "U+016E", "entries": [{"character": "\u016e", "name": "LATIN CAPITAL LETTER U WITH RING ABOVE", "nfd": "U\u030a", "nfc": "\u016e", "utf8_bytes": [2, 3]}]}
