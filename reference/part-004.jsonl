@@ -27,3 +27,4 @@
 {"index": "U+01D8", "entries": [{"character": "\u01d8", "name": "LATIN SMALL LETTER U WITH DIAERESIS AND ACUTE", "nfd": "u\u0308\u0301", "nfc": "\u01d8", "utf8_bytes": [2, 5]}]}
 {"index": "U+01D9", "entries": [{"character": "\u01d9", "name": "LATIN CAPITAL LETTER U WITH DIAERESIS AND CARON", "nfd": "U\u0308\u030c", "nfc": "\u01d9", "utf8_bytes": [2, 5]}]}
 {"index": "U+01DA", "entries": [{"character": "\u01da", "name": "LATIN SMALL LETTER U WITH DIAERESIS AND CARON", "nfd": "u\u0308\u030c", "nfc": "\u01da", "utf8_bytes": [2, 5]}]}
+{"index": "U+01DB", "entries": [{"character": "\u01db", "name": "LATIN CAPITAL LETTER U WITH DIAERESIS AND GRAVE", "nfd": "U\u0308\u0300", "nfc": "\u01db", "utf8_bytes": [2, 5]}]}
