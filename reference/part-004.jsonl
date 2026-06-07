@@ -40,3 +40,4 @@
 {"index": "U+01E8", "entries": [{"character": "\u01e8", "name": "LATIN CAPITAL LETTER K WITH CARON", "nfd": "K\u030c", "nfc": "\u01e8", "utf8_bytes": [2, 3]}]}
 {"index": "U+01E9", "entries": [{"character": "\u01e9", "name": "LATIN SMALL LETTER K WITH CARON", "nfd": "k\u030c", "nfc": "\u01e9", "utf8_bytes": [2, 3]}]}
 {"index": "U+01EA", "entries": [{"character": "\u01ea", "name": "LATIN CAPITAL LETTER O WITH OGONEK", "nfd": "O\u0328", "nfc": "\u01ea", "utf8_bytes": [2, 3]}]}
+{"index": "U+01EB", "entries": [{"character": "\u01eb", "name": "LATIN SMALL LETTER O WITH OGONEK", "nfd": "o\u0328", "nfc": "\u01eb", "utf8_bytes": [2, 3]}]}
