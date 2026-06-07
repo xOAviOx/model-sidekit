@@ -25,3 +25,15 @@ python3 run.py neighbors order '{"query":[1],"items":[[2],[4]]}'
 ```json
 [0, 1]
 ```
+
+## `nearest`
+
+Retrieve the closest vector.
+
+```sh
+python3 run.py neighbors nearest '{"query":[1],"items":[[2],[4]]}'
+```
+
+```json
+[2]
+```
