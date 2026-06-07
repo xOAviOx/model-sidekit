@@ -13,3 +13,15 @@ python3 run.py neighbors distances '{"query":[1],"items":[[2],[4]]}'
 ```json
 [1.0, 3.0]
 ```
+
+## `order`
+
+Rank row indices nearest first.
+
+```sh
+python3 run.py neighbors order '{"query":[1],"items":[[2],[4]]}'
+```
+
+```json
+[0, 1]
+```
