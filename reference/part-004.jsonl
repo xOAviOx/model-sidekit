@@ -14,3 +14,4 @@
 {"index": "U+01AF", "entries": [{"character": "\u01af", "name": "LATIN CAPITAL LETTER U WITH HORN", "nfd": "U\u031b", "nfc": "\u01af", "utf8_bytes": [2, 3]}]}
 {"index": "U+01B0", "entries": [{"character": "\u01b0", "name": "LATIN SMALL LETTER U WITH HORN", "nfd": "u\u031b", "nfc": "\u01b0", "utf8_bytes": [2, 3]}]}
 {"index": "U+01CD", "entries": [{"character": "\u01cd", "name": "LATIN CAPITAL LETTER A WITH CARON", "nfd": "A\u030c", "nfc": "\u01cd", "utf8_bytes": [2, 3]}]}
+{"index": "U+01CE", "entries": [{"character": "\u01ce", "name": "LATIN SMALL LETTER A WITH CARON", "nfd": "a\u030c", "nfc": "\u01ce", "utf8_bytes": [2, 3]}]}
