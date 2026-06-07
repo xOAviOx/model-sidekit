@@ -10,3 +10,4 @@
 {"index": "U+017D", "entries": [{"character": "\u017d", "name": "LATIN CAPITAL LETTER Z WITH CARON", "nfd": "Z\u030c", "nfc": "\u017d", "utf8_bytes": [2, 3]}]}
 {"index": "U+017E", "entries": [{"character": "\u017e", "name": "LATIN SMALL LETTER Z WITH CARON", "nfd": "z\u030c", "nfc": "\u017e", "utf8_bytes": [2, 3]}]}
 {"index": "U+01A0", "entries": [{"character": "\u01a0", "name": "LATIN CAPITAL LETTER O WITH HORN", "nfd": "O\u031b", "nfc": "\u01a0", "utf8_bytes": [2, 3]}]}
+{"index": "U+01A1", "entries": [{"character": "\u01a1", "name": "LATIN SMALL LETTER O WITH HORN", "nfd": "o\u031b", "nfc": "\u01a1", "utf8_bytes": [2, 3]}]}
