@@ -31,3 +31,4 @@
 {"index": "U+01DC", "entries": [{"character": "\u01dc", "name": "LATIN SMALL LETTER U WITH DIAERESIS AND GRAVE", "nfd": "u\u0308\u0300", "nfc": "\u01dc", "utf8_bytes": [2, 5]}]}
 {"index": "U+01DE", "entries": [{"character": "\u01de", "name": "LATIN CAPITAL LETTER A WITH DIAERESIS AND MACRON", "nfd": "A\u0308\u0304", "nfc": "\u01de", "utf8_bytes": [2, 5]}]}
 {"index": "U+01DF", "entries": [{"character": "\u01df", "name": "LATIN SMALL LETTER A WITH DIAERESIS AND MACRON", "nfd": "a\u0308\u0304", "nfc": "\u01df", "utf8_bytes": [2, 5]}]}
+{"index": "U+01E0", "entries": [{"character": "\u01e0", "name": "LATIN CAPITAL LETTER A WITH DOT ABOVE AND MACRON", "nfd": "A\u0307\u0304", "nfc": "\u01e0", "utf8_bytes": [2, 5]}]}
