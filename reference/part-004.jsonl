@@ -1,3 +1,4 @@
 {"index": "U+0174", "entries": [{"character": "\u0174", "name": "LATIN CAPITAL LETTER W WITH CIRCUMFLEX", "nfd": "W\u0302", "nfc": "\u0174", "utf8_bytes": [2, 3]}]}
 {"index": "U+0175", "entries": [{"character": "\u0175", "name": "LATIN SMALL LETTER W WITH CIRCUMFLEX", "nfd": "w\u0302", "nfc": "\u0175", "utf8_bytes": [2, 3]}]}
 {"index": "U+0176", "entries": [{"character": "\u0176", "name": "LATIN CAPITAL LETTER Y WITH CIRCUMFLEX", "nfd": "Y\u0302", "nfc": "\u0176", "utf8_bytes": [2, 3]}]}
+{"index": "U+0177", "entries": [{"character": "\u0177", "name": "LATIN SMALL LETTER Y WITH CIRCUMFLEX", "nfd": "y\u0302", "nfc": "\u0177", "utf8_bytes": [2, 3]}]}
