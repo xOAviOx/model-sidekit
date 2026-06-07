@@ -42,3 +42,4 @@
 {"index": "U+01EA", "entries": [{"character": "\u01ea", "name": "LATIN CAPITAL LETTER O WITH OGONEK", "nfd": "O\u0328", "nfc": "\u01ea", "utf8_bytes": [2, 3]}]}
 {"index": "U+01EB", "entries": [{"character": "\u01eb", "name": "LATIN SMALL LETTER O WITH OGONEK", "nfd": "o\u0328", "nfc": "\u01eb", "utf8_bytes": [2, 3]}]}
 {"index": "U+01EC", "entries": [{"character": "\u01ec", "name": "LATIN CAPITAL LETTER O WITH OGONEK AND MACRON", "nfd": "O\u0328\u0304", "nfc": "\u01ec", "utf8_bytes": [2, 5]}]}
+{"index": "U+01ED", "entries": [{"character": "\u01ed", "name": "LATIN SMALL LETTER O WITH OGONEK AND MACRON", "nfd": "o\u0328\u0304", "nfc": "\u01ed", "utf8_bytes": [2, 5]}]}
