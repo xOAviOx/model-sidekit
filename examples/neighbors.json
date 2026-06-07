@@ -58,5 +58,28 @@
         1
       ]
     }
+  },
+  "singleton": {
+    "input": {
+      "query": [
+        5
+      ],
+      "items": [
+        [
+          9
+        ]
+      ]
+    },
+    "output": {
+      "distances": [
+        4.0
+      ],
+      "order": [
+        0
+      ],
+      "nearest": [
+        9
+      ]
+    }
   }
 }
