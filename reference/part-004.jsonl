@@ -3,3 +3,4 @@
 {"index": "U+0176", "entries": [{"character": "\u0176", "name": "LATIN CAPITAL LETTER Y WITH CIRCUMFLEX", "nfd": "Y\u0302", "nfc": "\u0176", "utf8_bytes": [2, 3]}]}
 {"index": "U+0177", "entries": [{"character": "\u0177", "name": "LATIN SMALL LETTER Y WITH CIRCUMFLEX", "nfd": "y\u0302", "nfc": "\u0177", "utf8_bytes": [2, 3]}]}
 {"index": "U+0178", "entries": [{"character": "\u0178", "name": "LATIN CAPITAL LETTER Y WITH DIAERESIS", "nfd": "Y\u0308", "nfc": "\u0178", "utf8_bytes": [2, 3]}]}
+{"index": "U+0179", "entries": [{"character": "\u0179", "name": "LATIN CAPITAL LETTER Z WITH ACUTE", "nfd": "Z\u0301", "nfc": "\u0179", "utf8_bytes": [2, 3]}]}
