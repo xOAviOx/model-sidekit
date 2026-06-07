@@ -12,3 +12,8 @@ def order(data):
     """Rank row indices nearest first."""
     scores = distances(data)
     return sorted(range(len(scores)), key=scores.__getitem__)
+
+
+def nearest(data):
+    """Retrieve the closest vector."""
+    return data["items"][order(data)[0]]
