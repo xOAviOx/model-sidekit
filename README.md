@@ -27,3 +27,4 @@ when the commits were created.
 | Project | Purpose |
 | --- | --- |
 | [vectors](guides/vectors.md) | Compare embedding vectors |
+| [neighbors](guides/neighbors.md) | Search a small embedding index |
