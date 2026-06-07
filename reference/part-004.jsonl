@@ -19,3 +19,4 @@
 {"index": "U+01D0", "entries": [{"character": "\u01d0", "name": "LATIN SMALL LETTER I WITH CARON", "nfd": "i\u030c", "nfc": "\u01d0", "utf8_bytes": [2, 3]}]}
 {"index": "U+01D1", "entries": [{"character": "\u01d1", "name": "LATIN CAPITAL LETTER O WITH CARON", "nfd": "O\u030c", "nfc": "\u01d1", "utf8_bytes": [2, 3]}]}
 {"index": "U+01D2", "entries": [{"character": "\u01d2", "name": "LATIN SMALL LETTER O WITH CARON", "nfd": "o\u030c", "nfc": "\u01d2", "utf8_bytes": [2, 3]}]}
+{"index": "U+01D3", "entries": [{"character": "\u01d3", "name": "LATIN CAPITAL LETTER U WITH CARON", "nfd": "U\u030c", "nfc": "\u01d3", "utf8_bytes": [2, 3]}]}
