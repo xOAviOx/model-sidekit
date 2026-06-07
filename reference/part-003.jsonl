@@ -44,3 +44,4 @@
 {"index": "U+016D", "entries": [{"character": "\u016d", "name": "LATIN SMALL LETTER U WITH BREVE", "nfd": "u\u0306", "nfc": "\u016d", "utf8_bytes": [2, 3]}]}
 {"index": "U+016E", "entries": [{"character": "\u016e", "name": "LATIN CAPITAL LETTER U WITH RING ABOVE", "nfd": "U\u030a", "nfc": "\u016e", "utf8_bytes": [2, 3]}]}
 {"index": "U+016F", "entries": [{"character": "\u016f", "name": "LATIN SMALL LETTER U WITH RING ABOVE", "nfd": "u\u030a", "nfc": "\u016f", "utf8_bytes": [2, 3]}]}
+{"index": "U+0170", "entries": [{"character": "\u0170", "name": "LATIN CAPITAL LETTER U WITH DOUBLE ACUTE", "nfd": "U\u030b", "nfc": "\u0170", "utf8_bytes": [2, 3]}]}
