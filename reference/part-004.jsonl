@@ -35,3 +35,4 @@
 {"index": "U+01E1", "entries": [{"character": "\u01e1", "name": "LATIN SMALL LETTER A WITH DOT ABOVE AND MACRON", "nfd": "a\u0307\u0304", "nfc": "\u01e1", "utf8_bytes": [2, 5]}]}
 {"index": "U+01E2", "entries": [{"character": "\u01e2", "name": "LATIN CAPITAL LETTER AE WITH MACRON", "nfd": "\u00c6\u0304", "nfc": "\u01e2", "utf8_bytes": [2, 4]}]}
 {"index": "U+01E3", "entries": [{"character": "\u01e3", "name": "LATIN SMALL LETTER AE WITH MACRON", "nfd": "\u00e6\u0304", "nfc": "\u01e3", "utf8_bytes": [2, 4]}]}
+{"index": "U+01E6", "entries": [{"character": "\u01e6", "name": "LATIN CAPITAL LETTER G WITH CARON", "nfd": "G\u030c", "nfc": "\u01e6", "utf8_bytes": [2, 3]}]}
