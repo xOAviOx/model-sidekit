@@ -169,5 +169,22 @@
       "distance": 3.1622776601683795,
       "cosine": 0.8944271909999159
     }
+  },
+  "dot-scale-invariant": {
+    "input": [
+      [
+        1,
+        0
+      ],
+      [
+        100,
+        0
+      ]
+    ],
+    "output": {
+      "dot": 100,
+      "distance": 99.0,
+      "cosine": 1.0
+    }
   }
 }
