@@ -1,0 +1,18 @@
+{
+  "singleton": {
+    "input": [
+      [
+        3,
+        4
+      ]
+    ],
+    "output": {
+      "center": [
+        3,
+        4
+      ],
+      "radius": 0.0,
+      "inertia": 0
+    }
+  }
+}
