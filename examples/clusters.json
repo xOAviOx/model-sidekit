@@ -54,5 +54,25 @@
       "radius": 1.0,
       "inertia": 2
     }
+  },
+  "outlier": {
+    "input": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        90
+      ]
+    ],
+    "output": {
+      "center": [
+        31
+      ],
+      "radius": 59.0,
+      "inertia": 5222
+    }
   }
 }
