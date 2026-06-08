@@ -25,3 +25,15 @@ python3 run.py clusters radius '[[1],[3],[8]]'
 ```json
 4.0
 ```
+
+## `inertia`
+
+Sum squared distances to the centroid.
+
+```sh
+python3 run.py clusters inertia '[[1],[3],[8]]'
+```
+
+```json
+26
+```
