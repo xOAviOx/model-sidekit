@@ -1,0 +1,14 @@
+{
+  "symmetric": {
+    "input": [
+      -1,
+      0,
+      1
+    ],
+    "output": {
+      "naive": 1,
+      "trend": 2.0,
+      "error": 1
+    }
+  }
+}
