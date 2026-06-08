@@ -14,5 +14,25 @@
       "radius": 0.0,
       "inertia": 0
     }
+  },
+  "repeated": {
+    "input": [
+      [
+        2
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ],
+    "output": {
+      "center": [
+        2
+      ],
+      "radius": 0.0,
+      "inertia": 0
+    }
   }
 }
