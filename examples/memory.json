@@ -1,0 +1,14 @@
+{
+  "full": {
+    "input": {
+      "params": 512,
+      "bits": 32,
+      "copies": 1
+    },
+    "output": {
+      "packed": 2048,
+      "gib": 1.9073486328125e-06,
+      "replicas": 1.9073486328125e-06
+    }
+  }
+}
