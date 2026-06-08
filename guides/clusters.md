@@ -13,3 +13,15 @@ python3 run.py clusters center '[[1],[3],[8]]'
 ```json
 [4]
 ```
+
+## `radius`
+
+Find the farthest distance from the centroid.
+
+```sh
+python3 run.py clusters radius '[[1],[3],[8]]'
+```
+
+```json
+4.0
+```
