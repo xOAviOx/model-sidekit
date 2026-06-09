@@ -14,3 +14,9 @@ def softmax(scores):
 def winner(scores):
     """Return the first maximum class index."""
     return max(range(len(scores)), key=scores.__getitem__)
+
+
+def margin(scores):
+    """Measure the top two logit gap."""
+    a, b = sorted(scores, reverse=True)[:2]
+    return a - b
