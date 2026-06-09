@@ -29,3 +29,4 @@ when the commits were created.
 | [vectors](guides/vectors.md) | Compare embedding vectors |
 | [neighbors](guides/neighbors.md) | Search a small embedding index |
 | [clusters](guides/clusters.md) | Summarize a cluster of points |
+| [logits](guides/logits.md) | Inspect a classifier output |

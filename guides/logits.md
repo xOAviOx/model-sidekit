@@ -1,0 +1,15 @@
+# Inspect a classifier output
+
+[All projects](../README.md) · [Source](../tools/logits.py) · [Tests](../tests/test_logits.py)
+
+## `softmax`
+
+Convert logits into probabilities without exponential overflow.
+
+```sh
+python3 run.py logits softmax '[1,3,2]'
+```
+
+```json
+[0.09003057317038046, 0.6652409557748218, 0.24472847105479764]
+```
