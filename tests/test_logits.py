@@ -9,3 +9,7 @@ class TestLogits(unittest.TestCase):
         self.assertEqual(len(result), 2)
         for value, target in zip(result, [0.5, 0.5], strict=True):
             self.assertAlmostEqual(value, target)
+
+    def test_winner(self):
+        result = logits.winner([1000, 1000])
+        self.assertEqual(result, 0)
