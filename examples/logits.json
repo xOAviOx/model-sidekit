@@ -136,5 +136,23 @@
       "winner": 1,
       "margin": 1
     }
+  },
+  "flat": {
+    "input": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "output": {
+      "softmax": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "winner": 0,
+      "margin": 0
+    }
   }
 }
