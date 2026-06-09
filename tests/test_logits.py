@@ -13,3 +13,7 @@ class TestLogits(unittest.TestCase):
     def test_winner(self):
         result = logits.winner([1000, 1000])
         self.assertEqual(result, 0)
+
+    def test_margin(self):
+        result = logits.margin([1000, 1000])
+        self.assertEqual(result, 0)
