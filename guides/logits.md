@@ -25,3 +25,15 @@ python3 run.py logits winner '[1,3,2]'
 ```json
 1
 ```
+
+## `margin`
+
+Measure the top two logit gap.
+
+```sh
+python3 run.py logits margin '[1,3,2]'
+```
+
+```json
+1
+```
