@@ -13,3 +13,15 @@ python3 run.py uncertainty entropy '[1,3,6]'
 ```json
 1.295461844238322
 ```
+
+## `perplexity`
+
+Estimate the effective number of options.
+
+```sh
+python3 run.py uncertainty perplexity '[1,3,6]'
+```
+
+```json
+2.454555595891148
+```
