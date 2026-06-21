@@ -82,5 +82,17 @@
       "perplexity": 4.0,
       "gini": 0.75
     }
+  },
+  "one-hot": {
+    "input": [
+      0,
+      0,
+      5
+    ],
+    "output": {
+      "entropy": -0.0,
+      "perplexity": 1.0,
+      "gini": 0.0
+    }
   }
 }
