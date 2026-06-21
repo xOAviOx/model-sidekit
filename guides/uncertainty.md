@@ -25,3 +25,15 @@ python3 run.py uncertainty perplexity '[1,3,6]'
 ```json
 2.454555595891148
 ```
+
+## `gini`
+
+Measure Gini impurity.
+
+```sh
+python3 run.py uncertainty gini '[1,3,6]'
+```
+
+```json
+0.54
+```
