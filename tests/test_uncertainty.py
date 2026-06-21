@@ -11,3 +11,7 @@ class TestUncertainty(unittest.TestCase):
     def test_perplexity(self):
         result = uncertainty.perplexity([1, 1])
         self.assertEqual(result, 2)
+
+    def test_gini(self):
+        result = uncertainty.gini([1, 1])
+        self.assertAlmostEqual(result, 0.5)
