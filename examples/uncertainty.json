@@ -69,5 +69,18 @@
       "perplexity": 1.0,
       "gini": 0.0
     }
+  },
+  "even-four": {
+    "input": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "output": {
+      "entropy": 2.0,
+      "perplexity": 4.0,
+      "gini": 0.75
+    }
   }
 }
