@@ -1,0 +1,15 @@
+# Measure uncertainty from nonnegative weights
+
+[All projects](../README.md) · [Source](../tools/uncertainty.py) · [Tests](../tests/test_uncertainty.py)
+
+## `entropy`
+
+Compute Shannon entropy in bits.
+
+```sh
+python3 run.py uncertainty entropy '[1,3,6]'
+```
+
+```json
+1.295461844238322
+```
