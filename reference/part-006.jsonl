@@ -22,3 +22,4 @@
 {"index": "U+03CC", "entries": [{"character": "\u03cc", "name": "GREEK SMALL LETTER OMICRON WITH TONOS", "nfd": "\u03bf\u0301", "nfc": "\u03cc", "utf8_bytes": [2, 4]}]}
 {"index": "U+03CD", "entries": [{"character": "\u03cd", "name": "GREEK SMALL LETTER UPSILON WITH TONOS", "nfd": "\u03c5\u0301", "nfc": "\u03cd", "utf8_bytes": [2, 4]}]}
 {"index": "U+03CE", "entries": [{"character": "\u03ce", "name": "GREEK SMALL LETTER OMEGA WITH TONOS", "nfd": "\u03c9\u0301", "nfc": "\u03ce", "utf8_bytes": [2, 4]}]}
+{"index": "U+03D3", "entries": [{"character": "\u03d3", "name": "GREEK UPSILON WITH ACUTE AND HOOK SYMBOL", "nfd": "\u03d2\u0301", "nfc": "\u03d3", "utf8_bytes": [2, 4]}]}
