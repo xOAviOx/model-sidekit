@@ -2,3 +2,4 @@
 {"index": "U+01F9", "entries": [{"character": "\u01f9", "name": "LATIN SMALL LETTER N WITH GRAVE", "nfd": "n\u0300", "nfc": "\u01f9", "utf8_bytes": [2, 3]}]}
 {"index": "U+01FA", "entries": [{"character": "\u01fa", "name": "LATIN CAPITAL LETTER A WITH RING ABOVE AND ACUTE", "nfd": "A\u030a\u0301", "nfc": "\u01fa", "utf8_bytes": [2, 5]}]}
 {"index": "U+01FB", "entries": [{"character": "\u01fb", "name": "LATIN SMALL LETTER A WITH RING ABOVE AND ACUTE", "nfd": "a\u030a\u0301", "nfc": "\u01fb", "utf8_bytes": [2, 5]}]}
+{"index": "U+01FC", "entries": [{"character": "\u01fc", "name": "LATIN CAPITAL LETTER AE WITH ACUTE", "nfd": "\u00c6\u0301", "nfc": "\u01fc", "utf8_bytes": [2, 4]}]}
