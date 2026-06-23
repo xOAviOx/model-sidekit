@@ -12,3 +12,4 @@
 {"index": "U+0390", "entries": [{"character": "\u0390", "name": "GREEK SMALL LETTER IOTA WITH DIALYTIKA AND TONOS", "nfd": "\u03b9\u0308\u0301", "nfc": "\u0390", "utf8_bytes": [2, 6]}]}
 {"index": "U+03AA", "entries": [{"character": "\u03aa", "name": "GREEK CAPITAL LETTER IOTA WITH DIALYTIKA", "nfd": "\u0399\u0308", "nfc": "\u03aa", "utf8_bytes": [2, 4]}]}
 {"index": "U+03AB", "entries": [{"character": "\u03ab", "name": "GREEK CAPITAL LETTER UPSILON WITH DIALYTIKA", "nfd": "\u03a5\u0308", "nfc": "\u03ab", "utf8_bytes": [2, 4]}]}
+{"index": "U+03AC", "entries": [{"character": "\u03ac", "name": "GREEK SMALL LETTER ALPHA WITH TONOS", "nfd": "\u03b1\u0301", "nfc": "\u03ac", "utf8_bytes": [2, 4]}]}
