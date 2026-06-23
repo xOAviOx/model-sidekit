@@ -20,3 +20,4 @@
 {"index": "U+03CA", "entries": [{"character": "\u03ca", "name": "GREEK SMALL LETTER IOTA WITH DIALYTIKA", "nfd": "\u03b9\u0308", "nfc": "\u03ca", "utf8_bytes": [2, 4]}]}
 {"index": "U+03CB", "entries": [{"character": "\u03cb", "name": "GREEK SMALL LETTER UPSILON WITH DIALYTIKA", "nfd": "\u03c5\u0308", "nfc": "\u03cb", "utf8_bytes": [2, 4]}]}
 {"index": "U+03CC", "entries": [{"character": "\u03cc", "name": "GREEK SMALL LETTER OMICRON WITH TONOS", "nfd": "\u03bf\u0301", "nfc": "\u03cc", "utf8_bytes": [2, 4]}]}
+{"index": "U+03CD", "entries": [{"character": "\u03cd", "name": "GREEK SMALL LETTER UPSILON WITH TONOS", "nfd": "\u03c5\u0301", "nfc": "\u03cd", "utf8_bytes": [2, 4]}]}
