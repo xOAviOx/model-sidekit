@@ -25,3 +25,15 @@ python3 run.py sampling top_k '{"logits":[2,3,1],"temperature":0.5,"k":2,"p":0.8
 ```json
 [1, 0]
 ```
+
+## `nucleus`
+
+Keep the smallest ranked prefix covering probability p.
+
+```sh
+python3 run.py sampling nucleus '{"logits":[2,3,1],"temperature":0.5,"k":2,"p":0.8}'
+```
+
+```json
+[1]
+```
