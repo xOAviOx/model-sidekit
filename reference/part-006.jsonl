@@ -24,3 +24,4 @@
 {"index": "U+03CE", "entries": [{"character": "\u03ce", "name": "GREEK SMALL LETTER OMEGA WITH TONOS", "nfd": "\u03c9\u0301", "nfc": "\u03ce", "utf8_bytes": [2, 4]}]}
 {"index": "U+03D3", "entries": [{"character": "\u03d3", "name": "GREEK UPSILON WITH ACUTE AND HOOK SYMBOL", "nfd": "\u03d2\u0301", "nfc": "\u03d3", "utf8_bytes": [2, 4]}]}
 {"index": "U+03D4", "entries": [{"character": "\u03d4", "name": "GREEK UPSILON WITH DIAERESIS AND HOOK SYMBOL", "nfd": "\u03d2\u0308", "nfc": "\u03d4", "utf8_bytes": [2, 4]}]}
+{"index": "U+0400", "entries": [{"character": "\u0400", "name": "CYRILLIC CAPITAL LETTER IE WITH GRAVE", "nfd": "\u0415\u0300", "nfc": "\u0400", "utf8_bytes": [2, 4]}]}
