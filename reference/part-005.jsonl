@@ -34,3 +34,4 @@
 {"index": "U+0219", "entries": [{"character": "\u0219", "name": "LATIN SMALL LETTER S WITH COMMA BELOW", "nfd": "s\u0326", "nfc": "\u0219", "utf8_bytes": [2, 3]}]}
 {"index": "U+021A", "entries": [{"character": "\u021a", "name": "LATIN CAPITAL LETTER T WITH COMMA BELOW", "nfd": "T\u0326", "nfc": "\u021a", "utf8_bytes": [2, 3]}]}
 {"index": "U+021B", "entries": [{"character": "\u021b", "name": "LATIN SMALL LETTER T WITH COMMA BELOW", "nfd": "t\u0326", "nfc": "\u021b", "utf8_bytes": [2, 3]}]}
+{"index": "U+021E", "entries": [{"character": "\u021e", "name": "LATIN CAPITAL LETTER H WITH CARON", "nfd": "H\u030c", "nfc": "\u021e", "utf8_bytes": [2, 3]}]}
