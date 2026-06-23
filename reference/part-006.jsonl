@@ -35,3 +35,4 @@
 {"index": "U+0439", "entries": [{"character": "\u0439", "name": "CYRILLIC SMALL LETTER SHORT I", "nfd": "\u0438\u0306", "nfc": "\u0439", "utf8_bytes": [2, 4]}]}
 {"index": "U+0450", "entries": [{"character": "\u0450", "name": "CYRILLIC SMALL LETTER IE WITH GRAVE", "nfd": "\u0435\u0300", "nfc": "\u0450", "utf8_bytes": [2, 4]}]}
 {"index": "U+0451", "entries": [{"character": "\u0451", "name": "CYRILLIC SMALL LETTER IO", "nfd": "\u0435\u0308", "nfc": "\u0451", "utf8_bytes": [2, 4]}]}
+{"index": "U+0453", "entries": [{"character": "\u0453", "name": "CYRILLIC SMALL LETTER GJE", "nfd": "\u0433\u0301", "nfc": "\u0453", "utf8_bytes": [2, 4]}]}
