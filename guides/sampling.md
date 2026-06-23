@@ -13,3 +13,15 @@ python3 run.py sampling temper '{"logits":[2,3,1],"temperature":0.5,"k":2,"p":0.
 ```json
 [4.0, 6.0, 2.0]
 ```
+
+## `top_k`
+
+Select the highest k token indices.
+
+```sh
+python3 run.py sampling top_k '{"logits":[2,3,1],"temperature":0.5,"k":2,"p":0.8}'
+```
+
+```json
+[1, 0]
+```
