@@ -6,3 +6,4 @@
 {"index": "U+01FD", "entries": [{"character": "\u01fd", "name": "LATIN SMALL LETTER AE WITH ACUTE", "nfd": "\u00e6\u0301", "nfc": "\u01fd", "utf8_bytes": [2, 4]}]}
 {"index": "U+01FE", "entries": [{"character": "\u01fe", "name": "LATIN CAPITAL LETTER O WITH STROKE AND ACUTE", "nfd": "\u00d8\u0301", "nfc": "\u01fe", "utf8_bytes": [2, 4]}]}
 {"index": "U+01FF", "entries": [{"character": "\u01ff", "name": "LATIN SMALL LETTER O WITH STROKE AND ACUTE", "nfd": "\u00f8\u0301", "nfc": "\u01ff", "utf8_bytes": [2, 4]}]}
+{"index": "U+0200", "entries": [{"character": "\u0200", "name": "LATIN CAPITAL LETTER A WITH DOUBLE GRAVE", "nfd": "A\u030f", "nfc": "\u0200", "utf8_bytes": [2, 3]}]}
