@@ -44,3 +44,4 @@
 {"index": "U+022B", "entries": [{"character": "\u022b", "name": "LATIN SMALL LETTER O WITH DIAERESIS AND MACRON", "nfd": "o\u0308\u0304", "nfc": "\u022b", "utf8_bytes": [2, 5]}]}
 {"index": "U+022C", "entries": [{"character": "\u022c", "name": "LATIN CAPITAL LETTER O WITH TILDE AND MACRON", "nfd": "O\u0303\u0304", "nfc": "\u022c", "utf8_bytes": [2, 5]}]}
 {"index": "U+022D", "entries": [{"character": "\u022d", "name": "LATIN SMALL LETTER O WITH TILDE AND MACRON", "nfd": "o\u0303\u0304", "nfc": "\u022d", "utf8_bytes": [2, 5]}]}
+{"index": "U+022E", "entries": [{"character": "\u022e", "name": "LATIN CAPITAL LETTER O WITH DOT ABOVE", "nfd": "O\u0307", "nfc": "\u022e", "utf8_bytes": [2, 3]}]}
