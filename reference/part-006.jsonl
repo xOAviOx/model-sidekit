@@ -4,3 +4,4 @@
 {"index": "U+0385", "entries": [{"character": "\u0385", "name": "GREEK DIALYTIKA TONOS", "nfd": "\u00a8\u0301", "nfc": "\u0385", "utf8_bytes": [2, 4]}]}
 {"index": "U+0386", "entries": [{"character": "\u0386", "name": "GREEK CAPITAL LETTER ALPHA WITH TONOS", "nfd": "\u0391\u0301", "nfc": "\u0386", "utf8_bytes": [2, 4]}]}
 {"index": "U+0388", "entries": [{"character": "\u0388", "name": "GREEK CAPITAL LETTER EPSILON WITH TONOS", "nfd": "\u0395\u0301", "nfc": "\u0388", "utf8_bytes": [2, 4]}]}
+{"index": "U+0389", "entries": [{"character": "\u0389", "name": "GREEK CAPITAL LETTER ETA WITH TONOS", "nfd": "\u0397\u0301", "nfc": "\u0389", "utf8_bytes": [2, 4]}]}
