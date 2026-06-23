@@ -31,3 +31,4 @@ when the commits were created.
 | [clusters](guides/clusters.md) | Summarize a cluster of points |
 | [logits](guides/logits.md) | Inspect a classifier output |
 | [uncertainty](guides/uncertainty.md) | Measure uncertainty from nonnegative weights |
+| [sampling](guides/sampling.md) | Tune decoding from scores |
