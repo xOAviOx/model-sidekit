@@ -16,3 +16,4 @@
 {"index": "U+0207", "entries": [{"character": "\u0207", "name": "LATIN SMALL LETTER E WITH INVERTED BREVE", "nfd": "e\u0311", "nfc": "\u0207", "utf8_bytes": [2, 3]}]}
 {"index": "U+0208", "entries": [{"character": "\u0208", "name": "LATIN CAPITAL LETTER I WITH DOUBLE GRAVE", "nfd": "I\u030f", "nfc": "\u0208", "utf8_bytes": [2, 3]}]}
 {"index": "U+0209", "entries": [{"character": "\u0209", "name": "LATIN SMALL LETTER I WITH DOUBLE GRAVE", "nfd": "i\u030f", "nfc": "\u0209", "utf8_bytes": [2, 3]}]}
+{"index": "U+020A", "entries": [{"character": "\u020a", "name": "LATIN CAPITAL LETTER I WITH INVERTED BREVE", "nfd": "I\u0311", "nfc": "\u020a", "utf8_bytes": [2, 3]}]}
