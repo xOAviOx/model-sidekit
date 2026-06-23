@@ -15,3 +15,4 @@
 {"index": "U+03AC", "entries": [{"character": "\u03ac", "name": "GREEK SMALL LETTER ALPHA WITH TONOS", "nfd": "\u03b1\u0301", "nfc": "\u03ac", "utf8_bytes": [2, 4]}]}
 {"index": "U+03AD", "entries": [{"character": "\u03ad", "name": "GREEK SMALL LETTER EPSILON WITH TONOS", "nfd": "\u03b5\u0301", "nfc": "\u03ad", "utf8_bytes": [2, 4]}]}
 {"index": "U+03AE", "entries": [{"character": "\u03ae", "name": "GREEK SMALL LETTER ETA WITH TONOS", "nfd": "\u03b7\u0301", "nfc": "\u03ae", "utf8_bytes": [2, 4]}]}
+{"index": "U+03AF", "entries": [{"character": "\u03af", "name": "GREEK SMALL LETTER IOTA WITH TONOS", "nfd": "\u03b9\u0301", "nfc": "\u03af", "utf8_bytes": [2, 4]}]}
