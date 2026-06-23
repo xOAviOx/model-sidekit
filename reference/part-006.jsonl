@@ -27,3 +27,4 @@
 {"index": "U+0400", "entries": [{"character": "\u0400", "name": "CYRILLIC CAPITAL LETTER IE WITH GRAVE", "nfd": "\u0415\u0300", "nfc": "\u0400", "utf8_bytes": [2, 4]}]}
 {"index": "U+0401", "entries": [{"character": "\u0401", "name": "CYRILLIC CAPITAL LETTER IO", "nfd": "\u0415\u0308", "nfc": "\u0401", "utf8_bytes": [2, 4]}]}
 {"index": "U+0403", "entries": [{"character": "\u0403", "name": "CYRILLIC CAPITAL LETTER GJE", "nfd": "\u0413\u0301", "nfc": "\u0403", "utf8_bytes": [2, 4]}]}
+{"index": "U+0407", "entries": [{"character": "\u0407", "name": "CYRILLIC CAPITAL LETTER YI", "nfd": "\u0406\u0308", "nfc": "\u0407", "utf8_bytes": [2, 4]}]}
