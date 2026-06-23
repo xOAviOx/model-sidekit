@@ -47,3 +47,4 @@
 {"index": "U+01EF", "entries": [{"character": "\u01ef", "name": "LATIN SMALL LETTER EZH WITH CARON", "nfd": "\u0292\u030c", "nfc": "\u01ef", "utf8_bytes": [2, 4]}]}
 {"index": "U+01F0", "entries": [{"character": "\u01f0", "name": "LATIN SMALL LETTER J WITH CARON", "nfd": "j\u030c", "nfc": "\u01f0", "utf8_bytes": [2, 3]}]}
 {"index": "U+01F4", "entries": [{"character": "\u01f4", "name": "LATIN CAPITAL LETTER G WITH ACUTE", "nfd": "G\u0301", "nfc": "\u01f4", "utf8_bytes": [2, 3]}]}
+{"index": "U+01F5", "entries": [{"character": "\u01f5", "name": "LATIN SMALL LETTER G WITH ACUTE", "nfd": "g\u0301", "nfc": "\u01f5", "utf8_bytes": [2, 3]}]}
