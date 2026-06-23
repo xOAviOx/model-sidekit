@@ -8,3 +8,4 @@
 {"index": "U+038A", "entries": [{"character": "\u038a", "name": "GREEK CAPITAL LETTER IOTA WITH TONOS", "nfd": "\u0399\u0301", "nfc": "\u038a", "utf8_bytes": [2, 4]}]}
 {"index": "U+038C", "entries": [{"character": "\u038c", "name": "GREEK CAPITAL LETTER OMICRON WITH TONOS", "nfd": "\u039f\u0301", "nfc": "\u038c", "utf8_bytes": [2, 4]}]}
 {"index": "U+038E", "entries": [{"character": "\u038e", "name": "GREEK CAPITAL LETTER UPSILON WITH TONOS", "nfd": "\u03a5\u0301", "nfc": "\u038e", "utf8_bytes": [2, 4]}]}
+{"index": "U+038F", "entries": [{"character": "\u038f", "name": "GREEK CAPITAL LETTER OMEGA WITH TONOS", "nfd": "\u03a9\u0301", "nfc": "\u038f", "utf8_bytes": [2, 4]}]}
