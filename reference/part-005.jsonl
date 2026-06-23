@@ -37,3 +37,4 @@
 {"index": "U+021E", "entries": [{"character": "\u021e", "name": "LATIN CAPITAL LETTER H WITH CARON", "nfd": "H\u030c", "nfc": "\u021e", "utf8_bytes": [2, 3]}]}
 {"index": "U+021F", "entries": [{"character": "\u021f", "name": "LATIN SMALL LETTER H WITH CARON", "nfd": "h\u030c", "nfc": "\u021f", "utf8_bytes": [2, 3]}]}
 {"index": "U+0226", "entries": [{"character": "\u0226", "name": "LATIN CAPITAL LETTER A WITH DOT ABOVE", "nfd": "A\u0307", "nfc": "\u0226", "utf8_bytes": [2, 3]}]}
+{"index": "U+0227", "entries": [{"character": "\u0227", "name": "LATIN SMALL LETTER A WITH DOT ABOVE", "nfd": "a\u0307", "nfc": "\u0227", "utf8_bytes": [2, 3]}]}
