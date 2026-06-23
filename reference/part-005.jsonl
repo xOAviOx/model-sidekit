@@ -4,3 +4,4 @@
 {"index": "U+01FB", "entries": [{"character": "\u01fb", "name": "LATIN SMALL LETTER A WITH RING ABOVE AND ACUTE", "nfd": "a\u030a\u0301", "nfc": "\u01fb", "utf8_bytes": [2, 5]}]}
 {"index": "U+01FC", "entries": [{"character": "\u01fc", "name": "LATIN CAPITAL LETTER AE WITH ACUTE", "nfd": "\u00c6\u0301", "nfc": "\u01fc", "utf8_bytes": [2, 4]}]}
 {"index": "U+01FD", "entries": [{"character": "\u01fd", "name": "LATIN SMALL LETTER AE WITH ACUTE", "nfd": "\u00e6\u0301", "nfc": "\u01fd", "utf8_bytes": [2, 4]}]}
+{"index": "U+01FE", "entries": [{"character": "\u01fe", "name": "LATIN CAPITAL LETTER O WITH STROKE AND ACUTE", "nfd": "\u00d8\u0301", "nfc": "\u01fe", "utf8_bytes": [2, 4]}]}
