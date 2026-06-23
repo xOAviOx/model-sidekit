@@ -17,3 +17,4 @@
 {"index": "U+03AE", "entries": [{"character": "\u03ae", "name": "GREEK SMALL LETTER ETA WITH TONOS", "nfd": "\u03b7\u0301", "nfc": "\u03ae", "utf8_bytes": [2, 4]}]}
 {"index": "U+03AF", "entries": [{"character": "\u03af", "name": "GREEK SMALL LETTER IOTA WITH TONOS", "nfd": "\u03b9\u0301", "nfc": "\u03af", "utf8_bytes": [2, 4]}]}
 {"index": "U+03B0", "entries": [{"character": "\u03b0", "name": "GREEK SMALL LETTER UPSILON WITH DIALYTIKA AND TONOS", "nfd": "\u03c5\u0308\u0301", "nfc": "\u03b0", "utf8_bytes": [2, 6]}]}
+{"index": "U+03CA", "entries": [{"character": "\u03ca", "name": "GREEK SMALL LETTER IOTA WITH DIALYTIKA", "nfd": "\u03b9\u0308", "nfc": "\u03ca", "utf8_bytes": [2, 4]}]}
