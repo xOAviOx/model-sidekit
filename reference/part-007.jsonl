@@ -7,3 +7,4 @@
 {"index": "U+04DE", "entries": [{"character": "\u04de", "name": "CYRILLIC CAPITAL LETTER ZE WITH DIAERESIS", "nfd": "\u0417\u0308", "nfc": "\u04de", "utf8_bytes": [2, 4]}]}
 {"index": "U+04DF", "entries": [{"character": "\u04df", "name": "CYRILLIC SMALL LETTER ZE WITH DIAERESIS", "nfd": "\u0437\u0308", "nfc": "\u04df", "utf8_bytes": [2, 4]}]}
 {"index": "U+04E2", "entries": [{"character": "\u04e2", "name": "CYRILLIC CAPITAL LETTER I WITH MACRON", "nfd": "\u0418\u0304", "nfc": "\u04e2", "utf8_bytes": [2, 4]}]}
+{"index": "U+04E3", "entries": [{"character": "\u04e3", "name": "CYRILLIC SMALL LETTER I WITH MACRON", "nfd": "\u0438\u0304", "nfc": "\u04e3", "utf8_bytes": [2, 4]}]}
