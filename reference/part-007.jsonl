@@ -3,3 +3,4 @@
 {"index": "U+04DA", "entries": [{"character": "\u04da", "name": "CYRILLIC CAPITAL LETTER SCHWA WITH DIAERESIS", "nfd": "\u04d8\u0308", "nfc": "\u04da", "utf8_bytes": [2, 4]}]}
 {"index": "U+04DB", "entries": [{"character": "\u04db", "name": "CYRILLIC SMALL LETTER SCHWA WITH DIAERESIS", "nfd": "\u04d9\u0308", "nfc": "\u04db", "utf8_bytes": [2, 4]}]}
 {"index": "U+04DC", "entries": [{"character": "\u04dc", "name": "CYRILLIC CAPITAL LETTER ZHE WITH DIAERESIS", "nfd": "\u0416\u0308", "nfc": "\u04dc", "utf8_bytes": [2, 4]}]}
+{"index": "U+04DD", "entries": [{"character": "\u04dd", "name": "CYRILLIC SMALL LETTER ZHE WITH DIAERESIS", "nfd": "\u0436\u0308", "nfc": "\u04dd", "utf8_bytes": [2, 4]}]}
