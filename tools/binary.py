@@ -1,0 +1,10 @@
+"""Evaluate binary predictions as truth and guess pairs."""
+
+
+def matrix(pairs):
+    """Count examples by truth row and prediction column."""
+    if not (all(a in (0, 1) and b in (0, 1) for a, b in pairs)):
+        raise ValueError("Expected all(a in (0,1) and b in (0,1) for a,b in pairs)")
+    return [
+        [sum(a == i and b == j for a, b in pairs) for j in range(2)] for i in range(2)
+    ]
