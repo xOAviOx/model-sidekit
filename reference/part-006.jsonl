@@ -44,3 +44,4 @@
 {"index": "U+0477", "entries": [{"character": "\u0477", "name": "CYRILLIC SMALL LETTER IZHITSA WITH DOUBLE GRAVE ACCENT", "nfd": "\u0475\u030f", "nfc": "\u0477", "utf8_bytes": [2, 4]}]}
 {"index": "U+04C1", "entries": [{"character": "\u04c1", "name": "CYRILLIC CAPITAL LETTER ZHE WITH BREVE", "nfd": "\u0416\u0306", "nfc": "\u04c1", "utf8_bytes": [2, 4]}]}
 {"index": "U+04C2", "entries": [{"character": "\u04c2", "name": "CYRILLIC SMALL LETTER ZHE WITH BREVE", "nfd": "\u0436\u0306", "nfc": "\u04c2", "utf8_bytes": [2, 4]}]}
+{"index": "U+04D0", "entries": [{"character": "\u04d0", "name": "CYRILLIC CAPITAL LETTER A WITH BREVE", "nfd": "\u0410\u0306", "nfc": "\u04d0", "utf8_bytes": [2, 4]}]}
