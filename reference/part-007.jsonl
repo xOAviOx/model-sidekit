@@ -31,3 +31,4 @@
 {"index": "U+0624", "entries": [{"character": "\u0624", "name": "ARABIC LETTER WAW WITH HAMZA ABOVE", "nfd": "\u0648\u0654", "nfc": "\u0624", "utf8_bytes": [2, 4]}]}
 {"index": "U+0625", "entries": [{"character": "\u0625", "name": "ARABIC LETTER ALEF WITH HAMZA BELOW", "nfd": "\u0627\u0655", "nfc": "\u0625", "utf8_bytes": [2, 4]}]}
 {"index": "U+0626", "entries": [{"character": "\u0626", "name": "ARABIC LETTER YEH WITH HAMZA ABOVE", "nfd": "\u064a\u0654", "nfc": "\u0626", "utf8_bytes": [2, 4]}]}
+{"index": "U+06C0", "entries": [{"character": "\u06c0", "name": "ARABIC LETTER HEH WITH YEH ABOVE", "nfd": "\u06d5\u0654", "nfc": "\u06c0", "utf8_bytes": [2, 4]}]}
