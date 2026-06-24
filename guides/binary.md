@@ -1,0 +1,15 @@
+# Evaluate binary predictions as truth and guess pairs
+
+[All projects](../README.md) · [Source](../tools/binary.py) · [Tests](../tests/test_binary.py)
+
+## `matrix`
+
+Count examples by truth row and prediction column.
+
+```sh
+python3 run.py binary matrix '[[1,1],[0,0],[1,0]]'
+```
+
+```json
+[[1, 0], [1, 1]]
+```

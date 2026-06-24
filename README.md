@@ -32,3 +32,4 @@ when the commits were created.
 | [logits](guides/logits.md) | Inspect a classifier output |
 | [uncertainty](guides/uncertainty.md) | Measure uncertainty from nonnegative weights |
 | [sampling](guides/sampling.md) | Tune decoding from scores |
+| [binary](guides/binary.md) | Evaluate binary predictions as truth and guess pairs |
