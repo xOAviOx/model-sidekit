@@ -26,3 +26,4 @@
 {"index": "U+04F5", "entries": [{"character": "\u04f5", "name": "CYRILLIC SMALL LETTER CHE WITH DIAERESIS", "nfd": "\u0447\u0308", "nfc": "\u04f5", "utf8_bytes": [2, 4]}]}
 {"index": "U+04F8", "entries": [{"character": "\u04f8", "name": "CYRILLIC CAPITAL LETTER YERU WITH DIAERESIS", "nfd": "\u042b\u0308", "nfc": "\u04f8", "utf8_bytes": [2, 4]}]}
 {"index": "U+04F9", "entries": [{"character": "\u04f9", "name": "CYRILLIC SMALL LETTER YERU WITH DIAERESIS", "nfd": "\u044b\u0308", "nfc": "\u04f9", "utf8_bytes": [2, 4]}]}
+{"index": "U+0622", "entries": [{"character": "\u0622", "name": "ARABIC LETTER ALEF WITH MADDA ABOVE", "nfd": "\u0627\u0653", "nfc": "\u0622", "utf8_bytes": [2, 4]}]}
