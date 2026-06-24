@@ -47,3 +47,4 @@
 {"index": "U+04D0", "entries": [{"character": "\u04d0", "name": "CYRILLIC CAPITAL LETTER A WITH BREVE", "nfd": "\u0410\u0306", "nfc": "\u04d0", "utf8_bytes": [2, 4]}]}
 {"index": "U+04D1", "entries": [{"character": "\u04d1", "name": "CYRILLIC SMALL LETTER A WITH BREVE", "nfd": "\u0430\u0306", "nfc": "\u04d1", "utf8_bytes": [2, 4]}]}
 {"index": "U+04D2", "entries": [{"character": "\u04d2", "name": "CYRILLIC CAPITAL LETTER A WITH DIAERESIS", "nfd": "\u0410\u0308", "nfc": "\u04d2", "utf8_bytes": [2, 4]}]}
+{"index": "U+04D3", "entries": [{"character": "\u04d3", "name": "CYRILLIC SMALL LETTER A WITH DIAERESIS", "nfd": "\u0430\u0308", "nfc": "\u04d3", "utf8_bytes": [2, 4]}]}
