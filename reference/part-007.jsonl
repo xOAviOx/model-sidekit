@@ -5,3 +5,4 @@
 {"index": "U+04DC", "entries": [{"character": "\u04dc", "name": "CYRILLIC CAPITAL LETTER ZHE WITH DIAERESIS", "nfd": "\u0416\u0308", "nfc": "\u04dc", "utf8_bytes": [2, 4]}]}
 {"index": "U+04DD", "entries": [{"character": "\u04dd", "name": "CYRILLIC SMALL LETTER ZHE WITH DIAERESIS", "nfd": "\u0436\u0308", "nfc": "\u04dd", "utf8_bytes": [2, 4]}]}
 {"index": "U+04DE", "entries": [{"character": "\u04de", "name": "CYRILLIC CAPITAL LETTER ZE WITH DIAERESIS", "nfd": "\u0417\u0308", "nfc": "\u04de", "utf8_bytes": [2, 4]}]}
+{"index": "U+04DF", "entries": [{"character": "\u04df", "name": "CYRILLIC SMALL LETTER ZE WITH DIAERESIS", "nfd": "\u0437\u0308", "nfc": "\u04df", "utf8_bytes": [2, 4]}]}
