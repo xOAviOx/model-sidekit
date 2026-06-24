@@ -45,3 +45,4 @@
 {"index": "U+04C1", "entries": [{"character": "\u04c1", "name": "CYRILLIC CAPITAL LETTER ZHE WITH BREVE", "nfd": "\u0416\u0306", "nfc": "\u04c1", "utf8_bytes": [2, 4]}]}
 {"index": "U+04C2", "entries": [{"character": "\u04c2", "name": "CYRILLIC SMALL LETTER ZHE WITH BREVE", "nfd": "\u0436\u0306", "nfc": "\u04c2", "utf8_bytes": [2, 4]}]}
 {"index": "U+04D0", "entries": [{"character": "\u04d0", "name": "CYRILLIC CAPITAL LETTER A WITH BREVE", "nfd": "\u0410\u0306", "nfc": "\u04d0", "utf8_bytes": [2, 4]}]}
+{"index": "U+04D1", "entries": [{"character": "\u04d1", "name": "CYRILLIC SMALL LETTER A WITH BREVE", "nfd": "\u0430\u0306", "nfc": "\u04d1", "utf8_bytes": [2, 4]}]}
