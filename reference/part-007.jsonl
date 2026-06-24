@@ -14,3 +14,4 @@
 {"index": "U+04E7", "entries": [{"character": "\u04e7", "name": "CYRILLIC SMALL LETTER O WITH DIAERESIS", "nfd": "\u043e\u0308", "nfc": "\u04e7", "utf8_bytes": [2, 4]}]}
 {"index": "U+04EA", "entries": [{"character": "\u04ea", "name": "CYRILLIC CAPITAL LETTER BARRED O WITH DIAERESIS", "nfd": "\u04e8\u0308", "nfc": "\u04ea", "utf8_bytes": [2, 4]}]}
 {"index": "U+04EB", "entries": [{"character": "\u04eb", "name": "CYRILLIC SMALL LETTER BARRED O WITH DIAERESIS", "nfd": "\u04e9\u0308", "nfc": "\u04eb", "utf8_bytes": [2, 4]}]}
+{"index": "U+04EC", "entries": [{"character": "\u04ec", "name": "CYRILLIC CAPITAL LETTER E WITH DIAERESIS", "nfd": "\u042d\u0308", "nfc": "\u04ec", "utf8_bytes": [2, 4]}]}
