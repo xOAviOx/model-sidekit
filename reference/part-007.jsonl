@@ -20,3 +20,4 @@
 {"index": "U+04EF", "entries": [{"character": "\u04ef", "name": "CYRILLIC SMALL LETTER U WITH MACRON", "nfd": "\u0443\u0304", "nfc": "\u04ef", "utf8_bytes": [2, 4]}]}
 {"index": "U+04F0", "entries": [{"character": "\u04f0", "name": "CYRILLIC CAPITAL LETTER U WITH DIAERESIS", "nfd": "\u0423\u0308", "nfc": "\u04f0", "utf8_bytes": [2, 4]}]}
 {"index": "U+04F1", "entries": [{"character": "\u04f1", "name": "CYRILLIC SMALL LETTER U WITH DIAERESIS", "nfd": "\u0443\u0308", "nfc": "\u04f1", "utf8_bytes": [2, 4]}]}
+{"index": "U+04F2", "entries": [{"character": "\u04f2", "name": "CYRILLIC CAPITAL LETTER U WITH DOUBLE ACUTE", "nfd": "\u0423\u030b", "nfc": "\u04f2", "utf8_bytes": [2, 4]}]}
