@@ -13,3 +13,15 @@ python3 run.py binary matrix '[[1,1],[0,0],[1,0]]'
 ```json
 [[1, 0], [1, 1]]
 ```
+
+## `precision`
+
+Score positive guesses with zero for no guesses.
+
+```sh
+python3 run.py binary precision '[[1,1],[0,0],[1,0]]'
+```
+
+```json
+1.0
+```
