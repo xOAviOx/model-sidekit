@@ -28,3 +28,4 @@
 {"index": "U+04F9", "entries": [{"character": "\u04f9", "name": "CYRILLIC SMALL LETTER YERU WITH DIAERESIS", "nfd": "\u044b\u0308", "nfc": "\u04f9", "utf8_bytes": [2, 4]}]}
 {"index": "U+0622", "entries": [{"character": "\u0622", "name": "ARABIC LETTER ALEF WITH MADDA ABOVE", "nfd": "\u0627\u0653", "nfc": "\u0622", "utf8_bytes": [2, 4]}]}
 {"index": "U+0623", "entries": [{"character": "\u0623", "name": "ARABIC LETTER ALEF WITH HAMZA ABOVE", "nfd": "\u0627\u0654", "nfc": "\u0623", "utf8_bytes": [2, 4]}]}
+{"index": "U+0624", "entries": [{"character": "\u0624", "name": "ARABIC LETTER WAW WITH HAMZA ABOVE", "nfd": "\u0648\u0654", "nfc": "\u0624", "utf8_bytes": [2, 4]}]}
