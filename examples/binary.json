@@ -1,0 +1,28 @@
+{
+  "matrix-all-negative": {
+    "input": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "output": {
+      "matrix": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "precision": 0.0,
+      "recall": 0.0
+    }
+  }
+}
