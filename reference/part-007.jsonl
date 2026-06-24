@@ -33,3 +33,4 @@
 {"index": "U+0626", "entries": [{"character": "\u0626", "name": "ARABIC LETTER YEH WITH HAMZA ABOVE", "nfd": "\u064a\u0654", "nfc": "\u0626", "utf8_bytes": [2, 4]}]}
 {"index": "U+06C0", "entries": [{"character": "\u06c0", "name": "ARABIC LETTER HEH WITH YEH ABOVE", "nfd": "\u06d5\u0654", "nfc": "\u06c0", "utf8_bytes": [2, 4]}]}
 {"index": "U+06C2", "entries": [{"character": "\u06c2", "name": "ARABIC LETTER HEH GOAL WITH HAMZA ABOVE", "nfd": "\u06c1\u0654", "nfc": "\u06c2", "utf8_bytes": [2, 4]}]}
+{"index": "U+06D3", "entries": [{"character": "\u06d3", "name": "ARABIC LETTER YEH BARREE WITH HAMZA ABOVE", "nfd": "\u06d2\u0654", "nfc": "\u06d3", "utf8_bytes": [2, 4]}]}
