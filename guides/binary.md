@@ -25,3 +25,15 @@ python3 run.py binary precision '[[1,1],[0,0],[1,0]]'
 ```json
 1.0
 ```
+
+## `recall`
+
+Score positive coverage with zero for no positives.
+
+```sh
+python3 run.py binary recall '[[1,1],[0,0],[1,0]]'
+```
+
+```json
+0.5
+```
