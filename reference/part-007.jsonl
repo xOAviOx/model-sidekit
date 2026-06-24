@@ -10,3 +10,4 @@
 {"index": "U+04E3", "entries": [{"character": "\u04e3", "name": "CYRILLIC SMALL LETTER I WITH MACRON", "nfd": "\u0438\u0304", "nfc": "\u04e3", "utf8_bytes": [2, 4]}]}
 {"index": "U+04E4", "entries": [{"character": "\u04e4", "name": "CYRILLIC CAPITAL LETTER I WITH DIAERESIS", "nfd": "\u0418\u0308", "nfc": "\u04e4", "utf8_bytes": [2, 4]}]}
 {"index": "U+04E5", "entries": [{"character": "\u04e5", "name": "CYRILLIC SMALL LETTER I WITH DIAERESIS", "nfd": "\u0438\u0308", "nfc": "\u04e5", "utf8_bytes": [2, 4]}]}
+{"index": "U+04E6", "entries": [{"character": "\u04e6", "name": "CYRILLIC CAPITAL LETTER O WITH DIAERESIS", "nfd": "\u041e\u0308", "nfc": "\u04e6", "utf8_bytes": [2, 4]}]}
