@@ -14,3 +14,9 @@ def precision(pairs):
     """Score positive guesses with zero for no guesses."""
     (_, fp), (_, tp) = matrix(pairs)
     return tp / (tp + fp or 1)
+
+
+def recall(pairs):
+    """Score positive coverage with zero for no positives."""
+    _, (fn, tp) = matrix(pairs)
+    return tp / (tp + fn or 1)
