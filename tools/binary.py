@@ -8,3 +8,9 @@ def matrix(pairs):
     return [
         [sum(a == i and b == j for a, b in pairs) for j in range(2)] for i in range(2)
     ]
+
+
+def precision(pairs):
+    """Score positive guesses with zero for no guesses."""
+    (_, fp), (_, tp) = matrix(pairs)
+    return tp / (tp + fp or 1)
