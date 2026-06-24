@@ -16,3 +16,4 @@
 {"index": "U+04EB", "entries": [{"character": "\u04eb", "name": "CYRILLIC SMALL LETTER BARRED O WITH DIAERESIS", "nfd": "\u04e9\u0308", "nfc": "\u04eb", "utf8_bytes": [2, 4]}]}
 {"index": "U+04EC", "entries": [{"character": "\u04ec", "name": "CYRILLIC CAPITAL LETTER E WITH DIAERESIS", "nfd": "\u042d\u0308", "nfc": "\u04ec", "utf8_bytes": [2, 4]}]}
 {"index": "U+04ED", "entries": [{"character": "\u04ed", "name": "CYRILLIC SMALL LETTER E WITH DIAERESIS", "nfd": "\u044d\u0308", "nfc": "\u04ed", "utf8_bytes": [2, 4]}]}
+{"index": "U+04EE", "entries": [{"character": "\u04ee", "name": "CYRILLIC CAPITAL LETTER U WITH MACRON", "nfd": "\u0423\u0304", "nfc": "\u04ee", "utf8_bytes": [2, 4]}]}
