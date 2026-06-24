@@ -1,0 +1,9 @@
+import unittest
+
+from tools import binary
+
+
+class TestBinary(unittest.TestCase):
+    def test_matrix(self):
+        result = binary.matrix([[0, 1], [1, 1], [1, 0], [0, 0]])
+        self.assertEqual(result, [[1, 1], [1, 1]])
