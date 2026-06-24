@@ -24,3 +24,4 @@
 {"index": "U+04F3", "entries": [{"character": "\u04f3", "name": "CYRILLIC SMALL LETTER U WITH DOUBLE ACUTE", "nfd": "\u0443\u030b", "nfc": "\u04f3", "utf8_bytes": [2, 4]}]}
 {"index": "U+04F4", "entries": [{"character": "\u04f4", "name": "CYRILLIC CAPITAL LETTER CHE WITH DIAERESIS", "nfd": "\u0427\u0308", "nfc": "\u04f4", "utf8_bytes": [2, 4]}]}
 {"index": "U+04F5", "entries": [{"character": "\u04f5", "name": "CYRILLIC SMALL LETTER CHE WITH DIAERESIS", "nfd": "\u0447\u0308", "nfc": "\u04f5", "utf8_bytes": [2, 4]}]}
+{"index": "U+04F8", "entries": [{"character": "\u04f8", "name": "CYRILLIC CAPITAL LETTER YERU WITH DIAERESIS", "nfd": "\u042b\u0308", "nfc": "\u04f8", "utf8_bytes": [2, 4]}]}
