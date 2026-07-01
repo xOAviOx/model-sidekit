@@ -36,3 +36,4 @@
 {"index": "U+1E1A", "entries": [{"character": "\u1e1a", "name": "LATIN CAPITAL LETTER E WITH TILDE BELOW", "nfd": "E\u0330", "nfc": "\u1e1a", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E1B", "entries": [{"character": "\u1e1b", "name": "LATIN SMALL LETTER E WITH TILDE BELOW", "nfd": "e\u0330", "nfc": "\u1e1b", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E1C", "entries": [{"character": "\u1e1c", "name": "LATIN CAPITAL LETTER E WITH CEDILLA AND BREVE", "nfd": "E\u0327\u0306", "nfc": "\u1e1c", "utf8_bytes": [3, 5]}]}
+{"index": "U+1E1D", "entries": [{"character": "\u1e1d", "name": "LATIN SMALL LETTER E WITH CEDILLA AND BREVE", "nfd": "e\u0327\u0306", "nfc": "\u1e1d", "utf8_bytes": [3, 5]}]}
