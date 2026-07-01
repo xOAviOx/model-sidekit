@@ -32,3 +32,9 @@ def specificity(pairs):
     """Measure negative recall with zero for no negatives."""
     (tn, fp), _ = matrix(pairs)
     return tn / (tn + fp or 1)
+
+
+def accuracy(pairs):
+    """Score exact matches."""
+    (tn, _), (_, tp) = matrix(pairs)
+    return (tn + tp) / len(pairs)
