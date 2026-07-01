@@ -45,3 +45,4 @@
 {"index": "U+095D", "entries": [{"character": "\u095d", "name": "DEVANAGARI LETTER RHA", "nfd": "\u0922\u093c", "nfc": "\u0922\u093c", "utf8_bytes": [3, 6]}]}
 {"index": "U+095E", "entries": [{"character": "\u095e", "name": "DEVANAGARI LETTER FA", "nfd": "\u092b\u093c", "nfc": "\u092b\u093c", "utf8_bytes": [3, 6]}]}
 {"index": "U+095F", "entries": [{"character": "\u095f", "name": "DEVANAGARI LETTER YYA", "nfd": "\u092f\u093c", "nfc": "\u092f\u093c", "utf8_bytes": [3, 6]}]}
+{"index": "U+09CB", "entries": [{"character": "\u09cb", "name": "BENGALI VOWEL SIGN O", "nfd": "\u09c7\u09be", "nfc": "\u09cb", "utf8_bytes": [3, 6]}]}
