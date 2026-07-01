@@ -30,3 +30,4 @@
 {"index": "U+0DDE", "entries": [{"character": "\u0dde", "name": "SINHALA VOWEL SIGN KOMBUVA HAA GAYANUKITTA", "nfd": "\u0dd9\u0ddf", "nfc": "\u0dde", "utf8_bytes": [3, 6]}]}
 {"index": "U+0F43", "entries": [{"character": "\u0f43", "name": "TIBETAN LETTER GHA", "nfd": "\u0f42\u0fb7", "nfc": "\u0f42\u0fb7", "utf8_bytes": [3, 6]}]}
 {"index": "U+0F4D", "entries": [{"character": "\u0f4d", "name": "TIBETAN LETTER DDHA", "nfd": "\u0f4c\u0fb7", "nfc": "\u0f4c\u0fb7", "utf8_bytes": [3, 6]}]}
+{"index": "U+0F52", "entries": [{"character": "\u0f52", "name": "TIBETAN LETTER DHA", "nfd": "\u0f51\u0fb7", "nfc": "\u0f51\u0fb7", "utf8_bytes": [3, 6]}]}
