@@ -18,3 +18,4 @@
 {"index": "U+1E3A", "entries": [{"character": "\u1e3a", "name": "LATIN CAPITAL LETTER L WITH LINE BELOW", "nfd": "L\u0331", "nfc": "\u1e3a", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E3B", "entries": [{"character": "\u1e3b", "name": "LATIN SMALL LETTER L WITH LINE BELOW", "nfd": "l\u0331", "nfc": "\u1e3b", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E3C", "entries": [{"character": "\u1e3c", "name": "LATIN CAPITAL LETTER L WITH CIRCUMFLEX BELOW", "nfd": "L\u032d", "nfc": "\u1e3c", "utf8_bytes": [3, 3]}]}
+{"index": "U+1E3D", "entries": [{"character": "\u1e3d", "name": "LATIN SMALL LETTER L WITH CIRCUMFLEX BELOW", "nfd": "l\u032d", "nfc": "\u1e3d", "utf8_bytes": [3, 3]}]}
