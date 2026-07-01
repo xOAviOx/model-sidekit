@@ -19,3 +19,4 @@
 {"index": "U+1E09", "entries": [{"character": "\u1e09", "name": "LATIN SMALL LETTER C WITH CEDILLA AND ACUTE", "nfd": "c\u0327\u0301", "nfc": "\u1e09", "utf8_bytes": [3, 5]}]}
 {"index": "U+1E0A", "entries": [{"character": "\u1e0a", "name": "LATIN CAPITAL LETTER D WITH DOT ABOVE", "nfd": "D\u0307", "nfc": "\u1e0a", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E0B", "entries": [{"character": "\u1e0b", "name": "LATIN SMALL LETTER D WITH DOT ABOVE", "nfd": "d\u0307", "nfc": "\u1e0b", "utf8_bytes": [3, 3]}]}
+{"index": "U+1E0C", "entries": [{"character": "\u1e0c", "name": "LATIN CAPITAL LETTER D WITH DOT BELOW", "nfd": "D\u0323", "nfc": "\u1e0c", "utf8_bytes": [3, 3]}]}
