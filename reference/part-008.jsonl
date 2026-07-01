@@ -11,3 +11,4 @@
 {"index": "U+0B4C", "entries": [{"character": "\u0b4c", "name": "ORIYA VOWEL SIGN AU", "nfd": "\u0b47\u0b57", "nfc": "\u0b4c", "utf8_bytes": [3, 6]}]}
 {"index": "U+0B5C", "entries": [{"character": "\u0b5c", "name": "ORIYA LETTER RRA", "nfd": "\u0b21\u0b3c", "nfc": "\u0b21\u0b3c", "utf8_bytes": [3, 6]}]}
 {"index": "U+0B5D", "entries": [{"character": "\u0b5d", "name": "ORIYA LETTER RHA", "nfd": "\u0b22\u0b3c", "nfc": "\u0b22\u0b3c", "utf8_bytes": [3, 6]}]}
+{"index": "U+0B94", "entries": [{"character": "\u0b94", "name": "TAMIL LETTER AU", "nfd": "\u0b92\u0bd7", "nfc": "\u0b94", "utf8_bytes": [3, 6]}]}
