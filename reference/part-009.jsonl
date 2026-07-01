@@ -25,3 +25,4 @@
 {"index": "U+1E0F", "entries": [{"character": "\u1e0f", "name": "LATIN SMALL LETTER D WITH LINE BELOW", "nfd": "d\u0331", "nfc": "\u1e0f", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E10", "entries": [{"character": "\u1e10", "name": "LATIN CAPITAL LETTER D WITH CEDILLA", "nfd": "D\u0327", "nfc": "\u1e10", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E11", "entries": [{"character": "\u1e11", "name": "LATIN SMALL LETTER D WITH CEDILLA", "nfd": "d\u0327", "nfc": "\u1e11", "utf8_bytes": [3, 3]}]}
+{"index": "U+1E12", "entries": [{"character": "\u1e12", "name": "LATIN CAPITAL LETTER D WITH CIRCUMFLEX BELOW", "nfd": "D\u032d", "nfc": "\u1e12", "utf8_bytes": [3, 3]}]}
