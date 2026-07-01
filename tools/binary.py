@@ -26,3 +26,9 @@ def f1(pairs):
     """Combine precision and recall harmonically."""
     p, r = precision(pairs), recall(pairs)
     return 2 * p * r / (p + r or 1)
+
+
+def specificity(pairs):
+    """Measure negative recall with zero for no negatives."""
+    (tn, fp), _ = matrix(pairs)
+    return tn / (tn + fp or 1)
