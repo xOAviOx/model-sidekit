@@ -23,3 +23,7 @@ class TestBinary(unittest.TestCase):
     def test_specificity(self):
         result = binary.specificity([[1, 1], [1, 0], [0, 0]])
         self.assertEqual(result, 1)
+
+    def test_accuracy(self):
+        result = binary.accuracy([[1, 1], [1, 0], [0, 0]])
+        self.assertAlmostEqual(result, 2 / 3)
