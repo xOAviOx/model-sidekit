@@ -6,3 +6,4 @@
 {"index": "U+1B3D", "entries": [{"character": "\u1b3d", "name": "BALINESE VOWEL SIGN LA LENGA TEDUNG", "nfd": "\u1b3c\u1b35", "nfc": "\u1b3d", "utf8_bytes": [3, 6]}]}
 {"index": "U+1B40", "entries": [{"character": "\u1b40", "name": "BALINESE VOWEL SIGN TALING TEDUNG", "nfd": "\u1b3e\u1b35", "nfc": "\u1b40", "utf8_bytes": [3, 6]}]}
 {"index": "U+1B41", "entries": [{"character": "\u1b41", "name": "BALINESE VOWEL SIGN TALING REPA TEDUNG", "nfd": "\u1b3f\u1b35", "nfc": "\u1b41", "utf8_bytes": [3, 6]}]}
+{"index": "U+1B43", "entries": [{"character": "\u1b43", "name": "BALINESE VOWEL SIGN PEPET TEDUNG", "nfd": "\u1b42\u1b35", "nfc": "\u1b43", "utf8_bytes": [3, 6]}]}
