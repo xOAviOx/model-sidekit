@@ -61,3 +61,15 @@ python3 run.py binary specificity '[[0,1],[1,1],[1,1]]'
 ```json
 0.0
 ```
+
+## `accuracy`
+
+Score exact matches.
+
+```sh
+python3 run.py binary accuracy '[[0,1],[1,1],[1,1]]'
+```
+
+```json
+0.6666666666666666
+```
