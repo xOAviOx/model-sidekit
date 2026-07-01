@@ -109,5 +109,26 @@
       "specificity": 0.0,
       "accuracy": 0.5
     }
+  },
+  "f1-mixed-negative": {
+    "input": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "output": {
+      "f1": 0.0,
+      "specificity": 1.0,
+      "accuracy": 0.6666666666666666
+    }
   }
 }
