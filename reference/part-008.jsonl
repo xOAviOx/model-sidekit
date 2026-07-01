@@ -16,3 +16,4 @@
 {"index": "U+0BCB", "entries": [{"character": "\u0bcb", "name": "TAMIL VOWEL SIGN OO", "nfd": "\u0bc7\u0bbe", "nfc": "\u0bcb", "utf8_bytes": [3, 6]}]}
 {"index": "U+0BCC", "entries": [{"character": "\u0bcc", "name": "TAMIL VOWEL SIGN AU", "nfd": "\u0bc6\u0bd7", "nfc": "\u0bcc", "utf8_bytes": [3, 6]}]}
 {"index": "U+0C48", "entries": [{"character": "\u0c48", "name": "TELUGU VOWEL SIGN AI", "nfd": "\u0c46\u0c56", "nfc": "\u0c48", "utf8_bytes": [3, 6]}]}
+{"index": "U+0CC0", "entries": [{"character": "\u0cc0", "name": "KANNADA VOWEL SIGN II", "nfd": "\u0cbf\u0cd5", "nfc": "\u0cc0", "utf8_bytes": [3, 6]}]}
