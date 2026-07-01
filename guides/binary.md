@@ -37,3 +37,15 @@ python3 run.py binary recall '[[1,1],[0,0],[1,0]]'
 ```json
 0.5
 ```
+
+## `f1`
+
+Combine precision and recall harmonically.
+
+```sh
+python3 run.py binary f1 '[[0,1],[1,1],[1,1]]'
+```
+
+```json
+0.8
+```
