@@ -11,3 +11,4 @@
 {"index": "U+1E33", "entries": [{"character": "\u1e33", "name": "LATIN SMALL LETTER K WITH DOT BELOW", "nfd": "k\u0323", "nfc": "\u1e33", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E34", "entries": [{"character": "\u1e34", "name": "LATIN CAPITAL LETTER K WITH LINE BELOW", "nfd": "K\u0331", "nfc": "\u1e34", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E35", "entries": [{"character": "\u1e35", "name": "LATIN SMALL LETTER K WITH LINE BELOW", "nfd": "k\u0331", "nfc": "\u1e35", "utf8_bytes": [3, 3]}]}
+{"index": "U+1E36", "entries": [{"character": "\u1e36", "name": "LATIN CAPITAL LETTER L WITH DOT BELOW", "nfd": "L\u0323", "nfc": "\u1e36", "utf8_bytes": [3, 3]}]}
