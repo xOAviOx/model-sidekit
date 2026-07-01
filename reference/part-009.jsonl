@@ -15,3 +15,4 @@
 {"index": "U+1E05", "entries": [{"character": "\u1e05", "name": "LATIN SMALL LETTER B WITH DOT BELOW", "nfd": "b\u0323", "nfc": "\u1e05", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E06", "entries": [{"character": "\u1e06", "name": "LATIN CAPITAL LETTER B WITH LINE BELOW", "nfd": "B\u0331", "nfc": "\u1e06", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E07", "entries": [{"character": "\u1e07", "name": "LATIN SMALL LETTER B WITH LINE BELOW", "nfd": "b\u0331", "nfc": "\u1e07", "utf8_bytes": [3, 3]}]}
+{"index": "U+1E08", "entries": [{"character": "\u1e08", "name": "LATIN CAPITAL LETTER C WITH CEDILLA AND ACUTE", "nfd": "C\u0327\u0301", "nfc": "\u1e08", "utf8_bytes": [3, 5]}]}
