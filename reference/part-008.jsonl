@@ -13,3 +13,4 @@
 {"index": "U+0B5D", "entries": [{"character": "\u0b5d", "name": "ORIYA LETTER RHA", "nfd": "\u0b22\u0b3c", "nfc": "\u0b22\u0b3c", "utf8_bytes": [3, 6]}]}
 {"index": "U+0B94", "entries": [{"character": "\u0b94", "name": "TAMIL LETTER AU", "nfd": "\u0b92\u0bd7", "nfc": "\u0b94", "utf8_bytes": [3, 6]}]}
 {"index": "U+0BCA", "entries": [{"character": "\u0bca", "name": "TAMIL VOWEL SIGN O", "nfd": "\u0bc6\u0bbe", "nfc": "\u0bca", "utf8_bytes": [3, 6]}]}
+{"index": "U+0BCB", "entries": [{"character": "\u0bcb", "name": "TAMIL VOWEL SIGN OO", "nfd": "\u0bc7\u0bbe", "nfc": "\u0bcb", "utf8_bytes": [3, 6]}]}
