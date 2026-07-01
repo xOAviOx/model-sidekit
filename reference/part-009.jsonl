@@ -1,3 +1,4 @@
 {"index": "U+1B0A", "entries": [{"character": "\u1b0a", "name": "BALINESE LETTER UKARA TEDUNG", "nfd": "\u1b09\u1b35", "nfc": "\u1b0a", "utf8_bytes": [3, 6]}]}
 {"index": "U+1B0C", "entries": [{"character": "\u1b0c", "name": "BALINESE LETTER RA REPA TEDUNG", "nfd": "\u1b0b\u1b35", "nfc": "\u1b0c", "utf8_bytes": [3, 6]}]}
 {"index": "U+1B0E", "entries": [{"character": "\u1b0e", "name": "BALINESE LETTER LA LENGA TEDUNG", "nfd": "\u1b0d\u1b35", "nfc": "\u1b0e", "utf8_bytes": [3, 6]}]}
+{"index": "U+1B12", "entries": [{"character": "\u1b12", "name": "BALINESE LETTER OKARA TEDUNG", "nfd": "\u1b11\u1b35", "nfc": "\u1b12", "utf8_bytes": [3, 6]}]}
