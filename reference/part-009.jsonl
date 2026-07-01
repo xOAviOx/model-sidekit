@@ -10,3 +10,4 @@
 {"index": "U+1E00", "entries": [{"character": "\u1e00", "name": "LATIN CAPITAL LETTER A WITH RING BELOW", "nfd": "A\u0325", "nfc": "\u1e00", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E01", "entries": [{"character": "\u1e01", "name": "LATIN SMALL LETTER A WITH RING BELOW", "nfd": "a\u0325", "nfc": "\u1e01", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E02", "entries": [{"character": "\u1e02", "name": "LATIN CAPITAL LETTER B WITH DOT ABOVE", "nfd": "B\u0307", "nfc": "\u1e02", "utf8_bytes": [3, 3]}]}
+{"index": "U+1E03", "entries": [{"character": "\u1e03", "name": "LATIN SMALL LETTER B WITH DOT ABOVE", "nfd": "b\u0307", "nfc": "\u1e03", "utf8_bytes": [3, 3]}]}
