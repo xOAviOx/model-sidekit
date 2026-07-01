@@ -44,3 +44,4 @@
 {"index": "U+0FA2", "entries": [{"character": "\u0fa2", "name": "TIBETAN SUBJOINED LETTER DHA", "nfd": "\u0fa1\u0fb7", "nfc": "\u0fa1\u0fb7", "utf8_bytes": [3, 6]}]}
 {"index": "U+0FA7", "entries": [{"character": "\u0fa7", "name": "TIBETAN SUBJOINED LETTER BHA", "nfd": "\u0fa6\u0fb7", "nfc": "\u0fa6\u0fb7", "utf8_bytes": [3, 6]}]}
 {"index": "U+0FAC", "entries": [{"character": "\u0fac", "name": "TIBETAN SUBJOINED LETTER DZHA", "nfd": "\u0fab\u0fb7", "nfc": "\u0fab\u0fb7", "utf8_bytes": [3, 6]}]}
+{"index": "U+0FB9", "entries": [{"character": "\u0fb9", "name": "TIBETAN SUBJOINED LETTER KSSA", "nfd": "\u0f90\u0fb5", "nfc": "\u0f90\u0fb5", "utf8_bytes": [3, 6]}]}
