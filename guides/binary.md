@@ -49,3 +49,15 @@ python3 run.py binary f1 '[[0,1],[1,1],[1,1]]'
 ```json
 0.8
 ```
+
+## `specificity`
+
+Measure negative recall with zero for no negatives.
+
+```sh
+python3 run.py binary specificity '[[0,1],[1,1],[1,1]]'
+```
+
+```json
+0.0
+```
