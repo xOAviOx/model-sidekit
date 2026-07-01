@@ -41,3 +41,4 @@
 {"index": "U+0F81", "entries": [{"character": "\u0f81", "name": "TIBETAN VOWEL SIGN REVERSED II", "nfd": "\u0f71\u0f80", "nfc": "\u0f71\u0f80", "utf8_bytes": [3, 6]}]}
 {"index": "U+0F93", "entries": [{"character": "\u0f93", "name": "TIBETAN SUBJOINED LETTER GHA", "nfd": "\u0f92\u0fb7", "nfc": "\u0f92\u0fb7", "utf8_bytes": [3, 6]}]}
 {"index": "U+0F9D", "entries": [{"character": "\u0f9d", "name": "TIBETAN SUBJOINED LETTER DDHA", "nfd": "\u0f9c\u0fb7", "nfc": "\u0f9c\u0fb7", "utf8_bytes": [3, 6]}]}
+{"index": "U+0FA2", "entries": [{"character": "\u0fa2", "name": "TIBETAN SUBJOINED LETTER DHA", "nfd": "\u0fa1\u0fb7", "nfc": "\u0fa1\u0fb7", "utf8_bytes": [3, 6]}]}
