@@ -40,3 +40,4 @@
 {"index": "U+0958", "entries": [{"character": "\u0958", "name": "DEVANAGARI LETTER QA", "nfd": "\u0915\u093c", "nfc": "\u0915\u093c", "utf8_bytes": [3, 6]}]}
 {"index": "U+0959", "entries": [{"character": "\u0959", "name": "DEVANAGARI LETTER KHHA", "nfd": "\u0916\u093c", "nfc": "\u0916\u093c", "utf8_bytes": [3, 6]}]}
 {"index": "U+095A", "entries": [{"character": "\u095a", "name": "DEVANAGARI LETTER GHHA", "nfd": "\u0917\u093c", "nfc": "\u0917\u093c", "utf8_bytes": [3, 6]}]}
+{"index": "U+095B", "entries": [{"character": "\u095b", "name": "DEVANAGARI LETTER ZA", "nfd": "\u091c\u093c", "nfc": "\u091c\u093c", "utf8_bytes": [3, 6]}]}
