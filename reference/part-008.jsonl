@@ -26,3 +26,4 @@
 {"index": "U+0D4C", "entries": [{"character": "\u0d4c", "name": "MALAYALAM VOWEL SIGN AU", "nfd": "\u0d46\u0d57", "nfc": "\u0d4c", "utf8_bytes": [3, 6]}]}
 {"index": "U+0DDA", "entries": [{"character": "\u0dda", "name": "SINHALA VOWEL SIGN DIGA KOMBUVA", "nfd": "\u0dd9\u0dca", "nfc": "\u0dda", "utf8_bytes": [3, 6]}]}
 {"index": "U+0DDC", "entries": [{"character": "\u0ddc", "name": "SINHALA VOWEL SIGN KOMBUVA HAA AELA-PILLA", "nfd": "\u0dd9\u0dcf", "nfc": "\u0ddc", "utf8_bytes": [3, 6]}]}
+{"index": "U+0DDD", "entries": [{"character": "\u0ddd", "name": "SINHALA VOWEL SIGN KOMBUVA HAA DIGA AELA-PILLA", "nfd": "\u0dd9\u0dcf\u0dca", "nfc": "\u0ddd", "utf8_bytes": [3, 9]}]}
