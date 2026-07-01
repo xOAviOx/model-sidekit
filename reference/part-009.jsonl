@@ -31,3 +31,4 @@
 {"index": "U+1E15", "entries": [{"character": "\u1e15", "name": "LATIN SMALL LETTER E WITH MACRON AND GRAVE", "nfd": "e\u0304\u0300", "nfc": "\u1e15", "utf8_bytes": [3, 5]}]}
 {"index": "U+1E16", "entries": [{"character": "\u1e16", "name": "LATIN CAPITAL LETTER E WITH MACRON AND ACUTE", "nfd": "E\u0304\u0301", "nfc": "\u1e16", "utf8_bytes": [3, 5]}]}
 {"index": "U+1E17", "entries": [{"character": "\u1e17", "name": "LATIN SMALL LETTER E WITH MACRON AND ACUTE", "nfd": "e\u0304\u0301", "nfc": "\u1e17", "utf8_bytes": [3, 5]}]}
+{"index": "U+1E18", "entries": [{"character": "\u1e18", "name": "LATIN CAPITAL LETTER E WITH CIRCUMFLEX BELOW", "nfd": "E\u032d", "nfc": "\u1e18", "utf8_bytes": [3, 3]}]}
