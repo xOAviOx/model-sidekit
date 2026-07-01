@@ -47,3 +47,4 @@
 {"index": "U+0FB9", "entries": [{"character": "\u0fb9", "name": "TIBETAN SUBJOINED LETTER KSSA", "nfd": "\u0f90\u0fb5", "nfc": "\u0f90\u0fb5", "utf8_bytes": [3, 6]}]}
 {"index": "U+1026", "entries": [{"character": "\u1026", "name": "MYANMAR LETTER UU", "nfd": "\u1025\u102e", "nfc": "\u1026", "utf8_bytes": [3, 6]}]}
 {"index": "U+1B06", "entries": [{"character": "\u1b06", "name": "BALINESE LETTER AKARA TEDUNG", "nfd": "\u1b05\u1b35", "nfc": "\u1b06", "utf8_bytes": [3, 6]}]}
+{"index": "U+1B08", "entries": [{"character": "\u1b08", "name": "BALINESE LETTER IKARA TEDUNG", "nfd": "\u1b07\u1b35", "nfc": "\u1b08", "utf8_bytes": [3, 6]}]}
