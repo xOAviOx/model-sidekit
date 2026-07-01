@@ -20,3 +20,9 @@ def recall(pairs):
     """Score positive coverage with zero for no positives."""
     _, (fn, tp) = matrix(pairs)
     return tp / (tp + fn or 1)
+
+
+def f1(pairs):
+    """Combine precision and recall harmonically."""
+    p, r = precision(pairs), recall(pairs)
+    return 2 * p * r / (p + r or 1)
