@@ -5,3 +5,4 @@
 {"index": "U+0A59", "entries": [{"character": "\u0a59", "name": "GURMUKHI LETTER KHHA", "nfd": "\u0a16\u0a3c", "nfc": "\u0a16\u0a3c", "utf8_bytes": [3, 6]}]}
 {"index": "U+0A5A", "entries": [{"character": "\u0a5a", "name": "GURMUKHI LETTER GHHA", "nfd": "\u0a17\u0a3c", "nfc": "\u0a17\u0a3c", "utf8_bytes": [3, 6]}]}
 {"index": "U+0A5B", "entries": [{"character": "\u0a5b", "name": "GURMUKHI LETTER ZA", "nfd": "\u0a1c\u0a3c", "nfc": "\u0a1c\u0a3c", "utf8_bytes": [3, 6]}]}
+{"index": "U+0A5E", "entries": [{"character": "\u0a5e", "name": "GURMUKHI LETTER FA", "nfd": "\u0a2b\u0a3c", "nfc": "\u0a2b\u0a3c", "utf8_bytes": [3, 6]}]}
