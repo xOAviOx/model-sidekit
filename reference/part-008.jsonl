@@ -2,3 +2,4 @@
 {"index": "U+09DF", "entries": [{"character": "\u09df", "name": "BENGALI LETTER YYA", "nfd": "\u09af\u09bc", "nfc": "\u09af\u09bc", "utf8_bytes": [3, 6]}]}
 {"index": "U+0A33", "entries": [{"character": "\u0a33", "name": "GURMUKHI LETTER LLA", "nfd": "\u0a32\u0a3c", "nfc": "\u0a32\u0a3c", "utf8_bytes": [3, 6]}]}
 {"index": "U+0A36", "entries": [{"character": "\u0a36", "name": "GURMUKHI LETTER SHA", "nfd": "\u0a38\u0a3c", "nfc": "\u0a38\u0a3c", "utf8_bytes": [3, 6]}]}
+{"index": "U+0A59", "entries": [{"character": "\u0a59", "name": "GURMUKHI LETTER KHHA", "nfd": "\u0a16\u0a3c", "nfc": "\u0a16\u0a3c", "utf8_bytes": [3, 6]}]}
