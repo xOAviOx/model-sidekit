@@ -23,3 +23,4 @@
 {"index": "U+1E3F", "entries": [{"character": "\u1e3f", "name": "LATIN SMALL LETTER M WITH ACUTE", "nfd": "m\u0301", "nfc": "\u1e3f", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E40", "entries": [{"character": "\u1e40", "name": "LATIN CAPITAL LETTER M WITH DOT ABOVE", "nfd": "M\u0307", "nfc": "\u1e40", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E41", "entries": [{"character": "\u1e41", "name": "LATIN SMALL LETTER M WITH DOT ABOVE", "nfd": "m\u0307", "nfc": "\u1e41", "utf8_bytes": [3, 3]}]}
+{"index": "U+1E42", "entries": [{"character": "\u1e42", "name": "LATIN CAPITAL LETTER M WITH DOT BELOW", "nfd": "M\u0323", "nfc": "\u1e42", "utf8_bytes": [3, 3]}]}
