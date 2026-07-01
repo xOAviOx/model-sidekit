@@ -10,3 +10,4 @@
 {"index": "U+0B4B", "entries": [{"character": "\u0b4b", "name": "ORIYA VOWEL SIGN O", "nfd": "\u0b47\u0b3e", "nfc": "\u0b4b", "utf8_bytes": [3, 6]}]}
 {"index": "U+0B4C", "entries": [{"character": "\u0b4c", "name": "ORIYA VOWEL SIGN AU", "nfd": "\u0b47\u0b57", "nfc": "\u0b4c", "utf8_bytes": [3, 6]}]}
 {"index": "U+0B5C", "entries": [{"character": "\u0b5c", "name": "ORIYA LETTER RRA", "nfd": "\u0b21\u0b3c", "nfc": "\u0b21\u0b3c", "utf8_bytes": [3, 6]}]}
+{"index": "U+0B5D", "entries": [{"character": "\u0b5d", "name": "ORIYA LETTER RHA", "nfd": "\u0b22\u0b3c", "nfc": "\u0b22\u0b3c", "utf8_bytes": [3, 6]}]}
