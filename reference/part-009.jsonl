@@ -46,3 +46,4 @@
 {"index": "U+1E24", "entries": [{"character": "\u1e24", "name": "LATIN CAPITAL LETTER H WITH DOT BELOW", "nfd": "H\u0323", "nfc": "\u1e24", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E25", "entries": [{"character": "\u1e25", "name": "LATIN SMALL LETTER H WITH DOT BELOW", "nfd": "h\u0323", "nfc": "\u1e25", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E26", "entries": [{"character": "\u1e26", "name": "LATIN CAPITAL LETTER H WITH DIAERESIS", "nfd": "H\u0308", "nfc": "\u1e26", "utf8_bytes": [3, 3]}]}
+{"index": "U+1E27", "entries": [{"character": "\u1e27", "name": "LATIN SMALL LETTER H WITH DIAERESIS", "nfd": "h\u0308", "nfc": "\u1e27", "utf8_bytes": [3, 3]}]}
