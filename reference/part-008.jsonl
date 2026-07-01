@@ -19,3 +19,4 @@
 {"index": "U+0CC0", "entries": [{"character": "\u0cc0", "name": "KANNADA VOWEL SIGN II", "nfd": "\u0cbf\u0cd5", "nfc": "\u0cc0", "utf8_bytes": [3, 6]}]}
 {"index": "U+0CC7", "entries": [{"character": "\u0cc7", "name": "KANNADA VOWEL SIGN EE", "nfd": "\u0cc6\u0cd5", "nfc": "\u0cc7", "utf8_bytes": [3, 6]}]}
 {"index": "U+0CC8", "entries": [{"character": "\u0cc8", "name": "KANNADA VOWEL SIGN AI", "nfd": "\u0cc6\u0cd6", "nfc": "\u0cc8", "utf8_bytes": [3, 6]}]}
+{"index": "U+0CCA", "entries": [{"character": "\u0cca", "name": "KANNADA VOWEL SIGN O", "nfd": "\u0cc6\u0cc2", "nfc": "\u0cca", "utf8_bytes": [3, 6]}]}
