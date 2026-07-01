@@ -15,3 +15,7 @@ class TestBinary(unittest.TestCase):
     def test_recall(self):
         result = binary.recall([[0, 1], [1, 1], [1, 0], [0, 0]])
         self.assertAlmostEqual(result, 0.5)
+
+    def test_f1(self):
+        result = binary.f1([[1, 1], [1, 0], [0, 0]])
+        self.assertAlmostEqual(result, 2 / 3)
