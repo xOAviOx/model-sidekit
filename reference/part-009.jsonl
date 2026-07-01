@@ -28,3 +28,4 @@
 {"index": "U+1E12", "entries": [{"character": "\u1e12", "name": "LATIN CAPITAL LETTER D WITH CIRCUMFLEX BELOW", "nfd": "D\u032d", "nfc": "\u1e12", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E13", "entries": [{"character": "\u1e13", "name": "LATIN SMALL LETTER D WITH CIRCUMFLEX BELOW", "nfd": "d\u032d", "nfc": "\u1e13", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E14", "entries": [{"character": "\u1e14", "name": "LATIN CAPITAL LETTER E WITH MACRON AND GRAVE", "nfd": "E\u0304\u0300", "nfc": "\u1e14", "utf8_bytes": [3, 5]}]}
+{"index": "U+1E15", "entries": [{"character": "\u1e15", "name": "LATIN SMALL LETTER E WITH MACRON AND GRAVE", "nfd": "e\u0304\u0300", "nfc": "\u1e15", "utf8_bytes": [3, 5]}]}
