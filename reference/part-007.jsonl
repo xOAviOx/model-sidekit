@@ -43,3 +43,4 @@
 {"index": "U+095B", "entries": [{"character": "\u095b", "name": "DEVANAGARI LETTER ZA", "nfd": "\u091c\u093c", "nfc": "\u091c\u093c", "utf8_bytes": [3, 6]}]}
 {"index": "U+095C", "entries": [{"character": "\u095c", "name": "DEVANAGARI LETTER DDDHA", "nfd": "\u0921\u093c", "nfc": "\u0921\u093c", "utf8_bytes": [3, 6]}]}
 {"index": "U+095D", "entries": [{"character": "\u095d", "name": "DEVANAGARI LETTER RHA", "nfd": "\u0922\u093c", "nfc": "\u0922\u093c", "utf8_bytes": [3, 6]}]}
+{"index": "U+095E", "entries": [{"character": "\u095e", "name": "DEVANAGARI LETTER FA", "nfd": "\u092b\u093c", "nfc": "\u092b\u093c", "utf8_bytes": [3, 6]}]}
