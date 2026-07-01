@@ -8,3 +8,4 @@
 {"index": "U+1B41", "entries": [{"character": "\u1b41", "name": "BALINESE VOWEL SIGN TALING REPA TEDUNG", "nfd": "\u1b3f\u1b35", "nfc": "\u1b41", "utf8_bytes": [3, 6]}]}
 {"index": "U+1B43", "entries": [{"character": "\u1b43", "name": "BALINESE VOWEL SIGN PEPET TEDUNG", "nfd": "\u1b42\u1b35", "nfc": "\u1b43", "utf8_bytes": [3, 6]}]}
 {"index": "U+1E00", "entries": [{"character": "\u1e00", "name": "LATIN CAPITAL LETTER A WITH RING BELOW", "nfd": "A\u0325", "nfc": "\u1e00", "utf8_bytes": [3, 3]}]}
+{"index": "U+1E01", "entries": [{"character": "\u1e01", "name": "LATIN SMALL LETTER A WITH RING BELOW", "nfd": "a\u0325", "nfc": "\u1e01", "utf8_bytes": [3, 3]}]}
