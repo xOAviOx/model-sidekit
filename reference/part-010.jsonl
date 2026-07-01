@@ -4,3 +4,4 @@
 {"index": "U+1E2C", "entries": [{"character": "\u1e2c", "name": "LATIN CAPITAL LETTER I WITH TILDE BELOW", "nfd": "I\u0330", "nfc": "\u1e2c", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E2D", "entries": [{"character": "\u1e2d", "name": "LATIN SMALL LETTER I WITH TILDE BELOW", "nfd": "i\u0330", "nfc": "\u1e2d", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E2E", "entries": [{"character": "\u1e2e", "name": "LATIN CAPITAL LETTER I WITH DIAERESIS AND ACUTE", "nfd": "I\u0308\u0301", "nfc": "\u1e2e", "utf8_bytes": [3, 5]}]}
+{"index": "U+1E2F", "entries": [{"character": "\u1e2f", "name": "LATIN SMALL LETTER I WITH DIAERESIS AND ACUTE", "nfd": "i\u0308\u0301", "nfc": "\u1e2f", "utf8_bytes": [3, 5]}]}
