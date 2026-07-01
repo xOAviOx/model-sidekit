@@ -28,3 +28,4 @@
 {"index": "U+0DDC", "entries": [{"character": "\u0ddc", "name": "SINHALA VOWEL SIGN KOMBUVA HAA AELA-PILLA", "nfd": "\u0dd9\u0dcf", "nfc": "\u0ddc", "utf8_bytes": [3, 6]}]}
 {"index": "U+0DDD", "entries": [{"character": "\u0ddd", "name": "SINHALA VOWEL SIGN KOMBUVA HAA DIGA AELA-PILLA", "nfd": "\u0dd9\u0dcf\u0dca", "nfc": "\u0ddd", "utf8_bytes": [3, 9]}]}
 {"index": "U+0DDE", "entries": [{"character": "\u0dde", "name": "SINHALA VOWEL SIGN KOMBUVA HAA GAYANUKITTA", "nfd": "\u0dd9\u0ddf", "nfc": "\u0dde", "utf8_bytes": [3, 6]}]}
+{"index": "U+0F43", "entries": [{"character": "\u0f43", "name": "TIBETAN LETTER GHA", "nfd": "\u0f42\u0fb7", "nfc": "\u0f42\u0fb7", "utf8_bytes": [3, 6]}]}
