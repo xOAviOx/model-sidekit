@@ -25,3 +25,15 @@ python3 run.py regression rmse '[[3,4],[5,3]]'
 ```json
 1.5811388300841898
 ```
+
+## `bias`
+
+Estimate signed prediction drift.
+
+```sh
+python3 run.py regression bias '[[3,4],[5,3]]'
+```
+
+```json
+-0.5
+```
