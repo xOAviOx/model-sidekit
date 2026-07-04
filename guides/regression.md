@@ -1,0 +1,15 @@
+# Score numeric truth and prediction pairs
+
+[All projects](../README.md) · [Source](../tools/regression.py) · [Tests](../tests/test_regression.py)
+
+## `mae`
+
+Average absolute errors.
+
+```sh
+python3 run.py regression mae '[[3,4],[5,3]]'
+```
+
+```json
+1.5
+```
