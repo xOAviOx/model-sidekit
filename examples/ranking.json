@@ -6,5 +6,16 @@
       "dcg": 0,
       "ndcg": 0.0
     }
+  },
+  "absent": {
+    "input": [
+      0,
+      0
+    ],
+    "output": {
+      "reciprocal": 0,
+      "dcg": 0.0,
+      "ndcg": 0.0
+    }
   }
 }
