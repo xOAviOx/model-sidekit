@@ -1,0 +1,10 @@
+{
+  "empty": {
+    "input": [],
+    "output": {
+      "reciprocal": 0,
+      "dcg": 0,
+      "ndcg": 0.0
+    }
+  }
+}
