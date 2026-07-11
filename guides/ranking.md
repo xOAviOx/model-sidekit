@@ -1,0 +1,15 @@
+# Evaluate ordered relevance grades
+
+[All projects](../README.md) · [Source](../tools/ranking.py) · [Tests](../tests/test_ranking.py)
+
+## `reciprocal`
+
+Find reciprocal rank of the first positive result.
+
+```sh
+python3 run.py ranking reciprocal '[0,3,1,0]'
+```
+
+```json
+0.5
+```

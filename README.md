@@ -34,3 +34,4 @@ when the commits were created.
 | [sampling](guides/sampling.md) | Tune decoding from scores |
 | [binary](guides/binary.md) | Evaluate binary predictions as truth and guess pairs |
 | [regression](guides/regression.md) | Score numeric truth and prediction pairs |
+| [ranking](guides/ranking.md) | Evaluate ordered relevance grades |
