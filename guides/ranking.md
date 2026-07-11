@@ -25,3 +25,15 @@ python3 run.py ranking dcg '[0,3,1,0]'
 ```json
 4.9165082750002025
 ```
+
+## `ndcg`
+
+Normalize gain against ideal ordering.
+
+```sh
+python3 run.py ranking ndcg '[0,3,1,0]'
+```
+
+```json
+0.6442869262030828
+```
