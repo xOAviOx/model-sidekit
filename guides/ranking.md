@@ -13,3 +13,15 @@ python3 run.py ranking reciprocal '[0,3,1,0]'
 ```json
 0.5
 ```
+
+## `dcg`
+
+Discount exponential gains by position.
+
+```sh
+python3 run.py ranking dcg '[0,3,1,0]'
+```
+
+```json
+4.9165082750002025
+```
