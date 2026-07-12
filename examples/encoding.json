@@ -82,5 +82,33 @@
         ]
       ]
     }
+  },
+  "repeated": {
+    "input": [
+      "dup",
+      "dup",
+      "dup"
+    ],
+    "output": {
+      "vocabulary": {
+        "dup": 0
+      },
+      "ordinal": [
+        0,
+        0,
+        0
+      ],
+      "one_hot": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ]
+    }
   }
 }
