@@ -22,5 +22,17 @@
       "gib": 1.862645149230957e-07,
       "replicas": 1.4901161193847656e-06
     }
+  },
+  "zero": {
+    "input": {
+      "params": 0,
+      "bits": 4,
+      "copies": 1
+    },
+    "output": {
+      "packed": 0,
+      "gib": 0.0,
+      "replicas": 0.0
+    }
   }
 }
