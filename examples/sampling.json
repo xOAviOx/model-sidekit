@@ -228,5 +228,26 @@
         1
       ]
     }
+  },
+  "singleton": {
+    "input": {
+      "logits": [
+        3
+      ],
+      "temperature": 1,
+      "k": 1,
+      "p": 1
+    },
+    "output": {
+      "temper": [
+        3.0
+      ],
+      "top_k": [
+        0
+      ],
+      "nucleus": [
+        0
+      ]
+    }
   }
 }
