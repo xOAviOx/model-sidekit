@@ -37,5 +37,24 @@
       },
       "baseline": 0.8333333333333334
     }
+  },
+  "balanced": {
+    "input": [
+      "cat",
+      "dog",
+      "cat",
+      "dog"
+    ],
+    "output": {
+      "counts": {
+        "cat": 2,
+        "dog": 2
+      },
+      "weights": {
+        "cat": 1.0,
+        "dog": 1.0
+      },
+      "baseline": 0.5
+    }
   }
 }
