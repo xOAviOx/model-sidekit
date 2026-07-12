@@ -56,5 +56,23 @@
       },
       "baseline": 0.5
     }
+  },
+  "case-sensitive": {
+    "input": [
+      "A",
+      "a",
+      "A"
+    ],
+    "output": {
+      "counts": {
+        "A": 2,
+        "a": 1
+      },
+      "weights": {
+        "A": 0.75,
+        "a": 1.5
+      },
+      "baseline": 0.6666666666666666
+    }
   }
 }
