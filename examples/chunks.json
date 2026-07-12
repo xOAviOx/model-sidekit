@@ -41,5 +41,34 @@
       ],
       "overhead": 0
     }
+  },
+  "max-overlap": {
+    "input": {
+      "text": "1 2 3 4 5",
+      "size": 3,
+      "overlap": 2
+    },
+    "output": {
+      "spans": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "split": [
+        "1 2 3",
+        "2 3 4",
+        "3 4 5"
+      ],
+      "overhead": 4
+    }
   }
 }
