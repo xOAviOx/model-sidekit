@@ -17,5 +17,24 @@
       ],
       "clean": []
     }
+  },
+  "case": {
+    "input": [
+      [
+        "Foo"
+      ],
+      [
+        "foo"
+      ]
+    ],
+    "output": {
+      "shared": [
+        "foo"
+      ],
+      "affected": [
+        0
+      ],
+      "clean": []
+    }
   }
 }
