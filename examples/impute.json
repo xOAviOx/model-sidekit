@@ -22,5 +22,29 @@
         false
       ]
     }
+  },
+  "negative": {
+    "input": [
+      -4,
+      null,
+      -8
+    ],
+    "output": {
+      "median": [
+        -4,
+        -6.0,
+        -8
+      ],
+      "forward": [
+        -4,
+        -4,
+        -8
+      ],
+      "mask": [
+        false,
+        true,
+        false
+      ]
+    }
   }
 }
