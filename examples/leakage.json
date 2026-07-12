@@ -91,5 +91,18 @@
         "x"
       ]
     }
+  },
+  "empty-test": {
+    "input": [
+      [
+        "x"
+      ],
+      []
+    ],
+    "output": {
+      "shared": [],
+      "affected": [],
+      "clean": []
+    }
   }
 }
