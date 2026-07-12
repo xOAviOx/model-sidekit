@@ -13,3 +13,15 @@ python3 run.py calibration brier '[[1,0.9],[1,0.6],[0,0.4]]'
 ```json
 0.11000000000000001
 ```
+
+## `loss`
+
+Compute binary log loss clipped at 1e-15.
+
+```sh
+python3 run.py calibration loss '[[1,0.9],[1,0.6],[0,0.4]]'
+```
+
+```json
+0.3756705877299359
+```
