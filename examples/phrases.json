@@ -8,5 +8,18 @@
       "bigrams": {},
       "trigrams": []
     }
+  },
+  "pair": {
+    "input": "two words",
+    "output": {
+      "tokens": [
+        "two",
+        "words"
+      ],
+      "bigrams": {
+        "two words": 1
+      },
+      "trigrams": []
+    }
   }
 }
