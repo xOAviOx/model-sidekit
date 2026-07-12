@@ -56,5 +56,22 @@
         "a b c"
       ]
     }
+  },
+  "multiline": {
+    "input": "New\nYork City",
+    "output": {
+      "tokens": [
+        "new",
+        "york",
+        "city"
+      ],
+      "bigrams": {
+        "new york": 1,
+        "york city": 1
+      },
+      "trigrams": [
+        "new york city"
+      ]
+    }
   }
 }
