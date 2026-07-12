@@ -55,5 +55,26 @@
       ],
       "clean": []
     }
+  },
+  "duplicate": {
+    "input": [
+      [
+        "x"
+      ],
+      [
+        "x",
+        "x"
+      ]
+    ],
+    "output": {
+      "shared": [
+        "x"
+      ],
+      "affected": [
+        0,
+        1
+      ],
+      "clean": []
+    }
   }
 }
