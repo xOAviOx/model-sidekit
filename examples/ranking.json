@@ -17,5 +17,17 @@
       "dcg": 0.0,
       "ndcg": 0.0
     }
+  },
+  "first-only": {
+    "input": [
+      1,
+      0,
+      0
+    ],
+    "output": {
+      "reciprocal": 1.0,
+      "dcg": 1.0,
+      "ndcg": 1.0
+    }
   }
 }
