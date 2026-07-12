@@ -17,5 +17,29 @@
       ],
       "overhead": 0
     }
+  },
+  "no-overlap": {
+    "input": {
+      "text": "a b c d",
+      "size": 2,
+      "overlap": 0
+    },
+    "output": {
+      "spans": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "split": [
+        "a b",
+        "c d"
+      ],
+      "overhead": 0
+    }
   }
 }
