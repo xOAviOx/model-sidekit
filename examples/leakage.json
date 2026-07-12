@@ -123,5 +123,24 @@
       ],
       "clean": []
     }
+  },
+  "blank": {
+    "input": [
+      [
+        ""
+      ],
+      [
+        "  "
+      ]
+    ],
+    "output": {
+      "shared": [
+        ""
+      ],
+      "affected": [
+        0
+      ],
+      "clean": []
+    }
   }
 }
