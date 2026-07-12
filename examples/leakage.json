@@ -1,0 +1,21 @@
+{
+  "identical": {
+    "input": [
+      [
+        "a"
+      ],
+      [
+        "a"
+      ]
+    ],
+    "output": {
+      "shared": [
+        "a"
+      ],
+      "affected": [
+        0
+      ],
+      "clean": []
+    }
+  }
+}
