@@ -21,5 +21,23 @@
       },
       "trigrams": []
     }
+  },
+  "repeated": {
+    "input": "a a a a",
+    "output": {
+      "tokens": [
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "bigrams": {
+        "a a": 3
+      },
+      "trigrams": [
+        "a a a",
+        "a a a"
+      ]
+    }
   }
 }
