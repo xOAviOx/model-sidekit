@@ -127,5 +127,21 @@
         "東京 大阪 京都"
       ]
     }
+  },
+  "case": {
+    "input": "Hi HI hi!",
+    "output": {
+      "tokens": [
+        "hi",
+        "hi",
+        "hi"
+      ],
+      "bigrams": {
+        "hi hi": 2
+      },
+      "trigrams": [
+        "hi hi hi"
+      ]
+    }
   }
 }
