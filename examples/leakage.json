@@ -104,5 +104,24 @@
       "affected": [],
       "clean": []
     }
+  },
+  "unicode": {
+    "input": [
+      [
+        "Straße"
+      ],
+      [
+        "STRASSE"
+      ]
+    ],
+    "output": {
+      "shared": [
+        "strasse"
+      ],
+      "affected": [
+        0
+      ],
+      "clean": []
+    }
   }
 }
