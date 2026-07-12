@@ -34,5 +34,17 @@
       "gib": 0.0,
       "replicas": 0.0
     }
+  },
+  "quantized": {
+    "input": {
+      "params": 101,
+      "bits": 4,
+      "copies": 1
+    },
+    "output": {
+      "packed": 51,
+      "gib": 4.7497451305389404e-08,
+      "replicas": 4.7497451305389404e-08
+    }
   }
 }
