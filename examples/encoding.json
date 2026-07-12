@@ -110,5 +110,37 @@
         ]
       ]
     }
+  },
+  "multiword": {
+    "input": [
+      "New York",
+      "Miami",
+      "New York"
+    ],
+    "output": {
+      "vocabulary": {
+        "Miami": 0,
+        "New York": 1
+      },
+      "ordinal": [
+        1,
+        0,
+        1
+      ],
+      "one_hot": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    }
   }
 }
