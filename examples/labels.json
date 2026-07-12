@@ -108,5 +108,21 @@
       },
       "baseline": 0.5
     }
+  },
+  "repeated": {
+    "input": [
+      "dup",
+      "dup",
+      "dup"
+    ],
+    "output": {
+      "counts": {
+        "dup": 3
+      },
+      "weights": {
+        "dup": 1.0
+      },
+      "baseline": 1.0
+    }
   }
 }
