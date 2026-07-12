@@ -76,5 +76,20 @@
       ],
       "clean": []
     }
+  },
+  "empty-train": {
+    "input": [
+      [],
+      [
+        "x"
+      ]
+    ],
+    "output": {
+      "shared": [],
+      "affected": [],
+      "clean": [
+        "x"
+      ]
+    }
   }
 }
