@@ -91,5 +91,22 @@
       },
       "baseline": 0.5
     }
+  },
+  "empty-string": {
+    "input": [
+      "",
+      "t"
+    ],
+    "output": {
+      "counts": {
+        "": 1,
+        "t": 1
+      },
+      "weights": {
+        "": 1.0,
+        "t": 1.0
+      },
+      "baseline": 0.5
+    }
   }
 }
