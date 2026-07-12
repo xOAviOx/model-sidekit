@@ -36,5 +36,24 @@
       ],
       "clean": []
     }
+  },
+  "spaces": {
+    "input": [
+      [
+        "a  b"
+      ],
+      [
+        "a b"
+      ]
+    ],
+    "output": {
+      "shared": [
+        "a b"
+      ],
+      "affected": [
+        0
+      ],
+      "clean": []
+    }
   }
 }
