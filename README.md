@@ -35,3 +35,4 @@ when the commits were created.
 | [binary](guides/binary.md) | Evaluate binary predictions as truth and guess pairs |
 | [regression](guides/regression.md) | Score numeric truth and prediction pairs |
 | [ranking](guides/ranking.md) | Evaluate ordered relevance grades |
+| [calibration](guides/calibration.md) | Audit binary label and probability pairs |

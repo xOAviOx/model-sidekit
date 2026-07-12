@@ -1,0 +1,15 @@
+# Audit binary label and probability pairs
+
+[All projects](../README.md) · [Source](../tools/calibration.py) · [Tests](../tests/test_calibration.py)
+
+## `brier`
+
+Measure mean squared probability error.
+
+```sh
+python3 run.py calibration brier '[[1,0.9],[1,0.6],[0,0.4]]'
+```
+
+```json
+0.11000000000000001
+```
