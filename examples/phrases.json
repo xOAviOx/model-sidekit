@@ -73,5 +73,22 @@
         "new york city"
       ]
     }
+  },
+  "accents": {
+    "input": "café au lait",
+    "output": {
+      "tokens": [
+        "café",
+        "au",
+        "lait"
+      ],
+      "bigrams": {
+        "café au": 1,
+        "au lait": 1
+      },
+      "trigrams": [
+        "café au lait"
+      ]
+    }
   }
 }
