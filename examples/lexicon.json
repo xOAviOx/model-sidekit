@@ -137,5 +137,27 @@
         }
       ]
     }
+  },
+  "case": {
+    "input": [
+      "YES",
+      "yes"
+    ],
+    "output": {
+      "frequency": {
+        "yes": 2
+      },
+      "idf": {
+        "yes": 1.0
+      },
+      "tfidf": [
+        {
+          "yes": 1.0
+        },
+        {
+          "yes": 1.0
+        }
+      ]
+    }
   }
 }
