@@ -90,5 +90,25 @@
         "café au lait"
       ]
     }
+  },
+  "identifiers": {
+    "input": "foo_bar x-2 42",
+    "output": {
+      "tokens": [
+        "foo_bar",
+        "x",
+        "2",
+        "42"
+      ],
+      "bigrams": {
+        "foo_bar x": 1,
+        "x 2": 1,
+        "2 42": 1
+      },
+      "trigrams": [
+        "foo_bar x 2",
+        "x 2 42"
+      ]
+    }
   }
 }
