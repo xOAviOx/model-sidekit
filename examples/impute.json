@@ -1,0 +1,26 @@
+{
+  "zeros": {
+    "input": [
+      0,
+      null,
+      0
+    ],
+    "output": {
+      "median": [
+        0,
+        0.0,
+        0
+      ],
+      "forward": [
+        0,
+        0,
+        0
+      ],
+      "mask": [
+        false,
+        true,
+        false
+      ]
+    }
+  }
+}
