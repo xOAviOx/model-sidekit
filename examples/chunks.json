@@ -1,0 +1,21 @@
+{
+  "exact": {
+    "input": {
+      "text": "a b c",
+      "size": 3,
+      "overlap": 1
+    },
+    "output": {
+      "spans": [
+        [
+          0,
+          3
+        ]
+      ],
+      "split": [
+        "a b c"
+      ],
+      "overhead": 0
+    }
+  }
+}
