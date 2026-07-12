@@ -39,5 +39,22 @@
         "a a a"
       ]
     }
+  },
+  "punctuation": {
+    "input": "A, B! C?",
+    "output": {
+      "tokens": [
+        "a",
+        "b",
+        "c"
+      ],
+      "bigrams": {
+        "a b": 1,
+        "b c": 1
+      },
+      "trigrams": [
+        "a b c"
+      ]
+    }
   }
 }
