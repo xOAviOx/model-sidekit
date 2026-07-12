@@ -1,0 +1,12 @@
+{
+  "single": {
+    "input": "one",
+    "output": {
+      "tokens": [
+        "one"
+      ],
+      "bigrams": {},
+      "trigrams": []
+    }
+  }
+}
