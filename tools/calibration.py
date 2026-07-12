@@ -15,3 +15,9 @@ def loss(pairs):
     """Compute binary log loss clipped at 1e-15."""
     brier(pairs)
     return -statistics.mean(math.log(max(1e-15, p if y else 1 - p)) for y, p in pairs)
+
+
+def gap(pairs):
+    """Compare average forecast with observed rate."""
+    brier(pairs)
+    return statistics.mean(p - y for y, p in pairs)
