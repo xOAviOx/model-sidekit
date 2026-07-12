@@ -204,5 +204,29 @@
         1
       ]
     }
+  },
+  "large-offset": {
+    "input": {
+      "logits": [
+        1000,
+        999
+      ],
+      "temperature": 1,
+      "k": 1,
+      "p": 0.8
+    },
+    "output": {
+      "temper": [
+        1000.0,
+        999.0
+      ],
+      "top_k": [
+        0
+      ],
+      "nucleus": [
+        0,
+        1
+      ]
+    }
   }
 }
