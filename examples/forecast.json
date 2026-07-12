@@ -47,5 +47,19 @@
       "trend": 132.0,
       "error": 33
     }
+  },
+  "declining": {
+    "input": [
+      9,
+      8,
+      3,
+      2,
+      0
+    ],
+    "output": {
+      "naive": 0,
+      "trend": -2.25,
+      "error": 2.25
+    }
   }
 }
