@@ -25,3 +25,15 @@ python3 run.py scaling standard '[10,25,30]'
 ```json
 [-1.3728129459672882, 0.3922322702763679, 0.98058067569092]
 ```
+
+## `center`
+
+Subtract the median.
+
+```sh
+python3 run.py scaling center '[10,25,30]'
+```
+
+```json
+[-15, 0, 5]
+```
