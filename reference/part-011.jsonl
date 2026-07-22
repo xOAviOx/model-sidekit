@@ -30,3 +30,4 @@
 {"index": "U+1E78", "entries": [{"character": "\u1e78", "name": "LATIN CAPITAL LETTER U WITH TILDE AND ACUTE", "nfd": "U\u0303\u0301", "nfc": "\u1e78", "utf8_bytes": [3, 5]}]}
 {"index": "U+1E79", "entries": [{"character": "\u1e79", "name": "LATIN SMALL LETTER U WITH TILDE AND ACUTE", "nfd": "u\u0303\u0301", "nfc": "\u1e79", "utf8_bytes": [3, 5]}]}
 {"index": "U+1E7A", "entries": [{"character": "\u1e7a", "name": "LATIN CAPITAL LETTER U WITH MACRON AND DIAERESIS", "nfd": "U\u0304\u0308", "nfc": "\u1e7a", "utf8_bytes": [3, 5]}]}
+{"index": "U+1E7B", "entries": [{"character": "\u1e7b", "name": "LATIN SMALL LETTER U WITH MACRON AND DIAERESIS", "nfd": "u\u0304\u0308", "nfc": "\u1e7b", "utf8_bytes": [3, 5]}]}
