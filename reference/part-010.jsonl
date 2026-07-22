@@ -33,3 +33,4 @@
 {"index": "U+1E49", "entries": [{"character": "\u1e49", "name": "LATIN SMALL LETTER N WITH LINE BELOW", "nfd": "n\u0331", "nfc": "\u1e49", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E4A", "entries": [{"character": "\u1e4a", "name": "LATIN CAPITAL LETTER N WITH CIRCUMFLEX BELOW", "nfd": "N\u032d", "nfc": "\u1e4a", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E4B", "entries": [{"character": "\u1e4b", "name": "LATIN SMALL LETTER N WITH CIRCUMFLEX BELOW", "nfd": "n\u032d", "nfc": "\u1e4b", "utf8_bytes": [3, 3]}]}
+{"index": "U+1E4C", "entries": [{"character": "\u1e4c", "name": "LATIN CAPITAL LETTER O WITH TILDE AND ACUTE", "nfd": "O\u0303\u0301", "nfc": "\u1e4c", "utf8_bytes": [3, 5]}]}
