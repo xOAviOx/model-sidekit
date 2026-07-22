@@ -30,3 +30,4 @@
 {"index": "U+1E46", "entries": [{"character": "\u1e46", "name": "LATIN CAPITAL LETTER N WITH DOT BELOW", "nfd": "N\u0323", "nfc": "\u1e46", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E47", "entries": [{"character": "\u1e47", "name": "LATIN SMALL LETTER N WITH DOT BELOW", "nfd": "n\u0323", "nfc": "\u1e47", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E48", "entries": [{"character": "\u1e48", "name": "LATIN CAPITAL LETTER N WITH LINE BELOW", "nfd": "N\u0331", "nfc": "\u1e48", "utf8_bytes": [3, 3]}]}
+{"index": "U+1E49", "entries": [{"character": "\u1e49", "name": "LATIN SMALL LETTER N WITH LINE BELOW", "nfd": "n\u0331", "nfc": "\u1e49", "utf8_bytes": [3, 3]}]}
