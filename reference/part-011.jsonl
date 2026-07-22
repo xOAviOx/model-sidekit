@@ -16,3 +16,4 @@
 {"index": "U+1E6A", "entries": [{"character": "\u1e6a", "name": "LATIN CAPITAL LETTER T WITH DOT ABOVE", "nfd": "T\u0307", "nfc": "\u1e6a", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E6B", "entries": [{"character": "\u1e6b", "name": "LATIN SMALL LETTER T WITH DOT ABOVE", "nfd": "t\u0307", "nfc": "\u1e6b", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E6C", "entries": [{"character": "\u1e6c", "name": "LATIN CAPITAL LETTER T WITH DOT BELOW", "nfd": "T\u0323", "nfc": "\u1e6c", "utf8_bytes": [3, 3]}]}
+{"index": "U+1E6D", "entries": [{"character": "\u1e6d", "name": "LATIN SMALL LETTER T WITH DOT BELOW", "nfd": "t\u0323", "nfc": "\u1e6d", "utf8_bytes": [3, 3]}]}
