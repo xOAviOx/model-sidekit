@@ -1,0 +1,11 @@
+import unittest
+
+from tools import scaling
+
+
+class TestScaling(unittest.TestCase):
+    def test_minmax(self):
+        result = scaling.minmax([1, 2, 3])
+        self.assertEqual(len(result), 3)
+        for value, target in zip(result, [0, 0.5, 1], strict=True):
+            self.assertAlmostEqual(value, target)
