@@ -4,3 +4,4 @@
 {"index": "U+1E5E", "entries": [{"character": "\u1e5e", "name": "LATIN CAPITAL LETTER R WITH LINE BELOW", "nfd": "R\u0331", "nfc": "\u1e5e", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E5F", "entries": [{"character": "\u1e5f", "name": "LATIN SMALL LETTER R WITH LINE BELOW", "nfd": "r\u0331", "nfc": "\u1e5f", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E60", "entries": [{"character": "\u1e60", "name": "LATIN CAPITAL LETTER S WITH DOT ABOVE", "nfd": "S\u0307", "nfc": "\u1e60", "utf8_bytes": [3, 3]}]}
+{"index": "U+1E61", "entries": [{"character": "\u1e61", "name": "LATIN SMALL LETTER S WITH DOT ABOVE", "nfd": "s\u0307", "nfc": "\u1e61", "utf8_bytes": [3, 3]}]}
