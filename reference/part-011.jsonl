@@ -24,3 +24,4 @@
 {"index": "U+1E72", "entries": [{"character": "\u1e72", "name": "LATIN CAPITAL LETTER U WITH DIAERESIS BELOW", "nfd": "U\u0324", "nfc": "\u1e72", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E73", "entries": [{"character": "\u1e73", "name": "LATIN SMALL LETTER U WITH DIAERESIS BELOW", "nfd": "u\u0324", "nfc": "\u1e73", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E74", "entries": [{"character": "\u1e74", "name": "LATIN CAPITAL LETTER U WITH TILDE BELOW", "nfd": "U\u0330", "nfc": "\u1e74", "utf8_bytes": [3, 3]}]}
+{"index": "U+1E75", "entries": [{"character": "\u1e75", "name": "LATIN SMALL LETTER U WITH TILDE BELOW", "nfd": "u\u0330", "nfc": "\u1e75", "utf8_bytes": [3, 3]}]}
