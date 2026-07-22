@@ -230,5 +230,21 @@
         500000.0
       ]
     }
+  },
+  "singleton": {
+    "input": [
+      2
+    ],
+    "output": {
+      "minmax": [
+        0.0
+      ],
+      "standard": [
+        0.0
+      ],
+      "center": [
+        0
+      ]
+    }
   }
 }
