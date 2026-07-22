@@ -1,3 +1,4 @@
 {"index": "U+1E5B", "entries": [{"character": "\u1e5b", "name": "LATIN SMALL LETTER R WITH DOT BELOW", "nfd": "r\u0323", "nfc": "\u1e5b", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E5C", "entries": [{"character": "\u1e5c", "name": "LATIN CAPITAL LETTER R WITH DOT BELOW AND MACRON", "nfd": "R\u0323\u0304", "nfc": "\u1e5c", "utf8_bytes": [3, 5]}]}
 {"index": "U+1E5D", "entries": [{"character": "\u1e5d", "name": "LATIN SMALL LETTER R WITH DOT BELOW AND MACRON", "nfd": "r\u0323\u0304", "nfc": "\u1e5d", "utf8_bytes": [3, 5]}]}
+{"index": "U+1E5E", "entries": [{"character": "\u1e5e", "name": "LATIN CAPITAL LETTER R WITH LINE BELOW", "nfd": "R\u0331", "nfc": "\u1e5e", "utf8_bytes": [3, 3]}]}
