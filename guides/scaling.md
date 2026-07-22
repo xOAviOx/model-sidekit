@@ -13,3 +13,15 @@ python3 run.py scaling minmax '[10,25,30]'
 ```json
 [0.0, 0.75, 1.0]
 ```
+
+## `standard`
+
+Standardize by population deviation with zeros for constants.
+
+```sh
+python3 run.py scaling standard '[10,25,30]'
+```
+
+```json
+[-1.3728129459672882, 0.3922322702763679, 0.98058067569092]
+```
