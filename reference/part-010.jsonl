@@ -37,3 +37,4 @@
 {"index": "U+1E4D", "entries": [{"character": "\u1e4d", "name": "LATIN SMALL LETTER O WITH TILDE AND ACUTE", "nfd": "o\u0303\u0301", "nfc": "\u1e4d", "utf8_bytes": [3, 5]}]}
 {"index": "U+1E4E", "entries": [{"character": "\u1e4e", "name": "LATIN CAPITAL LETTER O WITH TILDE AND DIAERESIS", "nfd": "O\u0303\u0308", "nfc": "\u1e4e", "utf8_bytes": [3, 5]}]}
 {"index": "U+1E4F", "entries": [{"character": "\u1e4f", "name": "LATIN SMALL LETTER O WITH TILDE AND DIAERESIS", "nfd": "o\u0303\u0308", "nfc": "\u1e4f", "utf8_bytes": [3, 5]}]}
+{"index": "U+1E50", "entries": [{"character": "\u1e50", "name": "LATIN CAPITAL LETTER O WITH MACRON AND GRAVE", "nfd": "O\u0304\u0300", "nfc": "\u1e50", "utf8_bytes": [3, 5]}]}
