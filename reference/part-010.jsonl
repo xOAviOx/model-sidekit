@@ -40,3 +40,4 @@
 {"index": "U+1E50", "entries": [{"character": "\u1e50", "name": "LATIN CAPITAL LETTER O WITH MACRON AND GRAVE", "nfd": "O\u0304\u0300", "nfc": "\u1e50", "utf8_bytes": [3, 5]}]}
 {"index": "U+1E51", "entries": [{"character": "\u1e51", "name": "LATIN SMALL LETTER O WITH MACRON AND GRAVE", "nfd": "o\u0304\u0300", "nfc": "\u1e51", "utf8_bytes": [3, 5]}]}
 {"index": "U+1E52", "entries": [{"character": "\u1e52", "name": "LATIN CAPITAL LETTER O WITH MACRON AND ACUTE", "nfd": "O\u0304\u0301", "nfc": "\u1e52", "utf8_bytes": [3, 5]}]}
+{"index": "U+1E53", "entries": [{"character": "\u1e53", "name": "LATIN SMALL LETTER O WITH MACRON AND ACUTE", "nfd": "o\u0304\u0301", "nfc": "\u1e53", "utf8_bytes": [3, 5]}]}
