@@ -15,3 +15,9 @@ def standard(values):
     m = statistics.mean(values)
     s = statistics.pstdev(values)
     return [(x - m) / (s or 1) for x in values]
+
+
+def center(values):
+    """Subtract the median."""
+    m = statistics.median(values)
+    return [x - m for x in values]
