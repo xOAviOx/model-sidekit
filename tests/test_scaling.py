@@ -17,3 +17,7 @@ class TestScaling(unittest.TestCase):
             result, [-1.224744871391589, 0, 1.224744871391589], strict=True
         ):
             self.assertAlmostEqual(value, target)
+
+    def test_center(self):
+        result = scaling.center([1, 2, 3])
+        self.assertEqual(result, [-1, 0, 1])
