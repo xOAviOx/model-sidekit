@@ -13,3 +13,4 @@
 {"index": "U+1E67", "entries": [{"character": "\u1e67", "name": "LATIN SMALL LETTER S WITH CARON AND DOT ABOVE", "nfd": "s\u030c\u0307", "nfc": "\u1e67", "utf8_bytes": [3, 5]}]}
 {"index": "U+1E68", "entries": [{"character": "\u1e68", "name": "LATIN CAPITAL LETTER S WITH DOT BELOW AND DOT ABOVE", "nfd": "S\u0323\u0307", "nfc": "\u1e68", "utf8_bytes": [3, 5]}]}
 {"index": "U+1E69", "entries": [{"character": "\u1e69", "name": "LATIN SMALL LETTER S WITH DOT BELOW AND DOT ABOVE", "nfd": "s\u0323\u0307", "nfc": "\u1e69", "utf8_bytes": [3, 5]}]}
+{"index": "U+1E6A", "entries": [{"character": "\u1e6a", "name": "LATIN CAPITAL LETTER T WITH DOT ABOVE", "nfd": "T\u0307", "nfc": "\u1e6a", "utf8_bytes": [3, 3]}]}
