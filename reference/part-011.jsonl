@@ -33,3 +33,4 @@
 {"index": "U+1E7B", "entries": [{"character": "\u1e7b", "name": "LATIN SMALL LETTER U WITH MACRON AND DIAERESIS", "nfd": "u\u0304\u0308", "nfc": "\u1e7b", "utf8_bytes": [3, 5]}]}
 {"index": "U+1E7C", "entries": [{"character": "\u1e7c", "name": "LATIN CAPITAL LETTER V WITH TILDE", "nfd": "V\u0303", "nfc": "\u1e7c", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E7D", "entries": [{"character": "\u1e7d", "name": "LATIN SMALL LETTER V WITH TILDE", "nfd": "v\u0303", "nfc": "\u1e7d", "utf8_bytes": [3, 3]}]}
+{"index": "U+1E7E", "entries": [{"character": "\u1e7e", "name": "LATIN CAPITAL LETTER V WITH DOT BELOW", "nfd": "V\u0323", "nfc": "\u1e7e", "utf8_bytes": [3, 3]}]}
