@@ -36,3 +36,4 @@ when the commits were created.
 | [regression](guides/regression.md) | Score numeric truth and prediction pairs |
 | [ranking](guides/ranking.md) | Evaluate ordered relevance grades |
 | [calibration](guides/calibration.md) | Audit binary label and probability pairs |
+| [scaling](guides/scaling.md) | Prepare numeric features |
