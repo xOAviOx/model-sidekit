@@ -37,3 +37,4 @@ when the commits were created.
 | [ranking](guides/ranking.md) | Evaluate ordered relevance grades |
 | [calibration](guides/calibration.md) | Audit binary label and probability pairs |
 | [scaling](guides/scaling.md) | Prepare numeric features |
+| [impute](guides/impute.md) | Fill missing feature values |
