@@ -13,3 +13,8 @@ def forward(values):
     """Carry previous observations over gaps keeping leading nulls."""
     last = None
     return [(last := v) if v is not None else last for v in values]
+
+
+def mask(values):
+    """Flag missing positions for a companion feature."""
+    return [v is None for v in values]
