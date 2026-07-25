@@ -150,5 +150,25 @@
         false
       ]
     }
+  },
+  "trailing": {
+    "input": [
+      3,
+      null
+    ],
+    "output": {
+      "median": [
+        3,
+        3
+      ],
+      "forward": [
+        3,
+        3
+      ],
+      "mask": [
+        false,
+        true
+      ]
+    }
   }
 }
