@@ -226,5 +226,29 @@
         false
       ]
     }
+  },
+  "only-one": {
+    "input": [
+      null,
+      1,
+      null
+    ],
+    "output": {
+      "median": [
+        1,
+        1,
+        1
+      ],
+      "forward": [
+        null,
+        1,
+        1
+      ],
+      "mask": [
+        true,
+        false,
+        true
+      ]
+    }
   }
 }
