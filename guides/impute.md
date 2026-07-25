@@ -25,3 +25,15 @@ python3 run.py impute forward '[4,null,9,2]'
 ```json
 [4, 4, 9, 2]
 ```
+
+## `mask`
+
+Flag missing positions for a companion feature.
+
+```sh
+python3 run.py impute mask '[4,null,9,2]'
+```
+
+```json
+[false, true, false, false]
+```
