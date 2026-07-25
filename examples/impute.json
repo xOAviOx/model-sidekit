@@ -130,5 +130,25 @@
         false
       ]
     }
+  },
+  "leading": {
+    "input": [
+      null,
+      5
+    ],
+    "output": {
+      "median": [
+        5,
+        5
+      ],
+      "forward": [
+        null,
+        5
+      ],
+      "mask": [
+        true,
+        false
+      ]
+    }
   }
 }
