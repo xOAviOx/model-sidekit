@@ -202,5 +202,29 @@
         false
       ]
     }
+  },
+  "no-gaps": {
+    "input": [
+      1,
+      2,
+      3
+    ],
+    "output": {
+      "median": [
+        1,
+        2,
+        3
+      ],
+      "forward": [
+        1,
+        2,
+        3
+      ],
+      "mask": [
+        false,
+        false,
+        false
+      ]
+    }
   }
 }
