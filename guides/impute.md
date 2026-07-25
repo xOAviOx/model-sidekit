@@ -13,3 +13,15 @@ python3 run.py impute median '[4,null,9,2]'
 ```json
 [4, 4, 9, 2]
 ```
+
+## `forward`
+
+Carry previous observations over gaps keeping leading nulls.
+
+```sh
+python3 run.py impute forward '[4,null,9,2]'
+```
+
+```json
+[4, 4, 9, 2]
+```
