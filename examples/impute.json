@@ -170,5 +170,37 @@
         true
       ]
     }
+  },
+  "gaps": {
+    "input": [
+      1,
+      null,
+      2,
+      null,
+      3
+    ],
+    "output": {
+      "median": [
+        1,
+        2,
+        2,
+        2,
+        3
+      ],
+      "forward": [
+        1,
+        1,
+        2,
+        2,
+        3
+      ],
+      "mask": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ]
+    }
   }
 }
