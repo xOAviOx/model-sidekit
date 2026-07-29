@@ -9,3 +9,4 @@
 {"index": "U+1E95", "entries": [{"character": "\u1e95", "name": "LATIN SMALL LETTER Z WITH LINE BELOW", "nfd": "z\u0331", "nfc": "\u1e95", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E96", "entries": [{"character": "\u1e96", "name": "LATIN SMALL LETTER H WITH LINE BELOW", "nfd": "h\u0331", "nfc": "\u1e96", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E97", "entries": [{"character": "\u1e97", "name": "LATIN SMALL LETTER T WITH DIAERESIS", "nfd": "t\u0308", "nfc": "\u1e97", "utf8_bytes": [3, 3]}]}
+{"index": "U+1E98", "entries": [{"character": "\u1e98", "name": "LATIN SMALL LETTER W WITH RING ABOVE", "nfd": "w\u030a", "nfc": "\u1e98", "utf8_bytes": [3, 3]}]}
