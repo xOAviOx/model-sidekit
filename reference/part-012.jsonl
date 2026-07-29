@@ -1,3 +1,4 @@
 {"index": "U+1E8D", "entries": [{"character": "\u1e8d", "name": "LATIN SMALL LETTER X WITH DIAERESIS", "nfd": "x\u0308", "nfc": "\u1e8d", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E8E", "entries": [{"character": "\u1e8e", "name": "LATIN CAPITAL LETTER Y WITH DOT ABOVE", "nfd": "Y\u0307", "nfc": "\u1e8e", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E8F", "entries": [{"character": "\u1e8f", "name": "LATIN SMALL LETTER Y WITH DOT ABOVE", "nfd": "y\u0307", "nfc": "\u1e8f", "utf8_bytes": [3, 3]}]}
+{"index": "U+1E90", "entries": [{"character": "\u1e90", "name": "LATIN CAPITAL LETTER Z WITH CIRCUMFLEX", "nfd": "Z\u0302", "nfc": "\u1e90", "utf8_bytes": [3, 3]}]}
