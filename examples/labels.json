@@ -142,5 +142,19 @@
       },
       "baseline": 0.6666666666666666
     }
+  },
+  "single": {
+    "input": [
+      "a"
+    ],
+    "output": {
+      "counts": {
+        "a": 1
+      },
+      "weights": {
+        "a": 1.0
+      },
+      "baseline": 1.0
+    }
   }
 }
