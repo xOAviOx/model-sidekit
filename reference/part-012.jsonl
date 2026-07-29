@@ -21,3 +21,4 @@
 {"index": "U+1EA6", "entries": [{"character": "\u1ea6", "name": "LATIN CAPITAL LETTER A WITH CIRCUMFLEX AND GRAVE", "nfd": "A\u0302\u0300", "nfc": "\u1ea6", "utf8_bytes": [3, 5]}]}
 {"index": "U+1EA7", "entries": [{"character": "\u1ea7", "name": "LATIN SMALL LETTER A WITH CIRCUMFLEX AND GRAVE", "nfd": "a\u0302\u0300", "nfc": "\u1ea7", "utf8_bytes": [3, 5]}]}
 {"index": "U+1EA8", "entries": [{"character": "\u1ea8", "name": "LATIN CAPITAL LETTER A WITH CIRCUMFLEX AND HOOK ABOVE", "nfd": "A\u0302\u0309", "nfc": "\u1ea8", "utf8_bytes": [3, 5]}]}
+{"index": "U+1EA9", "entries": [{"character": "\u1ea9", "name": "LATIN SMALL LETTER A WITH CIRCUMFLEX AND HOOK ABOVE", "nfd": "a\u0302\u0309", "nfc": "\u1ea9", "utf8_bytes": [3, 5]}]}
