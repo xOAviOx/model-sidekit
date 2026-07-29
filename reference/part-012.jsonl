@@ -2,3 +2,4 @@
 {"index": "U+1E8E", "entries": [{"character": "\u1e8e", "name": "LATIN CAPITAL LETTER Y WITH DOT ABOVE", "nfd": "Y\u0307", "nfc": "\u1e8e", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E8F", "entries": [{"character": "\u1e8f", "name": "LATIN SMALL LETTER Y WITH DOT ABOVE", "nfd": "y\u0307", "nfc": "\u1e8f", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E90", "entries": [{"character": "\u1e90", "name": "LATIN CAPITAL LETTER Z WITH CIRCUMFLEX", "nfd": "Z\u0302", "nfc": "\u1e90", "utf8_bytes": [3, 3]}]}
+{"index": "U+1E91", "entries": [{"character": "\u1e91", "name": "LATIN SMALL LETTER Z WITH CIRCUMFLEX", "nfd": "z\u0302", "nfc": "\u1e91", "utf8_bytes": [3, 3]}]}
