@@ -36,3 +36,4 @@
 {"index": "U+1E7E", "entries": [{"character": "\u1e7e", "name": "LATIN CAPITAL LETTER V WITH DOT BELOW", "nfd": "V\u0323", "nfc": "\u1e7e", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E7F", "entries": [{"character": "\u1e7f", "name": "LATIN SMALL LETTER V WITH DOT BELOW", "nfd": "v\u0323", "nfc": "\u1e7f", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E80", "entries": [{"character": "\u1e80", "name": "LATIN CAPITAL LETTER W WITH GRAVE", "nfd": "W\u0300", "nfc": "\u1e80", "utf8_bytes": [3, 3]}]}
+{"index": "U+1E81", "entries": [{"character": "\u1e81", "name": "LATIN SMALL LETTER W WITH GRAVE", "nfd": "w\u0300", "nfc": "\u1e81", "utf8_bytes": [3, 3]}]}
