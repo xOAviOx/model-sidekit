@@ -39,3 +39,4 @@
 {"index": "U+1E81", "entries": [{"character": "\u1e81", "name": "LATIN SMALL LETTER W WITH GRAVE", "nfd": "w\u0300", "nfc": "\u1e81", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E82", "entries": [{"character": "\u1e82", "name": "LATIN CAPITAL LETTER W WITH ACUTE", "nfd": "W\u0301", "nfc": "\u1e82", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E83", "entries": [{"character": "\u1e83", "name": "LATIN SMALL LETTER W WITH ACUTE", "nfd": "w\u0301", "nfc": "\u1e83", "utf8_bytes": [3, 3]}]}
+{"index": "U+1E84", "entries": [{"character": "\u1e84", "name": "LATIN CAPITAL LETTER W WITH DIAERESIS", "nfd": "W\u0308", "nfc": "\u1e84", "utf8_bytes": [3, 3]}]}
