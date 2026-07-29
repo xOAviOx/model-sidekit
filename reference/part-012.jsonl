@@ -17,3 +17,4 @@
 {"index": "U+1EA2", "entries": [{"character": "\u1ea2", "name": "LATIN CAPITAL LETTER A WITH HOOK ABOVE", "nfd": "A\u0309", "nfc": "\u1ea2", "utf8_bytes": [3, 3]}]}
 {"index": "U+1EA3", "entries": [{"character": "\u1ea3", "name": "LATIN SMALL LETTER A WITH HOOK ABOVE", "nfd": "a\u0309", "nfc": "\u1ea3", "utf8_bytes": [3, 3]}]}
 {"index": "U+1EA4", "entries": [{"character": "\u1ea4", "name": "LATIN CAPITAL LETTER A WITH CIRCUMFLEX AND ACUTE", "nfd": "A\u0302\u0301", "nfc": "\u1ea4", "utf8_bytes": [3, 5]}]}
+{"index": "U+1EA5", "entries": [{"character": "\u1ea5", "name": "LATIN SMALL LETTER A WITH CIRCUMFLEX AND ACUTE", "nfd": "a\u0302\u0301", "nfc": "\u1ea5", "utf8_bytes": [3, 5]}]}
