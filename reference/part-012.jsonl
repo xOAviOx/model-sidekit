@@ -6,3 +6,4 @@
 {"index": "U+1E92", "entries": [{"character": "\u1e92", "name": "LATIN CAPITAL LETTER Z WITH DOT BELOW", "nfd": "Z\u0323", "nfc": "\u1e92", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E93", "entries": [{"character": "\u1e93", "name": "LATIN SMALL LETTER Z WITH DOT BELOW", "nfd": "z\u0323", "nfc": "\u1e93", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E94", "entries": [{"character": "\u1e94", "name": "LATIN CAPITAL LETTER Z WITH LINE BELOW", "nfd": "Z\u0331", "nfc": "\u1e94", "utf8_bytes": [3, 3]}]}
+{"index": "U+1E95", "entries": [{"character": "\u1e95", "name": "LATIN SMALL LETTER Z WITH LINE BELOW", "nfd": "z\u0331", "nfc": "\u1e95", "utf8_bytes": [3, 3]}]}
