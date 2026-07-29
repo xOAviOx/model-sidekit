@@ -47,3 +47,4 @@
 {"index": "U+1E89", "entries": [{"character": "\u1e89", "name": "LATIN SMALL LETTER W WITH DOT BELOW", "nfd": "w\u0323", "nfc": "\u1e89", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E8A", "entries": [{"character": "\u1e8a", "name": "LATIN CAPITAL LETTER X WITH DOT ABOVE", "nfd": "X\u0307", "nfc": "\u1e8a", "utf8_bytes": [3, 3]}]}
 {"index": "U+1E8B", "entries": [{"character": "\u1e8b", "name": "LATIN SMALL LETTER X WITH DOT ABOVE", "nfd": "x\u0307", "nfc": "\u1e8b", "utf8_bytes": [3, 3]}]}
+{"index": "U+1E8C", "entries": [{"character": "\u1e8c", "name": "LATIN CAPITAL LETTER X WITH DIAERESIS", "nfd": "X\u0308", "nfc": "\u1e8c", "utf8_bytes": [3, 3]}]}
