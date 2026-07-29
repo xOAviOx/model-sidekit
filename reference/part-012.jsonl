@@ -30,3 +30,4 @@
 {"index": "U+1EAF", "entries": [{"character": "\u1eaf", "name": "LATIN SMALL LETTER A WITH BREVE AND ACUTE", "nfd": "a\u0306\u0301", "nfc": "\u1eaf", "utf8_bytes": [3, 5]}]}
 {"index": "U+1EB0", "entries": [{"character": "\u1eb0", "name": "LATIN CAPITAL LETTER A WITH BREVE AND GRAVE", "nfd": "A\u0306\u0300", "nfc": "\u1eb0", "utf8_bytes": [3, 5]}]}
 {"index": "U+1EB1", "entries": [{"character": "\u1eb1", "name": "LATIN SMALL LETTER A WITH BREVE AND GRAVE", "nfd": "a\u0306\u0300", "nfc": "\u1eb1", "utf8_bytes": [3, 5]}]}
+{"index": "U+1EB2", "entries": [{"character": "\u1eb2", "name": "LATIN CAPITAL LETTER A WITH BREVE AND HOOK ABOVE", "nfd": "A\u0306\u0309", "nfc": "\u1eb2", "utf8_bytes": [3, 5]}]}
