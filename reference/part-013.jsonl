@@ -24,3 +24,4 @@
 {"index": "U+1EDB", "entries": [{"character": "\u1edb", "name": "LATIN SMALL LETTER O WITH HORN AND ACUTE", "nfd": "o\u031b\u0301", "nfc": "\u1edb", "utf8_bytes": [3, 5]}]}
 {"index": "U+1EDC", "entries": [{"character": "\u1edc", "name": "LATIN CAPITAL LETTER O WITH HORN AND GRAVE", "nfd": "O\u031b\u0300", "nfc": "\u1edc", "utf8_bytes": [3, 5]}]}
 {"index": "U+1EDD", "entries": [{"character": "\u1edd", "name": "LATIN SMALL LETTER O WITH HORN AND GRAVE", "nfd": "o\u031b\u0300", "nfc": "\u1edd", "utf8_bytes": [3, 5]}]}
+{"index": "U+1EDE", "entries": [{"character": "\u1ede", "name": "LATIN CAPITAL LETTER O WITH HORN AND HOOK ABOVE", "nfd": "O\u031b\u0309", "nfc": "\u1ede", "utf8_bytes": [3, 5]}]}
