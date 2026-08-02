@@ -3,3 +3,4 @@
 {"index": "U+1EC6", "entries": [{"character": "\u1ec6", "name": "LATIN CAPITAL LETTER E WITH CIRCUMFLEX AND DOT BELOW", "nfd": "E\u0323\u0302", "nfc": "\u1ec6", "utf8_bytes": [3, 5]}]}
 {"index": "U+1EC7", "entries": [{"character": "\u1ec7", "name": "LATIN SMALL LETTER E WITH CIRCUMFLEX AND DOT BELOW", "nfd": "e\u0323\u0302", "nfc": "\u1ec7", "utf8_bytes": [3, 5]}]}
 {"index": "U+1EC8", "entries": [{"character": "\u1ec8", "name": "LATIN CAPITAL LETTER I WITH HOOK ABOVE", "nfd": "I\u0309", "nfc": "\u1ec8", "utf8_bytes": [3, 3]}]}
+{"index": "U+1EC9", "entries": [{"character": "\u1ec9", "name": "LATIN SMALL LETTER I WITH HOOK ABOVE", "nfd": "i\u0309", "nfc": "\u1ec9", "utf8_bytes": [3, 3]}]}
