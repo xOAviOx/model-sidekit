@@ -29,3 +29,4 @@
 {"index": "U+1EE0", "entries": [{"character": "\u1ee0", "name": "LATIN CAPITAL LETTER O WITH HORN AND TILDE", "nfd": "O\u031b\u0303", "nfc": "\u1ee0", "utf8_bytes": [3, 5]}]}
 {"index": "U+1EE1", "entries": [{"character": "\u1ee1", "name": "LATIN SMALL LETTER O WITH HORN AND TILDE", "nfd": "o\u031b\u0303", "nfc": "\u1ee1", "utf8_bytes": [3, 5]}]}
 {"index": "U+1EE2", "entries": [{"character": "\u1ee2", "name": "LATIN CAPITAL LETTER O WITH HORN AND DOT BELOW", "nfd": "O\u031b\u0323", "nfc": "\u1ee2", "utf8_bytes": [3, 5]}]}
+{"index": "U+1EE3", "entries": [{"character": "\u1ee3", "name": "LATIN SMALL LETTER O WITH HORN AND DOT BELOW", "nfd": "o\u031b\u0323", "nfc": "\u1ee3", "utf8_bytes": [3, 5]}]}
