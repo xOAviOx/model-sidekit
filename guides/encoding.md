@@ -13,3 +13,15 @@ python3 run.py encoding vocabulary '["uk","in","ca"]'
 ```json
 {"ca": 0, "in": 1, "uk": 2}
 ```
+
+## `ordinal`
+
+Convert labels to integer IDs.
+
+```sh
+python3 run.py encoding ordinal '["uk","in","ca"]'
+```
+
+```json
+[2, 1, 0]
+```
