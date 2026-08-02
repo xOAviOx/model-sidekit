@@ -22,3 +22,4 @@
 {"index": "U+1ED9", "entries": [{"character": "\u1ed9", "name": "LATIN SMALL LETTER O WITH CIRCUMFLEX AND DOT BELOW", "nfd": "o\u0323\u0302", "nfc": "\u1ed9", "utf8_bytes": [3, 5]}]}
 {"index": "U+1EDA", "entries": [{"character": "\u1eda", "name": "LATIN CAPITAL LETTER O WITH HORN AND ACUTE", "nfd": "O\u031b\u0301", "nfc": "\u1eda", "utf8_bytes": [3, 5]}]}
 {"index": "U+1EDB", "entries": [{"character": "\u1edb", "name": "LATIN SMALL LETTER O WITH HORN AND ACUTE", "nfd": "o\u031b\u0301", "nfc": "\u1edb", "utf8_bytes": [3, 5]}]}
+{"index": "U+1EDC", "entries": [{"character": "\u1edc", "name": "LATIN CAPITAL LETTER O WITH HORN AND GRAVE", "nfd": "O\u031b\u0300", "nfc": "\u1edc", "utf8_bytes": [3, 5]}]}
