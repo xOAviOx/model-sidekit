@@ -39,3 +39,4 @@ when the commits were created.
 | [scaling](guides/scaling.md) | Prepare numeric features |
 | [impute](guides/impute.md) | Fill missing feature values |
 | [labels](guides/labels.md) | Inspect class balance |
+| [encoding](guides/encoding.md) | Encode categorical features |
