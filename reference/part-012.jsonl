@@ -40,3 +40,4 @@
 {"index": "U+1EB9", "entries": [{"character": "\u1eb9", "name": "LATIN SMALL LETTER E WITH DOT BELOW", "nfd": "e\u0323", "nfc": "\u1eb9", "utf8_bytes": [3, 3]}]}
 {"index": "U+1EBA", "entries": [{"character": "\u1eba", "name": "LATIN CAPITAL LETTER E WITH HOOK ABOVE", "nfd": "E\u0309", "nfc": "\u1eba", "utf8_bytes": [3, 3]}]}
 {"index": "U+1EBB", "entries": [{"character": "\u1ebb", "name": "LATIN SMALL LETTER E WITH HOOK ABOVE", "nfd": "e\u0309", "nfc": "\u1ebb", "utf8_bytes": [3, 3]}]}
+{"index": "U+1EBC", "entries": [{"character": "\u1ebc", "name": "LATIN CAPITAL LETTER E WITH TILDE", "nfd": "E\u0303", "nfc": "\u1ebc", "utf8_bytes": [3, 3]}]}
