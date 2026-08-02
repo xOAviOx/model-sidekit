@@ -142,5 +142,23 @@
         ]
       ]
     }
+  },
+  "single": {
+    "input": [
+      "a"
+    ],
+    "output": {
+      "vocabulary": {
+        "a": 0
+      },
+      "ordinal": [
+        0
+      ],
+      "one_hot": [
+        [
+          1
+        ]
+      ]
+    }
   }
 }
