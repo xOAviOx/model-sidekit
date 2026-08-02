@@ -8,3 +8,4 @@
 {"index": "U+1ECB", "entries": [{"character": "\u1ecb", "name": "LATIN SMALL LETTER I WITH DOT BELOW", "nfd": "i\u0323", "nfc": "\u1ecb", "utf8_bytes": [3, 3]}]}
 {"index": "U+1ECC", "entries": [{"character": "\u1ecc", "name": "LATIN CAPITAL LETTER O WITH DOT BELOW", "nfd": "O\u0323", "nfc": "\u1ecc", "utf8_bytes": [3, 3]}]}
 {"index": "U+1ECD", "entries": [{"character": "\u1ecd", "name": "LATIN SMALL LETTER O WITH DOT BELOW", "nfd": "o\u0323", "nfc": "\u1ecd", "utf8_bytes": [3, 3]}]}
+{"index": "U+1ECE", "entries": [{"character": "\u1ece", "name": "LATIN CAPITAL LETTER O WITH HOOK ABOVE", "nfd": "O\u0309", "nfc": "\u1ece", "utf8_bytes": [3, 3]}]}
