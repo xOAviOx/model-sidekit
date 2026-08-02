@@ -10,3 +10,4 @@
 {"index": "U+1ECD", "entries": [{"character": "\u1ecd", "name": "LATIN SMALL LETTER O WITH DOT BELOW", "nfd": "o\u0323", "nfc": "\u1ecd", "utf8_bytes": [3, 3]}]}
 {"index": "U+1ECE", "entries": [{"character": "\u1ece", "name": "LATIN CAPITAL LETTER O WITH HOOK ABOVE", "nfd": "O\u0309", "nfc": "\u1ece", "utf8_bytes": [3, 3]}]}
 {"index": "U+1ECF", "entries": [{"character": "\u1ecf", "name": "LATIN SMALL LETTER O WITH HOOK ABOVE", "nfd": "o\u0309", "nfc": "\u1ecf", "utf8_bytes": [3, 3]}]}
+{"index": "U+1ED0", "entries": [{"character": "\u1ed0", "name": "LATIN CAPITAL LETTER O WITH CIRCUMFLEX AND ACUTE", "nfd": "O\u0302\u0301", "nfc": "\u1ed0", "utf8_bytes": [3, 5]}]}
