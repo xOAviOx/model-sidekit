@@ -1,1 +1,2 @@
 {"index": "U+1EC4", "entries": [{"character": "\u1ec4", "name": "LATIN CAPITAL LETTER E WITH CIRCUMFLEX AND TILDE", "nfd": "E\u0302\u0303", "nfc": "\u1ec4", "utf8_bytes": [3, 5]}]}
+{"index": "U+1EC5", "entries": [{"character": "\u1ec5", "name": "LATIN SMALL LETTER E WITH CIRCUMFLEX AND TILDE", "nfd": "e\u0302\u0303", "nfc": "\u1ec5", "utf8_bytes": [3, 5]}]}
