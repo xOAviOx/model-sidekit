@@ -10,3 +10,9 @@ def ordinal(labels):
     """Convert labels to integer IDs."""
     v = vocabulary(labels)
     return [v[x] for x in labels]
+
+
+def one_hot(labels):
+    """Expand IDs into binary indicator rows."""
+    v = vocabulary(labels)
+    return [[int(x == k) for k in v] for x in labels]
