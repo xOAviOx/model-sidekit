@@ -19,3 +19,4 @@
 {"index": "U+1ED6", "entries": [{"character": "\u1ed6", "name": "LATIN CAPITAL LETTER O WITH CIRCUMFLEX AND TILDE", "nfd": "O\u0302\u0303", "nfc": "\u1ed6", "utf8_bytes": [3, 5]}]}
 {"index": "U+1ED7", "entries": [{"character": "\u1ed7", "name": "LATIN SMALL LETTER O WITH CIRCUMFLEX AND TILDE", "nfd": "o\u0302\u0303", "nfc": "\u1ed7", "utf8_bytes": [3, 5]}]}
 {"index": "U+1ED8", "entries": [{"character": "\u1ed8", "name": "LATIN CAPITAL LETTER O WITH CIRCUMFLEX AND DOT BELOW", "nfd": "O\u0323\u0302", "nfc": "\u1ed8", "utf8_bytes": [3, 5]}]}
+{"index": "U+1ED9", "entries": [{"character": "\u1ed9", "name": "LATIN SMALL LETTER O WITH CIRCUMFLEX AND DOT BELOW", "nfd": "o\u0323\u0302", "nfc": "\u1ed9", "utf8_bytes": [3, 5]}]}
