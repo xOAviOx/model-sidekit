@@ -44,3 +44,4 @@
 {"index": "U+1EBD", "entries": [{"character": "\u1ebd", "name": "LATIN SMALL LETTER E WITH TILDE", "nfd": "e\u0303", "nfc": "\u1ebd", "utf8_bytes": [3, 3]}]}
 {"index": "U+1EBE", "entries": [{"character": "\u1ebe", "name": "LATIN CAPITAL LETTER E WITH CIRCUMFLEX AND ACUTE", "nfd": "E\u0302\u0301", "nfc": "\u1ebe", "utf8_bytes": [3, 5]}]}
 {"index": "U+1EBF", "entries": [{"character": "\u1ebf", "name": "LATIN SMALL LETTER E WITH CIRCUMFLEX AND ACUTE", "nfd": "e\u0302\u0301", "nfc": "\u1ebf", "utf8_bytes": [3, 5]}]}
+{"index": "U+1EC0", "entries": [{"character": "\u1ec0", "name": "LATIN CAPITAL LETTER E WITH CIRCUMFLEX AND GRAVE", "nfd": "E\u0302\u0300", "nfc": "\u1ec0", "utf8_bytes": [3, 5]}]}
