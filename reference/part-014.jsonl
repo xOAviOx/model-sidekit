@@ -31,3 +31,4 @@
 {"index": "U+1F1C", "entries": [{"character": "\u1f1c", "name": "GREEK CAPITAL LETTER EPSILON WITH PSILI AND OXIA", "nfd": "\u0395\u0313\u0301", "nfc": "\u1f1c", "utf8_bytes": [3, 6]}]}
 {"index": "U+1F1D", "entries": [{"character": "\u1f1d", "name": "GREEK CAPITAL LETTER EPSILON WITH DASIA AND OXIA", "nfd": "\u0395\u0314\u0301", "nfc": "\u1f1d", "utf8_bytes": [3, 6]}]}
 {"index": "U+1F20", "entries": [{"character": "\u1f20", "name": "GREEK SMALL LETTER ETA WITH PSILI", "nfd": "\u03b7\u0313", "nfc": "\u1f20", "utf8_bytes": [3, 4]}]}
+{"index": "U+1F21", "entries": [{"character": "\u1f21", "name": "GREEK SMALL LETTER ETA WITH DASIA", "nfd": "\u03b7\u0314", "nfc": "\u1f21", "utf8_bytes": [3, 4]}]}
