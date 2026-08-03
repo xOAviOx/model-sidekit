@@ -36,3 +36,4 @@
 {"index": "U+1F23", "entries": [{"character": "\u1f23", "name": "GREEK SMALL LETTER ETA WITH DASIA AND VARIA", "nfd": "\u03b7\u0314\u0300", "nfc": "\u1f23", "utf8_bytes": [3, 6]}]}
 {"index": "U+1F24", "entries": [{"character": "\u1f24", "name": "GREEK SMALL LETTER ETA WITH PSILI AND OXIA", "nfd": "\u03b7\u0313\u0301", "nfc": "\u1f24", "utf8_bytes": [3, 6]}]}
 {"index": "U+1F25", "entries": [{"character": "\u1f25", "name": "GREEK SMALL LETTER ETA WITH DASIA AND OXIA", "nfd": "\u03b7\u0314\u0301", "nfc": "\u1f25", "utf8_bytes": [3, 6]}]}
+{"index": "U+1F26", "entries": [{"character": "\u1f26", "name": "GREEK SMALL LETTER ETA WITH PSILI AND PERISPOMENI", "nfd": "\u03b7\u0313\u0342", "nfc": "\u1f26", "utf8_bytes": [3, 6]}]}
