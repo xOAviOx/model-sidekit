@@ -35,3 +35,4 @@
 {"index": "U+1EE6", "entries": [{"character": "\u1ee6", "name": "LATIN CAPITAL LETTER U WITH HOOK ABOVE", "nfd": "U\u0309", "nfc": "\u1ee6", "utf8_bytes": [3, 3]}]}
 {"index": "U+1EE7", "entries": [{"character": "\u1ee7", "name": "LATIN SMALL LETTER U WITH HOOK ABOVE", "nfd": "u\u0309", "nfc": "\u1ee7", "utf8_bytes": [3, 3]}]}
 {"index": "U+1EE8", "entries": [{"character": "\u1ee8", "name": "LATIN CAPITAL LETTER U WITH HORN AND ACUTE", "nfd": "U\u031b\u0301", "nfc": "\u1ee8", "utf8_bytes": [3, 5]}]}
+{"index": "U+1EE9", "entries": [{"character": "\u1ee9", "name": "LATIN SMALL LETTER U WITH HORN AND ACUTE", "nfd": "u\u031b\u0301", "nfc": "\u1ee9", "utf8_bytes": [3, 5]}]}
