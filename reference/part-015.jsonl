@@ -24,3 +24,4 @@
 {"index": "U+1F4B", "entries": [{"character": "\u1f4b", "name": "GREEK CAPITAL LETTER OMICRON WITH DASIA AND VARIA", "nfd": "\u039f\u0314\u0300", "nfc": "\u1f4b", "utf8_bytes": [3, 6]}]}
 {"index": "U+1F4C", "entries": [{"character": "\u1f4c", "name": "GREEK CAPITAL LETTER OMICRON WITH PSILI AND OXIA", "nfd": "\u039f\u0313\u0301", "nfc": "\u1f4c", "utf8_bytes": [3, 6]}]}
 {"index": "U+1F4D", "entries": [{"character": "\u1f4d", "name": "GREEK CAPITAL LETTER OMICRON WITH DASIA AND OXIA", "nfd": "\u039f\u0314\u0301", "nfc": "\u1f4d", "utf8_bytes": [3, 6]}]}
+{"index": "U+1F50", "entries": [{"character": "\u1f50", "name": "GREEK SMALL LETTER UPSILON WITH PSILI", "nfd": "\u03c5\u0313", "nfc": "\u1f50", "utf8_bytes": [3, 4]}]}
