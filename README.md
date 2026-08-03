@@ -40,3 +40,4 @@ when the commits were created.
 | [impute](guides/impute.md) | Fill missing feature values |
 | [labels](guides/labels.md) | Inspect class balance |
 | [encoding](guides/encoding.md) | Encode categorical features |
+| [leakage](guides/leakage.md) | Detect text overlap between dataset splits |
