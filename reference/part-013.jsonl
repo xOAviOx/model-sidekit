@@ -46,3 +46,4 @@
 {"index": "U+1EF1", "entries": [{"character": "\u1ef1", "name": "LATIN SMALL LETTER U WITH HORN AND DOT BELOW", "nfd": "u\u031b\u0323", "nfc": "\u1ef1", "utf8_bytes": [3, 5]}]}
 {"index": "U+1EF2", "entries": [{"character": "\u1ef2", "name": "LATIN CAPITAL LETTER Y WITH GRAVE", "nfd": "Y\u0300", "nfc": "\u1ef2", "utf8_bytes": [3, 3]}]}
 {"index": "U+1EF3", "entries": [{"character": "\u1ef3", "name": "LATIN SMALL LETTER Y WITH GRAVE", "nfd": "y\u0300", "nfc": "\u1ef3", "utf8_bytes": [3, 3]}]}
+{"index": "U+1EF4", "entries": [{"character": "\u1ef4", "name": "LATIN CAPITAL LETTER Y WITH DOT BELOW", "nfd": "Y\u0323", "nfc": "\u1ef4", "utf8_bytes": [3, 3]}]}
