@@ -4,3 +4,4 @@
 {"index": "U+1F35", "entries": [{"character": "\u1f35", "name": "GREEK SMALL LETTER IOTA WITH DASIA AND OXIA", "nfd": "\u03b9\u0314\u0301", "nfc": "\u1f35", "utf8_bytes": [3, 6]}]}
 {"index": "U+1F36", "entries": [{"character": "\u1f36", "name": "GREEK SMALL LETTER IOTA WITH PSILI AND PERISPOMENI", "nfd": "\u03b9\u0313\u0342", "nfc": "\u1f36", "utf8_bytes": [3, 6]}]}
 {"index": "U+1F37", "entries": [{"character": "\u1f37", "name": "GREEK SMALL LETTER IOTA WITH DASIA AND PERISPOMENI", "nfd": "\u03b9\u0314\u0342", "nfc": "\u1f37", "utf8_bytes": [3, 6]}]}
+{"index": "U+1F38", "entries": [{"character": "\u1f38", "name": "GREEK CAPITAL LETTER IOTA WITH PSILI", "nfd": "\u0399\u0313", "nfc": "\u1f38", "utf8_bytes": [3, 4]}]}
