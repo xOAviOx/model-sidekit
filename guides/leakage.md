@@ -13,3 +13,15 @@ python3 run.py leakage shared '[["One","two"],["one","Three"]]'
 ```json
 ["one"]
 ```
+
+## `affected`
+
+Locate contaminated evaluation rows.
+
+```sh
+python3 run.py leakage affected '[["One","two"],["one","Three"]]'
+```
+
+```json
+[0]
+```
