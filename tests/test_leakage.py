@@ -11,3 +11,7 @@ class TestLeakage(unittest.TestCase):
     def test_affected(self):
         result = leakage.affected([["A", " b "], ["B", "c"]])
         self.assertEqual(result, [0])
+
+    def test_clean(self):
+        result = leakage.clean([["A", " b "], ["B", "c"]])
+        self.assertEqual(result, ["c"])
