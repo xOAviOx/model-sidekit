@@ -9,3 +9,4 @@
 {"index": "U+1F04", "entries": [{"character": "\u1f04", "name": "GREEK SMALL LETTER ALPHA WITH PSILI AND OXIA", "nfd": "\u03b1\u0313\u0301", "nfc": "\u1f04", "utf8_bytes": [3, 6]}]}
 {"index": "U+1F05", "entries": [{"character": "\u1f05", "name": "GREEK SMALL LETTER ALPHA WITH DASIA AND OXIA", "nfd": "\u03b1\u0314\u0301", "nfc": "\u1f05", "utf8_bytes": [3, 6]}]}
 {"index": "U+1F06", "entries": [{"character": "\u1f06", "name": "GREEK SMALL LETTER ALPHA WITH PSILI AND PERISPOMENI", "nfd": "\u03b1\u0313\u0342", "nfc": "\u1f06", "utf8_bytes": [3, 6]}]}
+{"index": "U+1F07", "entries": [{"character": "\u1f07", "name": "GREEK SMALL LETTER ALPHA WITH DASIA AND PERISPOMENI", "nfd": "\u03b1\u0314\u0342", "nfc": "\u1f07", "utf8_bytes": [3, 6]}]}
