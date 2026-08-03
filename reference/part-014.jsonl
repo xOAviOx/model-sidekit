@@ -2,3 +2,4 @@
 {"index": "U+1EF7", "entries": [{"character": "\u1ef7", "name": "LATIN SMALL LETTER Y WITH HOOK ABOVE", "nfd": "y\u0309", "nfc": "\u1ef7", "utf8_bytes": [3, 3]}]}
 {"index": "U+1EF8", "entries": [{"character": "\u1ef8", "name": "LATIN CAPITAL LETTER Y WITH TILDE", "nfd": "Y\u0303", "nfc": "\u1ef8", "utf8_bytes": [3, 3]}]}
 {"index": "U+1EF9", "entries": [{"character": "\u1ef9", "name": "LATIN SMALL LETTER Y WITH TILDE", "nfd": "y\u0303", "nfc": "\u1ef9", "utf8_bytes": [3, 3]}]}
+{"index": "U+1F00", "entries": [{"character": "\u1f00", "name": "GREEK SMALL LETTER ALPHA WITH PSILI", "nfd": "\u03b1\u0313", "nfc": "\u1f00", "utf8_bytes": [3, 4]}]}
