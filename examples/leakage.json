@@ -168,5 +168,22 @@
         "c"
       ]
     }
+  },
+  "disjoint": {
+    "input": [
+      [
+        "a"
+      ],
+      [
+        "b"
+      ]
+    ],
+    "output": {
+      "shared": [],
+      "affected": [],
+      "clean": [
+        "b"
+      ]
+    }
   }
 }
