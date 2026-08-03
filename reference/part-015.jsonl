@@ -14,3 +14,4 @@
 {"index": "U+1F3F", "entries": [{"character": "\u1f3f", "name": "GREEK CAPITAL LETTER IOTA WITH DASIA AND PERISPOMENI", "nfd": "\u0399\u0314\u0342", "nfc": "\u1f3f", "utf8_bytes": [3, 6]}]}
 {"index": "U+1F40", "entries": [{"character": "\u1f40", "name": "GREEK SMALL LETTER OMICRON WITH PSILI", "nfd": "\u03bf\u0313", "nfc": "\u1f40", "utf8_bytes": [3, 4]}]}
 {"index": "U+1F41", "entries": [{"character": "\u1f41", "name": "GREEK SMALL LETTER OMICRON WITH DASIA", "nfd": "\u03bf\u0314", "nfc": "\u1f41", "utf8_bytes": [3, 4]}]}
+{"index": "U+1F42", "entries": [{"character": "\u1f42", "name": "GREEK SMALL LETTER OMICRON WITH PSILI AND VARIA", "nfd": "\u03bf\u0313\u0300", "nfc": "\u1f42", "utf8_bytes": [3, 6]}]}
