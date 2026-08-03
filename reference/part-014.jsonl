@@ -46,3 +46,4 @@
 {"index": "U+1F2D", "entries": [{"character": "\u1f2d", "name": "GREEK CAPITAL LETTER ETA WITH DASIA AND OXIA", "nfd": "\u0397\u0314\u0301", "nfc": "\u1f2d", "utf8_bytes": [3, 6]}]}
 {"index": "U+1F2E", "entries": [{"character": "\u1f2e", "name": "GREEK CAPITAL LETTER ETA WITH PSILI AND PERISPOMENI", "nfd": "\u0397\u0313\u0342", "nfc": "\u1f2e", "utf8_bytes": [3, 6]}]}
 {"index": "U+1F2F", "entries": [{"character": "\u1f2f", "name": "GREEK CAPITAL LETTER ETA WITH DASIA AND PERISPOMENI", "nfd": "\u0397\u0314\u0342", "nfc": "\u1f2f", "utf8_bytes": [3, 6]}]}
+{"index": "U+1F30", "entries": [{"character": "\u1f30", "name": "GREEK SMALL LETTER IOTA WITH PSILI", "nfd": "\u03b9\u0313", "nfc": "\u1f30", "utf8_bytes": [3, 4]}]}
