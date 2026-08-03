@@ -32,3 +32,4 @@
 {"index": "U+1EE3", "entries": [{"character": "\u1ee3", "name": "LATIN SMALL LETTER O WITH HORN AND DOT BELOW", "nfd": "o\u031b\u0323", "nfc": "\u1ee3", "utf8_bytes": [3, 5]}]}
 {"index": "U+1EE4", "entries": [{"character": "\u1ee4", "name": "LATIN CAPITAL LETTER U WITH DOT BELOW", "nfd": "U\u0323", "nfc": "\u1ee4", "utf8_bytes": [3, 3]}]}
 {"index": "U+1EE5", "entries": [{"character": "\u1ee5", "name": "LATIN SMALL LETTER U WITH DOT BELOW", "nfd": "u\u0323", "nfc": "\u1ee5", "utf8_bytes": [3, 3]}]}
+{"index": "U+1EE6", "entries": [{"character": "\u1ee6", "name": "LATIN CAPITAL LETTER U WITH HOOK ABOVE", "nfd": "U\u0309", "nfc": "\u1ee6", "utf8_bytes": [3, 3]}]}
