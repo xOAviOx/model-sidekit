@@ -3,3 +3,4 @@
 {"index": "U+1F6E", "entries": [{"character": "\u1f6e", "name": "GREEK CAPITAL LETTER OMEGA WITH PSILI AND PERISPOMENI", "nfd": "\u03a9\u0313\u0342", "nfc": "\u1f6e", "utf8_bytes": [3, 6]}]}
 {"index": "U+1F6F", "entries": [{"character": "\u1f6f", "name": "GREEK CAPITAL LETTER OMEGA WITH DASIA AND PERISPOMENI", "nfd": "\u03a9\u0314\u0342", "nfc": "\u1f6f", "utf8_bytes": [3, 6]}]}
 {"index": "U+1F70", "entries": [{"character": "\u1f70", "name": "GREEK SMALL LETTER ALPHA WITH VARIA", "nfd": "\u03b1\u0300", "nfc": "\u1f70", "utf8_bytes": [3, 4]}]}
+{"index": "U+1F71", "entries": [{"character": "\u1f71", "name": "GREEK SMALL LETTER ALPHA WITH OXIA", "nfd": "\u03b1\u0301", "nfc": "\u03ac", "utf8_bytes": [3, 4]}]}
