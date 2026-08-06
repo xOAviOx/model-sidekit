@@ -143,5 +143,13 @@
         "hi hi hi"
       ]
     }
+  },
+  "empty": {
+    "input": "",
+    "output": {
+      "tokens": [],
+      "bigrams": {},
+      "trigrams": []
+    }
   }
 }
