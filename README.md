@@ -41,3 +41,4 @@ when the commits were created.
 | [labels](guides/labels.md) | Inspect class balance |
 | [encoding](guides/encoding.md) | Encode categorical features |
 | [leakage](guides/leakage.md) | Detect text overlap between dataset splits |
+| [phrases](guides/phrases.md) | Extract adjacent word features |
