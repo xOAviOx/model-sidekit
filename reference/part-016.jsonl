@@ -15,3 +15,4 @@
 {"index": "U+1F7A", "entries": [{"character": "\u1f7a", "name": "GREEK SMALL LETTER UPSILON WITH VARIA", "nfd": "\u03c5\u0300", "nfc": "\u1f7a", "utf8_bytes": [3, 4]}]}
 {"index": "U+1F7B", "entries": [{"character": "\u1f7b", "name": "GREEK SMALL LETTER UPSILON WITH OXIA", "nfd": "\u03c5\u0301", "nfc": "\u03cd", "utf8_bytes": [3, 4]}]}
 {"index": "U+1F7C", "entries": [{"character": "\u1f7c", "name": "GREEK SMALL LETTER OMEGA WITH VARIA", "nfd": "\u03c9\u0300", "nfc": "\u1f7c", "utf8_bytes": [3, 4]}]}
+{"index": "U+1F7D", "entries": [{"character": "\u1f7d", "name": "GREEK SMALL LETTER OMEGA WITH OXIA", "nfd": "\u03c9\u0301", "nfc": "\u03ce", "utf8_bytes": [3, 4]}]}
