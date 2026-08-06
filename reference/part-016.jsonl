@@ -13,3 +13,4 @@
 {"index": "U+1F78", "entries": [{"character": "\u1f78", "name": "GREEK SMALL LETTER OMICRON WITH VARIA", "nfd": "\u03bf\u0300", "nfc": "\u1f78", "utf8_bytes": [3, 4]}]}
 {"index": "U+1F79", "entries": [{"character": "\u1f79", "name": "GREEK SMALL LETTER OMICRON WITH OXIA", "nfd": "\u03bf\u0301", "nfc": "\u03cc", "utf8_bytes": [3, 4]}]}
 {"index": "U+1F7A", "entries": [{"character": "\u1f7a", "name": "GREEK SMALL LETTER UPSILON WITH VARIA", "nfd": "\u03c5\u0300", "nfc": "\u1f7a", "utf8_bytes": [3, 4]}]}
+{"index": "U+1F7B", "entries": [{"character": "\u1f7b", "name": "GREEK SMALL LETTER UPSILON WITH OXIA", "nfd": "\u03c5\u0301", "nfc": "\u03cd", "utf8_bytes": [3, 4]}]}
