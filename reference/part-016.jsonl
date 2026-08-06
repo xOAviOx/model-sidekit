@@ -6,3 +6,4 @@
 {"index": "U+1F71", "entries": [{"character": "\u1f71", "name": "GREEK SMALL LETTER ALPHA WITH OXIA", "nfd": "\u03b1\u0301", "nfc": "\u03ac", "utf8_bytes": [3, 4]}]}
 {"index": "U+1F72", "entries": [{"character": "\u1f72", "name": "GREEK SMALL LETTER EPSILON WITH VARIA", "nfd": "\u03b5\u0300", "nfc": "\u1f72", "utf8_bytes": [3, 4]}]}
 {"index": "U+1F73", "entries": [{"character": "\u1f73", "name": "GREEK SMALL LETTER EPSILON WITH OXIA", "nfd": "\u03b5\u0301", "nfc": "\u03ad", "utf8_bytes": [3, 4]}]}
+{"index": "U+1F74", "entries": [{"character": "\u1f74", "name": "GREEK SMALL LETTER ETA WITH VARIA", "nfd": "\u03b7\u0300", "nfc": "\u1f74", "utf8_bytes": [3, 4]}]}
