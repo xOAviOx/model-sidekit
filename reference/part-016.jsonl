@@ -23,3 +23,4 @@
 {"index": "U+1F84", "entries": [{"character": "\u1f84", "name": "GREEK SMALL LETTER ALPHA WITH PSILI AND OXIA AND YPOGEGRAMMENI", "nfd": "\u03b1\u0313\u0301\u0345", "nfc": "\u1f84", "utf8_bytes": [3, 8]}]}
 {"index": "U+1F85", "entries": [{"character": "\u1f85", "name": "GREEK SMALL LETTER ALPHA WITH DASIA AND OXIA AND YPOGEGRAMMENI", "nfd": "\u03b1\u0314\u0301\u0345", "nfc": "\u1f85", "utf8_bytes": [3, 8]}]}
 {"index": "U+1F86", "entries": [{"character": "\u1f86", "name": "GREEK SMALL LETTER ALPHA WITH PSILI AND PERISPOMENI AND YPOGEGRAMMENI", "nfd": "\u03b1\u0313\u0342\u0345", "nfc": "\u1f86", "utf8_bytes": [3, 8]}]}
+{"index": "U+1F87", "entries": [{"character": "\u1f87", "name": "GREEK SMALL LETTER ALPHA WITH DASIA AND PERISPOMENI AND YPOGEGRAMMENI", "nfd": "\u03b1\u0314\u0342\u0345", "nfc": "\u1f87", "utf8_bytes": [3, 8]}]}
