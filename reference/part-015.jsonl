@@ -30,3 +30,4 @@
 {"index": "U+1F53", "entries": [{"character": "\u1f53", "name": "GREEK SMALL LETTER UPSILON WITH DASIA AND VARIA", "nfd": "\u03c5\u0314\u0300", "nfc": "\u1f53", "utf8_bytes": [3, 6]}]}
 {"index": "U+1F54", "entries": [{"character": "\u1f54", "name": "GREEK SMALL LETTER UPSILON WITH PSILI AND OXIA", "nfd": "\u03c5\u0313\u0301", "nfc": "\u1f54", "utf8_bytes": [3, 6]}]}
 {"index": "U+1F55", "entries": [{"character": "\u1f55", "name": "GREEK SMALL LETTER UPSILON WITH DASIA AND OXIA", "nfd": "\u03c5\u0314\u0301", "nfc": "\u1f55", "utf8_bytes": [3, 6]}]}
+{"index": "U+1F56", "entries": [{"character": "\u1f56", "name": "GREEK SMALL LETTER UPSILON WITH PSILI AND PERISPOMENI", "nfd": "\u03c5\u0313\u0342", "nfc": "\u1f56", "utf8_bytes": [3, 6]}]}
