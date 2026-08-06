@@ -9,3 +9,4 @@
 {"index": "U+1F74", "entries": [{"character": "\u1f74", "name": "GREEK SMALL LETTER ETA WITH VARIA", "nfd": "\u03b7\u0300", "nfc": "\u1f74", "utf8_bytes": [3, 4]}]}
 {"index": "U+1F75", "entries": [{"character": "\u1f75", "name": "GREEK SMALL LETTER ETA WITH OXIA", "nfd": "\u03b7\u0301", "nfc": "\u03ae", "utf8_bytes": [3, 4]}]}
 {"index": "U+1F76", "entries": [{"character": "\u1f76", "name": "GREEK SMALL LETTER IOTA WITH VARIA", "nfd": "\u03b9\u0300", "nfc": "\u1f76", "utf8_bytes": [3, 4]}]}
+{"index": "U+1F77", "entries": [{"character": "\u1f77", "name": "GREEK SMALL LETTER IOTA WITH OXIA", "nfd": "\u03b9\u0301", "nfc": "\u03af", "utf8_bytes": [3, 4]}]}
