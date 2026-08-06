@@ -42,3 +42,4 @@
 {"index": "U+1F63", "entries": [{"character": "\u1f63", "name": "GREEK SMALL LETTER OMEGA WITH DASIA AND VARIA", "nfd": "\u03c9\u0314\u0300", "nfc": "\u1f63", "utf8_bytes": [3, 6]}]}
 {"index": "U+1F64", "entries": [{"character": "\u1f64", "name": "GREEK SMALL LETTER OMEGA WITH PSILI AND OXIA", "nfd": "\u03c9\u0313\u0301", "nfc": "\u1f64", "utf8_bytes": [3, 6]}]}
 {"index": "U+1F65", "entries": [{"character": "\u1f65", "name": "GREEK SMALL LETTER OMEGA WITH DASIA AND OXIA", "nfd": "\u03c9\u0314\u0301", "nfc": "\u1f65", "utf8_bytes": [3, 6]}]}
+{"index": "U+1F66", "entries": [{"character": "\u1f66", "name": "GREEK SMALL LETTER OMEGA WITH PSILI AND PERISPOMENI", "nfd": "\u03c9\u0313\u0342", "nfc": "\u1f66", "utf8_bytes": [3, 6]}]}
