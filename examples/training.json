@@ -37,5 +37,18 @@
       "steps": 1,
       "padding": 0
     }
+  },
+  "accumulate": {
+    "input": {
+      "rows": 10,
+      "batch": 2,
+      "accumulate": 4,
+      "epochs": 2
+    },
+    "output": {
+      "batches": 5,
+      "steps": 4,
+      "padding": 0
+    }
   }
 }
