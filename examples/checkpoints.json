@@ -57,5 +57,18 @@
       "stale": 1,
       "drift": 1
     }
+  },
+  "late": {
+    "input": [
+      3,
+      4,
+      3,
+      1
+    ],
+    "output": {
+      "best": 4,
+      "stale": 0,
+      "drift": 0
+    }
   }
 }
