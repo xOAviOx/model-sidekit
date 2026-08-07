@@ -13,3 +13,15 @@ python3 run.py lexicon frequency '["cat runs","dog runs"]'
 ```json
 {"cat": 1, "runs": 2, "dog": 1}
 ```
+
+## `idf`
+
+Calculate smoothed natural log inverse frequencies.
+
+```sh
+python3 run.py lexicon idf '["cat runs","dog runs"]'
+```
+
+```json
+{"cat": 1.4054651081081644, "runs": 1.0, "dog": 1.4054651081081644}
+```
