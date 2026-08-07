@@ -123,5 +123,29 @@
       ],
       "overhead": 1
     }
+  },
+  "multiline": {
+    "input": {
+      "text": "a\nb c",
+      "size": 2,
+      "overlap": 1
+    },
+    "output": {
+      "spans": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "split": [
+        "a b",
+        "b c"
+      ],
+      "overhead": 1
+    }
   }
 }
