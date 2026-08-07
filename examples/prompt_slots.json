@@ -1,0 +1,19 @@
+{
+  "missing": {
+    "input": {
+      "prompt": "{x}{y}",
+      "values": {}
+    },
+    "output": {
+      "slots": [
+        "x",
+        "y"
+      ],
+      "missing": [
+        "x",
+        "y"
+      ],
+      "unused": []
+    }
+  }
+}
