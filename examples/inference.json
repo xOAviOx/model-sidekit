@@ -68,5 +68,19 @@
       "completion": 2.0,
       "batch": 3.0
     }
+  },
+  "balanced": {
+    "input": {
+      "input": 1000,
+      "output": 1000,
+      "in_rate": 3,
+      "out_rate": 3,
+      "calls": 3
+    },
+    "output": {
+      "prompt": 0.003,
+      "completion": 0.003,
+      "batch": 0.018000000000000002
+    }
   }
 }
