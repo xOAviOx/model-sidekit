@@ -70,5 +70,17 @@
       "stale": 0,
       "drift": 0
     }
+  },
+  "early": {
+    "input": [
+      1,
+      3,
+      2
+    ],
+    "output": {
+      "best": 1,
+      "stale": 2,
+      "drift": 1
+    }
   }
 }
