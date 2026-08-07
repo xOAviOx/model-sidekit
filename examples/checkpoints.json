@@ -9,5 +9,17 @@
       "stale": 1,
       "drift": 0
     }
+  },
+  "increasing": {
+    "input": [
+      1,
+      2,
+      3
+    ],
+    "output": {
+      "best": 1,
+      "stale": 2,
+      "drift": 2
+    }
   }
 }
