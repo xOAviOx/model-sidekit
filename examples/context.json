@@ -102,5 +102,23 @@
         1
       ]
     }
+  },
+  "small": {
+    "input": {
+      "limit": 1,
+      "system": 0,
+      "output": 0,
+      "messages": [
+        1,
+        1
+      ]
+    },
+    "output": {
+      "capacity": 1,
+      "overflow": 1,
+      "retain": [
+        1
+      ]
+    }
   }
 }
