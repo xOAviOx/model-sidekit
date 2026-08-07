@@ -12,5 +12,19 @@
       "completion": 0.0009,
       "batch": 24.000000000000004
     }
+  },
+  "zero-calls": {
+    "input": {
+      "input": 2,
+      "output": 4,
+      "in_rate": 1,
+      "out_rate": 2,
+      "calls": 0
+    },
+    "output": {
+      "prompt": 2e-06,
+      "completion": 8e-06,
+      "batch": 0.0
+    }
   }
 }
