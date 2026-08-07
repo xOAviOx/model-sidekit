@@ -21,5 +21,17 @@
       "stale": 2,
       "drift": 2
     }
+  },
+  "falling": {
+    "input": [
+      3,
+      2,
+      1
+    ],
+    "output": {
+      "best": 3,
+      "stale": 0,
+      "drift": 0
+    }
   }
 }
