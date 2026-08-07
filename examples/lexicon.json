@@ -214,5 +214,13 @@
         }
       ]
     }
+  },
+  "empty": {
+    "input": [],
+    "output": {
+      "frequency": {},
+      "idf": {},
+      "tfidf": []
+    }
   }
 }
