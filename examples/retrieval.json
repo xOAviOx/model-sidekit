@@ -50,5 +50,22 @@
       "rank": [],
       "best": null
     }
+  },
+  "unicode": {
+    "input": {
+      "query": "café",
+      "docs": [
+        "Café"
+      ]
+    },
+    "output": {
+      "scores": [
+        1.0
+      ],
+      "rank": [
+        0
+      ],
+      "best": "Café"
+    }
   }
 }
