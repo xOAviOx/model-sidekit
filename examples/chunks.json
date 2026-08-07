@@ -147,5 +147,29 @@
       ],
       "overhead": 1
     }
+  },
+  "extra-space": {
+    "input": {
+      "text": "a   b  c",
+      "size": 2,
+      "overlap": 0
+    },
+    "output": {
+      "spans": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "split": [
+        "a b",
+        "c"
+      ],
+      "overhead": 0
+    }
   }
 }
