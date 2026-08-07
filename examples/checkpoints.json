@@ -94,5 +94,17 @@
       "stale": 1,
       "drift": 1
     }
+  },
+  "fractional": {
+    "input": [
+      0.4,
+      0.1,
+      0.3
+    ],
+    "output": {
+      "best": 2,
+      "stale": 1,
+      "drift": 0.19999999999999998
+    }
   }
 }
