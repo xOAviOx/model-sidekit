@@ -33,5 +33,23 @@
         20
       ]
     }
+  },
+  "oldest-large": {
+    "input": {
+      "limit": 30,
+      "system": 0,
+      "output": 10,
+      "messages": [
+        100,
+        5
+      ]
+    },
+    "output": {
+      "capacity": 20,
+      "overflow": 85,
+      "retain": [
+        5
+      ]
+    }
   }
 }
