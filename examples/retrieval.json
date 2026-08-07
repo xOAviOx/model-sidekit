@@ -1,0 +1,19 @@
+{
+  "case": {
+    "input": {
+      "query": "DOG",
+      "docs": [
+        "dog"
+      ]
+    },
+    "output": {
+      "scores": [
+        1.0
+      ],
+      "rank": [
+        0
+      ],
+      "best": "dog"
+    }
+  }
+}
