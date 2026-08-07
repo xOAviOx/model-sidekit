@@ -56,5 +56,20 @@
       "missing": [],
       "unused": []
     }
+  },
+  "nested": {
+    "input": {
+      "prompt": "{{x}}",
+      "values": {
+        "x": 1
+      }
+    },
+    "output": {
+      "slots": [
+        "x"
+      ],
+      "missing": [],
+      "unused": []
+    }
   }
 }
