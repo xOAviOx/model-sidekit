@@ -99,5 +99,29 @@
       ],
       "overhead": 0
     }
+  },
+  "wrap": {
+    "input": {
+      "text": "a b c d e f g",
+      "size": 4,
+      "overlap": 1
+    },
+    "output": {
+      "spans": [
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "split": [
+        "a b c d",
+        "d e f g"
+      ],
+      "overhead": 1
+    }
   }
 }
