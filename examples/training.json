@@ -89,5 +89,18 @@
       "steps": 391,
       "padding": 96
     }
+  },
+  "no-epochs": {
+    "input": {
+      "rows": 4,
+      "batch": 4,
+      "accumulate": 1,
+      "epochs": 0
+    },
+    "output": {
+      "batches": 1,
+      "steps": 0,
+      "padding": 0
+    }
   }
 }
