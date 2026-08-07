@@ -1,0 +1,13 @@
+{
+  "flat": {
+    "input": [
+      1,
+      1
+    ],
+    "output": {
+      "best": 1,
+      "stale": 1,
+      "drift": 0
+    }
+  }
+}
