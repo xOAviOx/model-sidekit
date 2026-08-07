@@ -82,5 +82,17 @@
       "stale": 2,
       "drift": 1
     }
+  },
+  "zero": {
+    "input": [
+      2,
+      0,
+      1
+    ],
+    "output": {
+      "best": 2,
+      "stale": 1,
+      "drift": 1
+    }
   }
 }
