@@ -50,5 +50,18 @@
       "steps": 4,
       "padding": 0
     }
+  },
+  "many-epochs": {
+    "input": {
+      "rows": 100,
+      "batch": 10,
+      "accumulate": 2,
+      "epochs": 100
+    },
+    "output": {
+      "batches": 10,
+      "steps": 500,
+      "padding": 0
+    }
   }
 }
