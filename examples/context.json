@@ -68,5 +68,20 @@
         50
       ]
     }
+  },
+  "no-space": {
+    "input": {
+      "limit": 10,
+      "system": 5,
+      "output": 5,
+      "messages": [
+        1
+      ]
+    },
+    "output": {
+      "capacity": 0,
+      "overflow": 1,
+      "retain": []
+    }
   }
 }
