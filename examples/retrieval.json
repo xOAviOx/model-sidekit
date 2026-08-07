@@ -35,5 +35,20 @@
       ],
       "best": "a b"
     }
+  },
+  "blank": {
+    "input": {
+      "query": "",
+      "docs": [
+        ""
+      ]
+    },
+    "output": {
+      "scores": [
+        0.0
+      ],
+      "rank": [],
+      "best": null
+    }
   }
 }
