@@ -82,5 +82,16 @@
       "missing": [],
       "unused": []
     }
+  },
+  "empty": {
+    "input": {
+      "prompt": "",
+      "values": {}
+    },
+    "output": {
+      "slots": [],
+      "missing": [],
+      "unused": []
+    }
   }
 }
