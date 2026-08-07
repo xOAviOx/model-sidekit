@@ -1,0 +1,16 @@
+{
+  "high-volume": {
+    "input": {
+      "input": 500,
+      "output": 100,
+      "in_rate": 3,
+      "out_rate": 9,
+      "calls": 10000
+    },
+    "output": {
+      "prompt": 0.0015,
+      "completion": 0.0009,
+      "batch": 24.000000000000004
+    }
+  }
+}
