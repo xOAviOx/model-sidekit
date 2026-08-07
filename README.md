@@ -42,3 +42,4 @@ when the commits were created.
 | [encoding](guides/encoding.md) | Encode categorical features |
 | [leakage](guides/leakage.md) | Detect text overlap between dataset splits |
 | [phrases](guides/phrases.md) | Extract adjacent word features |
+| [lexicon](guides/lexicon.md) | Find discriminative words in documents |
