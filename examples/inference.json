@@ -26,5 +26,19 @@
       "completion": 8e-06,
       "batch": 0.0
     }
+  },
+  "fractional": {
+    "input": {
+      "input": 100,
+      "output": 50,
+      "in_rate": 0.2,
+      "out_rate": 0.8,
+      "calls": 10
+    },
+    "output": {
+      "prompt": 2e-05,
+      "completion": 4e-05,
+      "batch": 0.0006000000000000001
+    }
   }
 }
