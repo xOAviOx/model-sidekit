@@ -63,5 +63,18 @@
       "steps": 500,
       "padding": 0
     }
+  },
+  "odd-size": {
+    "input": {
+      "rows": 25,
+      "batch": 3,
+      "accumulate": 3,
+      "epochs": 3
+    },
+    "output": {
+      "batches": 9,
+      "steps": 9,
+      "padding": 2
+    }
   }
 }
