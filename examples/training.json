@@ -76,5 +76,18 @@
       "steps": 9,
       "padding": 2
     }
+  },
+  "large": {
+    "input": {
+      "rows": 100000,
+      "batch": 128,
+      "accumulate": 2,
+      "epochs": 1
+    },
+    "output": {
+      "batches": 782,
+      "steps": 391,
+      "padding": 96
+    }
   }
 }
