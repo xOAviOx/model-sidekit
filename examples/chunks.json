@@ -70,5 +70,34 @@
       ],
       "overhead": 4
     }
+  },
+  "single": {
+    "input": {
+      "text": "x y z",
+      "size": 1,
+      "overlap": 0
+    },
+    "output": {
+      "spans": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "split": [
+        "x",
+        "y",
+        "z"
+      ],
+      "overhead": 0
+    }
   }
 }
