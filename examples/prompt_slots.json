@@ -30,5 +30,20 @@
         "a"
       ]
     }
+  },
+  "underscore": {
+    "input": {
+      "prompt": "{_name}",
+      "values": {}
+    },
+    "output": {
+      "slots": [
+        "_name"
+      ],
+      "missing": [
+        "_name"
+      ],
+      "unused": []
+    }
   }
 }
