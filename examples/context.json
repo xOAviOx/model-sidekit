@@ -51,5 +51,22 @@
         5
       ]
     }
+  },
+  "zero-output": {
+    "input": {
+      "limit": 50,
+      "system": 0,
+      "output": 0,
+      "messages": [
+        50
+      ]
+    },
+    "output": {
+      "capacity": 50,
+      "overflow": 0,
+      "retain": [
+        50
+      ]
+    }
   }
 }
