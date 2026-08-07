@@ -15,5 +15,20 @@
       ],
       "unused": []
     }
+  },
+  "unused": {
+    "input": {
+      "prompt": "hi",
+      "values": {
+        "a": 1
+      }
+    },
+    "output": {
+      "slots": [],
+      "missing": [],
+      "unused": [
+        "a"
+      ]
+    }
   }
 }
