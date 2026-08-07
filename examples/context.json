@@ -83,5 +83,24 @@
       "overflow": 1,
       "retain": []
     }
+  },
+  "discard": {
+    "input": {
+      "limit": 20,
+      "system": 5,
+      "output": 5,
+      "messages": [
+        20,
+        10,
+        1
+      ]
+    },
+    "output": {
+      "capacity": 10,
+      "overflow": 21,
+      "retain": [
+        1
+      ]
+    }
   }
 }
