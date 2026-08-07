@@ -54,5 +54,19 @@
       "completion": 2.0000000000000002e-07,
       "batch": 3.0000000000000004e-07
     }
+  },
+  "million": {
+    "input": {
+      "input": 1000000,
+      "output": 1000000,
+      "in_rate": 1,
+      "out_rate": 2,
+      "calls": 1
+    },
+    "output": {
+      "prompt": 1.0,
+      "completion": 2.0,
+      "batch": 3.0
+    }
   }
 }
