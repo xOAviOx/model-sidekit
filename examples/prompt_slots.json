@@ -93,5 +93,24 @@
       "missing": [],
       "unused": []
     }
+  },
+  "case": {
+    "input": {
+      "prompt": "{A}",
+      "values": {
+        "a": 1
+      }
+    },
+    "output": {
+      "slots": [
+        "A"
+      ],
+      "missing": [
+        "A"
+      ],
+      "unused": [
+        "a"
+      ]
+    }
   }
 }
