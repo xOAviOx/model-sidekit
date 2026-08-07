@@ -45,5 +45,17 @@
       "stale": 1,
       "drift": 0
     }
+  },
+  "rebound": {
+    "input": [
+      3,
+      1,
+      2
+    ],
+    "output": {
+      "best": 2,
+      "stale": 1,
+      "drift": 1
+    }
   }
 }
