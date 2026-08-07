@@ -33,5 +33,17 @@
       "stale": 0,
       "drift": 0
     }
+  },
+  "tie": {
+    "input": [
+      2,
+      1,
+      1
+    ],
+    "output": {
+      "best": 2,
+      "stale": 1,
+      "drift": 0
+    }
   }
 }
