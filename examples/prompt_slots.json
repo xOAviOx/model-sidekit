@@ -45,5 +45,16 @@
       ],
       "unused": []
     }
+  },
+  "ignored": {
+    "input": {
+      "prompt": "{1}",
+      "values": {}
+    },
+    "output": {
+      "slots": [],
+      "missing": [],
+      "unused": []
+    }
   }
 }
