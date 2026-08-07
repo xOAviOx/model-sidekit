@@ -40,5 +40,19 @@
       "completion": 4e-05,
       "batch": 0.0006000000000000001
     }
+  },
+  "tiny": {
+    "input": {
+      "input": 1,
+      "output": 1,
+      "in_rate": 0.1,
+      "out_rate": 0.2,
+      "calls": 1
+    },
+    "output": {
+      "prompt": 1.0000000000000001e-07,
+      "completion": 2.0000000000000002e-07,
+      "batch": 3.0000000000000004e-07
+    }
   }
 }
