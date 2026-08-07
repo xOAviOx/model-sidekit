@@ -1,0 +1,15 @@
+{
+  "full": {
+    "input": {
+      "rows": 16,
+      "batch": 4,
+      "accumulate": 2,
+      "epochs": 2
+    },
+    "output": {
+      "batches": 4,
+      "steps": 4,
+      "padding": 0
+    }
+  }
+}
