@@ -11,5 +11,18 @@
       "steps": 4,
       "padding": 0
     }
+  },
+  "tail": {
+    "input": {
+      "rows": 17,
+      "batch": 4,
+      "accumulate": 2,
+      "epochs": 2
+    },
+    "output": {
+      "batches": 5,
+      "steps": 6,
+      "padding": 3
+    }
   }
 }
