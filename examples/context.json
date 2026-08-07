@@ -120,5 +120,26 @@
         1
       ]
     }
+  },
+  "varied": {
+    "input": {
+      "limit": 60,
+      "system": 5,
+      "output": 15,
+      "messages": [
+        2,
+        3,
+        8,
+        30
+      ]
+    },
+    "output": {
+      "capacity": 40,
+      "overflow": 3,
+      "retain": [
+        8,
+        30
+      ]
+    }
   }
 }
