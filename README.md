@@ -43,3 +43,4 @@ when the commits were created.
 | [leakage](guides/leakage.md) | Detect text overlap between dataset splits |
 | [phrases](guides/phrases.md) | Extract adjacent word features |
 | [lexicon](guides/lexicon.md) | Find discriminative words in documents |
+| [chunks](guides/chunks.md) | Prepare overlapping word windows for retrieval |
