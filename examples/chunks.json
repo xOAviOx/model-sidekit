@@ -200,5 +200,17 @@
       ],
       "overhead": 0
     }
+  },
+  "empty": {
+    "input": {
+      "text": "",
+      "size": 4,
+      "overlap": 0
+    },
+    "output": {
+      "spans": [],
+      "split": [],
+      "overhead": 0
+    }
   }
 }
