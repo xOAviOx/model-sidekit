@@ -14,3 +14,8 @@ def split(data):
     """Extract normalized passages."""
     words = data["text"].split()
     return [" ".join(words[a:b]) for a, b in spans(data)]
+
+
+def overhead(data):
+    """Count extra words processed due to overlap."""
+    return sum(b - a for a, b in spans(data)) - len(data["text"].split())
