@@ -1,0 +1,10 @@
+"""Prepare overlapping word windows for retrieval."""
+
+
+def spans(data):
+    """Find half open word offsets without redundant trailing chunks."""
+    n = len(data["text"].split())
+    s, o = data["size"], data["overlap"]
+    if not (0 <= o < s):
+        raise ValueError("Expected 0<=o<s")
+    return [[i, min(n, i + s)] for i in range(0, max(1, n - o), s - o)] if n else []
