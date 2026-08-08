@@ -212,5 +212,24 @@
       "split": [],
       "overhead": 0
     }
+  },
+  "short": {
+    "input": {
+      "text": "hi",
+      "size": 4,
+      "overlap": 3
+    },
+    "output": {
+      "spans": [
+        [
+          0,
+          1
+        ]
+      ],
+      "split": [
+        "hi"
+      ],
+      "overhead": 0
+    }
   }
 }
