@@ -8,3 +8,9 @@ def spans(data):
     if not (0 <= o < s):
         raise ValueError("Expected 0<=o<s")
     return [[i, min(n, i + s)] for i in range(0, max(1, n - o), s - o)] if n else []
+
+
+def split(data):
+    """Extract normalized passages."""
+    words = data["text"].split()
+    return [" ".join(words[a:b]) for a, b in spans(data)]
