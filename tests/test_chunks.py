@@ -1,0 +1,9 @@
+import unittest
+
+from tools import chunks
+
+
+class TestChunks(unittest.TestCase):
+    def test_spans(self):
+        result = chunks.spans({"text": "a b c d", "size": 3, "overlap": 2})
+        self.assertEqual(result, [[0, 3], [1, 4]])
