@@ -25,3 +25,15 @@ python3 run.py chunks split '{"text":"a b c d e f","size":3,"overlap":1}'
 ```json
 ["a b c", "c d e", "e f"]
 ```
+
+## `overhead`
+
+Count extra words processed due to overlap.
+
+```sh
+python3 run.py chunks overhead '{"text":"a b c d e f","size":3,"overlap":1}'
+```
+
+```json
+2
+```
