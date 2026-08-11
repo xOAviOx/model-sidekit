@@ -10,3 +10,4 @@
 {"index": "U+1FA9", "entries": [{"character": "\u1fa9", "name": "GREEK CAPITAL LETTER OMEGA WITH DASIA AND PROSGEGRAMMENI", "nfd": "\u03a9\u0314\u0345", "nfc": "\u1fa9", "utf8_bytes": [3, 6]}]}
 {"index": "U+1FAA", "entries": [{"character": "\u1faa", "name": "GREEK CAPITAL LETTER OMEGA WITH PSILI AND VARIA AND PROSGEGRAMMENI", "nfd": "\u03a9\u0313\u0300\u0345", "nfc": "\u1faa", "utf8_bytes": [3, 8]}]}
 {"index": "U+1FAB", "entries": [{"character": "\u1fab", "name": "GREEK CAPITAL LETTER OMEGA WITH DASIA AND VARIA AND PROSGEGRAMMENI", "nfd": "\u03a9\u0314\u0300\u0345", "nfc": "\u1fab", "utf8_bytes": [3, 8]}]}
+{"index": "U+1FAC", "entries": [{"character": "\u1fac", "name": "GREEK CAPITAL LETTER OMEGA WITH PSILI AND OXIA AND PROSGEGRAMMENI", "nfd": "\u03a9\u0313\u0301\u0345", "nfc": "\u1fac", "utf8_bytes": [3, 8]}]}
