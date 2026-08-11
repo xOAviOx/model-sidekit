@@ -7,3 +7,4 @@
 {"index": "U+1FA6", "entries": [{"character": "\u1fa6", "name": "GREEK SMALL LETTER OMEGA WITH PSILI AND PERISPOMENI AND YPOGEGRAMMENI", "nfd": "\u03c9\u0313\u0342\u0345", "nfc": "\u1fa6", "utf8_bytes": [3, 8]}]}
 {"index": "U+1FA7", "entries": [{"character": "\u1fa7", "name": "GREEK SMALL LETTER OMEGA WITH DASIA AND PERISPOMENI AND YPOGEGRAMMENI", "nfd": "\u03c9\u0314\u0342\u0345", "nfc": "\u1fa7", "utf8_bytes": [3, 8]}]}
 {"index": "U+1FA8", "entries": [{"character": "\u1fa8", "name": "GREEK CAPITAL LETTER OMEGA WITH PSILI AND PROSGEGRAMMENI", "nfd": "\u03a9\u0313\u0345", "nfc": "\u1fa8", "utf8_bytes": [3, 6]}]}
+{"index": "U+1FA9", "entries": [{"character": "\u1fa9", "name": "GREEK CAPITAL LETTER OMEGA WITH DASIA AND PROSGEGRAMMENI", "nfd": "\u03a9\u0314\u0345", "nfc": "\u1fa9", "utf8_bytes": [3, 6]}]}
