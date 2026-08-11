@@ -13,3 +13,15 @@ python3 run.py retrieval scores '{"query":"blue sky","docs":["green","sky"]}'
 ```json
 [0.0, 0.5]
 ```
+
+## `rank`
+
+Sort matching passage IDs by score.
+
+```sh
+python3 run.py retrieval rank '{"query":"blue sky","docs":["green","sky"]}'
+```
+
+```json
+[1]
+```
