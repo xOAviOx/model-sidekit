@@ -25,3 +25,15 @@ python3 run.py retrieval rank '{"query":"blue sky","docs":["green","sky"]}'
 ```json
 [1]
 ```
+
+## `best`
+
+Return the strongest passage or null for no overlap.
+
+```sh
+python3 run.py retrieval best '{"query":"blue sky","docs":["green","sky"]}'
+```
+
+```json
+"sky"
+```
