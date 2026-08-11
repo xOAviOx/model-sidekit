@@ -34,3 +34,4 @@
 {"index": "U+1F8F", "entries": [{"character": "\u1f8f", "name": "GREEK CAPITAL LETTER ALPHA WITH DASIA AND PERISPOMENI AND PROSGEGRAMMENI", "nfd": "\u0391\u0314\u0342\u0345", "nfc": "\u1f8f", "utf8_bytes": [3, 8]}]}
 {"index": "U+1F90", "entries": [{"character": "\u1f90", "name": "GREEK SMALL LETTER ETA WITH PSILI AND YPOGEGRAMMENI", "nfd": "\u03b7\u0313\u0345", "nfc": "\u1f90", "utf8_bytes": [3, 6]}]}
 {"index": "U+1F91", "entries": [{"character": "\u1f91", "name": "GREEK SMALL LETTER ETA WITH DASIA AND YPOGEGRAMMENI", "nfd": "\u03b7\u0314\u0345", "nfc": "\u1f91", "utf8_bytes": [3, 6]}]}
+{"index": "U+1F92", "entries": [{"character": "\u1f92", "name": "GREEK SMALL LETTER ETA WITH PSILI AND VARIA AND YPOGEGRAMMENI", "nfd": "\u03b7\u0313\u0300\u0345", "nfc": "\u1f92", "utf8_bytes": [3, 8]}]}
