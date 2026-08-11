@@ -28,3 +28,4 @@
 {"index": "U+1F89", "entries": [{"character": "\u1f89", "name": "GREEK CAPITAL LETTER ALPHA WITH DASIA AND PROSGEGRAMMENI", "nfd": "\u0391\u0314\u0345", "nfc": "\u1f89", "utf8_bytes": [3, 6]}]}
 {"index": "U+1F8A", "entries": [{"character": "\u1f8a", "name": "GREEK CAPITAL LETTER ALPHA WITH PSILI AND VARIA AND PROSGEGRAMMENI", "nfd": "\u0391\u0313\u0300\u0345", "nfc": "\u1f8a", "utf8_bytes": [3, 8]}]}
 {"index": "U+1F8B", "entries": [{"character": "\u1f8b", "name": "GREEK CAPITAL LETTER ALPHA WITH DASIA AND VARIA AND PROSGEGRAMMENI", "nfd": "\u0391\u0314\u0300\u0345", "nfc": "\u1f8b", "utf8_bytes": [3, 8]}]}
+{"index": "U+1F8C", "entries": [{"character": "\u1f8c", "name": "GREEK CAPITAL LETTER ALPHA WITH PSILI AND OXIA AND PROSGEGRAMMENI", "nfd": "\u0391\u0313\u0301\u0345", "nfc": "\u1f8c", "utf8_bytes": [3, 8]}]}
