@@ -1,3 +1,4 @@
 {"index": "U+1FA0", "entries": [{"character": "\u1fa0", "name": "GREEK SMALL LETTER OMEGA WITH PSILI AND YPOGEGRAMMENI", "nfd": "\u03c9\u0313\u0345", "nfc": "\u1fa0", "utf8_bytes": [3, 6]}]}
 {"index": "U+1FA1", "entries": [{"character": "\u1fa1", "name": "GREEK SMALL LETTER OMEGA WITH DASIA AND YPOGEGRAMMENI", "nfd": "\u03c9\u0314\u0345", "nfc": "\u1fa1", "utf8_bytes": [3, 6]}]}
 {"index": "U+1FA2", "entries": [{"character": "\u1fa2", "name": "GREEK SMALL LETTER OMEGA WITH PSILI AND VARIA AND YPOGEGRAMMENI", "nfd": "\u03c9\u0313\u0300\u0345", "nfc": "\u1fa2", "utf8_bytes": [3, 8]}]}
+{"index": "U+1FA3", "entries": [{"character": "\u1fa3", "name": "GREEK SMALL LETTER OMEGA WITH DASIA AND VARIA AND YPOGEGRAMMENI", "nfd": "\u03c9\u0314\u0300\u0345", "nfc": "\u1fa3", "utf8_bytes": [3, 8]}]}
