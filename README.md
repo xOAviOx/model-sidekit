@@ -44,3 +44,4 @@ when the commits were created.
 | [phrases](guides/phrases.md) | Extract adjacent word features |
 | [lexicon](guides/lexicon.md) | Find discriminative words in documents |
 | [chunks](guides/chunks.md) | Prepare overlapping word windows for retrieval |
+| [retrieval](guides/retrieval.md) | Search short passages by word overlap |
