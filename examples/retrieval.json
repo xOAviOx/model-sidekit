@@ -100,5 +100,20 @@
       "rank": [],
       "best": null
     }
+  },
+  "none": {
+    "input": {
+      "query": "a",
+      "docs": [
+        "b"
+      ]
+    },
+    "output": {
+      "scores": [
+        0.0
+      ],
+      "rank": [],
+      "best": null
+    }
   }
 }
