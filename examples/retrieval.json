@@ -135,5 +135,25 @@
       ],
       "best": "x y"
     }
+  },
+  "tie": {
+    "input": {
+      "query": "a",
+      "docs": [
+        "a b",
+        "a c"
+      ]
+    },
+    "output": {
+      "scores": [
+        0.5,
+        0.5
+      ],
+      "rank": [
+        0,
+        1
+      ],
+      "best": "a b"
+    }
   }
 }
