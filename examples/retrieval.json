@@ -115,5 +115,25 @@
       "rank": [],
       "best": null
     }
+  },
+  "exact": {
+    "input": {
+      "query": "x y",
+      "docs": [
+        "x",
+        "x y"
+      ]
+    },
+    "output": {
+      "scores": [
+        0.5,
+        1.0
+      ],
+      "rank": [
+        1,
+        0
+      ],
+      "best": "x y"
+    }
   }
 }
