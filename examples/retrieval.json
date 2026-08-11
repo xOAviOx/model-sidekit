@@ -155,5 +155,25 @@
       ],
       "best": "a b"
     }
+  },
+  "duplicate": {
+    "input": {
+      "query": "x",
+      "docs": [
+        "x",
+        "x"
+      ]
+    },
+    "output": {
+      "scores": [
+        1.0,
+        1.0
+      ],
+      "rank": [
+        0,
+        1
+      ],
+      "best": "x"
+    }
   }
 }
