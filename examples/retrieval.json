@@ -89,5 +89,16 @@
       ],
       "best": "b c"
     }
+  },
+  "empty": {
+    "input": {
+      "query": "a",
+      "docs": []
+    },
+    "output": {
+      "scores": [],
+      "rank": [],
+      "best": null
+    }
   }
 }
