@@ -123,5 +123,20 @@
       "missing": [],
       "unused": []
     }
+  },
+  "repeated": {
+    "input": {
+      "prompt": "{a}{a}",
+      "values": {
+        "a": 1
+      }
+    },
+    "output": {
+      "slots": [
+        "a"
+      ],
+      "missing": [],
+      "unused": []
+    }
   }
 }
