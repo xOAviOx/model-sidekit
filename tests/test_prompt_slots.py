@@ -15,3 +15,9 @@ class TestPromptSlots(unittest.TestCase):
             {"prompt": "{a} {b} {a}", "values": {"a": "Hi", "c": 1}}
         )
         self.assertEqual(result, ["b"])
+
+    def test_unused(self):
+        result = prompt_slots.unused(
+            {"prompt": "{a} {b} {a}", "values": {"a": "Hi", "c": 1}}
+        )
+        self.assertEqual(result, ["c"])
