@@ -25,3 +25,15 @@ python3 run.py prompt_slots missing '{"prompt":"Hi {name}, {task}","values":{"na
 ```json
 ["task"]
 ```
+
+## `unused`
+
+Find values absent from the template.
+
+```sh
+python3 run.py prompt_slots unused '{"prompt":"Hi {name}, {task}","values":{"name":"Ada"}}'
+```
+
+```json
+[]
+```
