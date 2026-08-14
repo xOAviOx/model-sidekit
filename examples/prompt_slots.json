@@ -112,5 +112,16 @@
         "a"
       ]
     }
+  },
+  "none": {
+    "input": {
+      "prompt": "Hello",
+      "values": {}
+    },
+    "output": {
+      "slots": [],
+      "missing": [],
+      "unused": []
+    }
   }
 }
