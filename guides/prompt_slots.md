@@ -13,3 +13,15 @@ python3 run.py prompt_slots slots '{"prompt":"Hi {name}, {task}","values":{"name
 ```json
 ["name", "task"]
 ```
+
+## `missing`
+
+List slots without a provided value.
+
+```sh
+python3 run.py prompt_slots missing '{"prompt":"Hi {name}, {task}","values":{"name":"Ada"}}'
+```
+
+```json
+["task"]
+```
