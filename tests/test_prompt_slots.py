@@ -9,3 +9,9 @@ class TestPromptSlots(unittest.TestCase):
             {"prompt": "{a} {b} {a}", "values": {"a": "Hi", "c": 1}}
         )
         self.assertEqual(result, ["a", "b"])
+
+    def test_missing(self):
+        result = prompt_slots.missing(
+            {"prompt": "{a} {b} {a}", "values": {"a": "Hi", "c": 1}}
+        )
+        self.assertEqual(result, ["b"])
