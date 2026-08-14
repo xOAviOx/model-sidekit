@@ -45,3 +45,4 @@ when the commits were created.
 | [lexicon](guides/lexicon.md) | Find discriminative words in documents |
 | [chunks](guides/chunks.md) | Prepare overlapping word windows for retrieval |
 | [retrieval](guides/retrieval.md) | Search short passages by word overlap |
+| [prompt_slots](guides/prompt_slots.md) | Audit simple named prompt placeholders |
