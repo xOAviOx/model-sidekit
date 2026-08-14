@@ -11,3 +11,8 @@ def slots(data):
 def missing(data):
     """List slots without a provided value."""
     return [k for k in slots(data) if k not in data["values"]]
+
+
+def unused(data):
+    """Find values absent from the template."""
+    return sorted(data["values"].keys() - set(slots(data)))
