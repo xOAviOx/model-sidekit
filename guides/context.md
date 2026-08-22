@@ -13,3 +13,15 @@ python3 run.py context capacity '{"limit":8192,"system":300,"output":800,"messag
 ```json
 7092
 ```
+
+## `overflow`
+
+Count excess tokens in the request.
+
+```sh
+python3 run.py context overflow '{"limit":8192,"system":300,"output":800,"messages":[800,1400,5000]}'
+```
+
+```json
+108
+```
