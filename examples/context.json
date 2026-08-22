@@ -141,5 +141,18 @@
         30
       ]
     }
+  },
+  "empty": {
+    "input": {
+      "limit": 50,
+      "system": 5,
+      "output": 5,
+      "messages": []
+    },
+    "output": {
+      "capacity": 40,
+      "overflow": 0,
+      "retain": []
+    }
   }
 }
