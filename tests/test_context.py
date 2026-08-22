@@ -15,3 +15,9 @@ class TestContext(unittest.TestCase):
             {"limit": 100, "system": 10, "output": 20, "messages": [60, 40, 20]}
         )
         self.assertEqual(result, 50)
+
+    def test_retain(self):
+        result = context.retain(
+            {"limit": 100, "system": 10, "output": 20, "messages": [60, 40, 20]}
+        )
+        self.assertEqual(result, [40, 20])
