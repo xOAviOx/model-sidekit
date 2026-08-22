@@ -1,0 +1,15 @@
+# Plan token budgets with measured counts
+
+[All projects](../README.md) · [Source](../tools/context.py) · [Tests](../tests/test_context.py)
+
+## `capacity`
+
+Reserve space for system and output tokens.
+
+```sh
+python3 run.py context capacity '{"limit":8192,"system":300,"output":800,"messages":[800,1400,5000]}'
+```
+
+```json
+7092
+```
