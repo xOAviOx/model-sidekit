@@ -154,5 +154,24 @@
       "overflow": 0,
       "retain": []
     }
+  },
+  "exact": {
+    "input": {
+      "limit": 10,
+      "system": 2,
+      "output": 2,
+      "messages": [
+        2,
+        4
+      ]
+    },
+    "output": {
+      "capacity": 6,
+      "overflow": 0,
+      "retain": [
+        2,
+        4
+      ]
+    }
   }
 }
