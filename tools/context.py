@@ -10,3 +10,8 @@ def capacity(data):
             "Expected min([data['limit'],data['system'],data['output'],*data['messages']])>=0"
         )
     return data["limit"] - data["system"] - data["output"]
+
+
+def overflow(data):
+    """Count excess tokens in the request."""
+    return max(0, sum(data["messages"]) - capacity(data))
