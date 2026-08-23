@@ -124,5 +124,19 @@
       "completion": 0.0004,
       "batch": 0.0004
     }
+  },
+  "flat": {
+    "input": {
+      "input": 50,
+      "output": 50,
+      "in_rate": 2,
+      "out_rate": 2,
+      "calls": 10
+    },
+    "output": {
+      "prompt": 0.0001,
+      "completion": 0.0001,
+      "batch": 0.002
+    }
   }
 }
