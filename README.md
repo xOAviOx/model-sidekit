@@ -47,3 +47,4 @@ when the commits were created.
 | [retrieval](guides/retrieval.md) | Search short passages by word overlap |
 | [prompt_slots](guides/prompt_slots.md) | Audit simple named prompt placeholders |
 | [context](guides/context.md) | Plan token budgets with measured counts |
+| [inference](guides/inference.md) | Estimate inference cost from per million token rates |
