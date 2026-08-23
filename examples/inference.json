@@ -96,5 +96,19 @@
       "completion": 0.0,
       "batch": 0.0
     }
+  },
+  "input-only": {
+    "input": {
+      "input": 100,
+      "output": 0,
+      "in_rate": 2,
+      "out_rate": 4,
+      "calls": 1
+    },
+    "output": {
+      "prompt": 0.0002,
+      "completion": 0.0,
+      "batch": 0.0002
+    }
   }
 }
