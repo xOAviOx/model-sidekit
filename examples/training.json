@@ -115,5 +115,18 @@
       "steps": 0,
       "padding": 0
     }
+  },
+  "single": {
+    "input": {
+      "rows": 1,
+      "batch": 8,
+      "accumulate": 1,
+      "epochs": 1
+    },
+    "output": {
+      "batches": 1,
+      "steps": 1,
+      "padding": 7
+    }
   }
 }
