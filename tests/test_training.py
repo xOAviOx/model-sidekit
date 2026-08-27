@@ -9,3 +9,7 @@ class TestTraining(unittest.TestCase):
             {"rows": 10, "batch": 4, "accumulate": 2, "epochs": 3}
         )
         self.assertEqual(result, 3)
+
+    def test_steps(self):
+        result = training.steps({"rows": 10, "batch": 4, "accumulate": 2, "epochs": 3})
+        self.assertEqual(result, 6)
