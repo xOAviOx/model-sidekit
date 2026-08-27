@@ -13,3 +13,15 @@ python3 run.py training batches '{"rows":10001,"batch":16,"accumulate":4,"epochs
 ```json
 626
 ```
+
+## `steps`
+
+Count updates flushing gradients each epoch.
+
+```sh
+python3 run.py training steps '{"rows":10001,"batch":16,"accumulate":4,"epochs":3}'
+```
+
+```json
+471
+```
