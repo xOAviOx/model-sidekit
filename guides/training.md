@@ -25,3 +25,15 @@ python3 run.py training steps '{"rows":10001,"batch":16,"accumulate":4,"epochs":
 ```json
 471
 ```
+
+## `padding`
+
+Count padding slots for fixed size batches per epoch.
+
+```sh
+python3 run.py training padding '{"rows":10001,"batch":16,"accumulate":4,"epochs":3}'
+```
+
+```json
+15
+```
