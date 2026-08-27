@@ -1,0 +1,11 @@
+import unittest
+
+from tools import training
+
+
+class TestTraining(unittest.TestCase):
+    def test_batches(self):
+        result = training.batches(
+            {"rows": 10, "batch": 4, "accumulate": 2, "epochs": 3}
+        )
+        self.assertEqual(result, 3)
