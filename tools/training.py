@@ -15,3 +15,8 @@ def steps(data):
     if not (data["accumulate"] > 0):
         raise ValueError("Expected data['accumulate']>0")
     return math.ceil(batches(data) / data["accumulate"]) * data["epochs"]
+
+
+def padding(data):
+    """Count padding slots for fixed size batches per epoch."""
+    return batches(data) * data["batch"] - data["rows"]
