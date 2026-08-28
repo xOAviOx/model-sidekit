@@ -13,3 +13,4 @@
 {"index": "U+2289", "entries": [{"character": "\u2289", "name": "NEITHER A SUPERSET OF NOR EQUAL TO", "nfd": "\u2287\u0338", "nfc": "\u2289", "utf8_bytes": [3, 5]}]}
 {"index": "U+22AC", "entries": [{"character": "\u22ac", "name": "DOES NOT PROVE", "nfd": "\u22a2\u0338", "nfc": "\u22ac", "utf8_bytes": [3, 5]}]}
 {"index": "U+22AD", "entries": [{"character": "\u22ad", "name": "NOT TRUE", "nfd": "\u22a8\u0338", "nfc": "\u22ad", "utf8_bytes": [3, 5]}]}
+{"index": "U+22AE", "entries": [{"character": "\u22ae", "name": "DOES NOT FORCE", "nfd": "\u22a9\u0338", "nfc": "\u22ae", "utf8_bytes": [3, 5]}]}
