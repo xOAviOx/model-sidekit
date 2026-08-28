@@ -7,3 +7,4 @@
 {"index": "U+2279", "entries": [{"character": "\u2279", "name": "NEITHER GREATER-THAN NOR LESS-THAN", "nfd": "\u2277\u0338", "nfc": "\u2279", "utf8_bytes": [3, 5]}]}
 {"index": "U+2280", "entries": [{"character": "\u2280", "name": "DOES NOT PRECEDE", "nfd": "\u227a\u0338", "nfc": "\u2280", "utf8_bytes": [3, 5]}]}
 {"index": "U+2281", "entries": [{"character": "\u2281", "name": "DOES NOT SUCCEED", "nfd": "\u227b\u0338", "nfc": "\u2281", "utf8_bytes": [3, 5]}]}
+{"index": "U+2284", "entries": [{"character": "\u2284", "name": "NOT A SUBSET OF", "nfd": "\u2282\u0338", "nfc": "\u2284", "utf8_bytes": [3, 5]}]}
