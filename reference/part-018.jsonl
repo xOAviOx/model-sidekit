@@ -14,3 +14,4 @@
 {"index": "U+1FE8", "entries": [{"character": "\u1fe8", "name": "GREEK CAPITAL LETTER UPSILON WITH VRACHY", "nfd": "\u03a5\u0306", "nfc": "\u1fe8", "utf8_bytes": [3, 4]}]}
 {"index": "U+1FE9", "entries": [{"character": "\u1fe9", "name": "GREEK CAPITAL LETTER UPSILON WITH MACRON", "nfd": "\u03a5\u0304", "nfc": "\u1fe9", "utf8_bytes": [3, 4]}]}
 {"index": "U+1FEA", "entries": [{"character": "\u1fea", "name": "GREEK CAPITAL LETTER UPSILON WITH VARIA", "nfd": "\u03a5\u0300", "nfc": "\u1fea", "utf8_bytes": [3, 4]}]}
+{"index": "U+1FEB", "entries": [{"character": "\u1feb", "name": "GREEK CAPITAL LETTER UPSILON WITH OXIA", "nfd": "\u03a5\u0301", "nfc": "\u038e", "utf8_bytes": [3, 4]}]}
