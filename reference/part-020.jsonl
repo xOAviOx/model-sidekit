@@ -2,3 +2,4 @@
 {"index": "U+3094", "entries": [{"character": "\u3094", "name": "HIRAGANA LETTER VU", "nfd": "\u3046\u3099", "nfc": "\u3094", "utf8_bytes": [3, 6]}]}
 {"index": "U+309E", "entries": [{"character": "\u309e", "name": "HIRAGANA VOICED ITERATION MARK", "nfd": "\u309d\u3099", "nfc": "\u309e", "utf8_bytes": [3, 6]}]}
 {"index": "U+30AC", "entries": [{"character": "\u30ac", "name": "KATAKANA LETTER GA", "nfd": "\u30ab\u3099", "nfc": "\u30ac", "utf8_bytes": [3, 6]}]}
+{"index": "U+30AE", "entries": [{"character": "\u30ae", "name": "KATAKANA LETTER GI", "nfd": "\u30ad\u3099", "nfc": "\u30ae", "utf8_bytes": [3, 6]}]}
