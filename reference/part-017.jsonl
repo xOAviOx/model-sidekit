@@ -24,3 +24,4 @@
 {"index": "U+1FB8", "entries": [{"character": "\u1fb8", "name": "GREEK CAPITAL LETTER ALPHA WITH VRACHY", "nfd": "\u0391\u0306", "nfc": "\u1fb8", "utf8_bytes": [3, 4]}]}
 {"index": "U+1FB9", "entries": [{"character": "\u1fb9", "name": "GREEK CAPITAL LETTER ALPHA WITH MACRON", "nfd": "\u0391\u0304", "nfc": "\u1fb9", "utf8_bytes": [3, 4]}]}
 {"index": "U+1FBA", "entries": [{"character": "\u1fba", "name": "GREEK CAPITAL LETTER ALPHA WITH VARIA", "nfd": "\u0391\u0300", "nfc": "\u1fba", "utf8_bytes": [3, 4]}]}
+{"index": "U+1FBB", "entries": [{"character": "\u1fbb", "name": "GREEK CAPITAL LETTER ALPHA WITH OXIA", "nfd": "\u0391\u0301", "nfc": "\u0386", "utf8_bytes": [3, 4]}]}
