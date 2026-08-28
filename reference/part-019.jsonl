@@ -9,3 +9,4 @@
 {"index": "U+2281", "entries": [{"character": "\u2281", "name": "DOES NOT SUCCEED", "nfd": "\u227b\u0338", "nfc": "\u2281", "utf8_bytes": [3, 5]}]}
 {"index": "U+2284", "entries": [{"character": "\u2284", "name": "NOT A SUBSET OF", "nfd": "\u2282\u0338", "nfc": "\u2284", "utf8_bytes": [3, 5]}]}
 {"index": "U+2285", "entries": [{"character": "\u2285", "name": "NOT A SUPERSET OF", "nfd": "\u2283\u0338", "nfc": "\u2285", "utf8_bytes": [3, 5]}]}
+{"index": "U+2288", "entries": [{"character": "\u2288", "name": "NEITHER A SUBSET OF NOR EQUAL TO", "nfd": "\u2286\u0338", "nfc": "\u2288", "utf8_bytes": [3, 5]}]}
