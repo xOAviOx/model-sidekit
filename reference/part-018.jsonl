@@ -17,3 +17,4 @@
 {"index": "U+1FEB", "entries": [{"character": "\u1feb", "name": "GREEK CAPITAL LETTER UPSILON WITH OXIA", "nfd": "\u03a5\u0301", "nfc": "\u038e", "utf8_bytes": [3, 4]}]}
 {"index": "U+1FEC", "entries": [{"character": "\u1fec", "name": "GREEK CAPITAL LETTER RHO WITH DASIA", "nfd": "\u03a1\u0314", "nfc": "\u1fec", "utf8_bytes": [3, 4]}]}
 {"index": "U+1FED", "entries": [{"character": "\u1fed", "name": "GREEK DIALYTIKA AND VARIA", "nfd": "\u00a8\u0300", "nfc": "\u1fed", "utf8_bytes": [3, 4]}]}
+{"index": "U+1FEE", "entries": [{"character": "\u1fee", "name": "GREEK DIALYTIKA AND OXIA", "nfd": "\u00a8\u0301", "nfc": "\u0385", "utf8_bytes": [3, 4]}]}
