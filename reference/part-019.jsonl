@@ -24,3 +24,4 @@
 {"index": "U+22EC", "entries": [{"character": "\u22ec", "name": "NOT NORMAL SUBGROUP OF OR EQUAL TO", "nfd": "\u22b4\u0338", "nfc": "\u22ec", "utf8_bytes": [3, 5]}]}
 {"index": "U+22ED", "entries": [{"character": "\u22ed", "name": "DOES NOT CONTAIN AS NORMAL SUBGROUP OR EQUAL", "nfd": "\u22b5\u0338", "nfc": "\u22ed", "utf8_bytes": [3, 5]}]}
 {"index": "U+2ADC", "entries": [{"character": "\u2adc", "name": "FORKING", "nfd": "\u2add\u0338", "nfc": "\u2add\u0338", "utf8_bytes": [3, 5]}]}
+{"index": "U+304C", "entries": [{"character": "\u304c", "name": "HIRAGANA LETTER GA", "nfd": "\u304b\u3099", "nfc": "\u304c", "utf8_bytes": [3, 6]}]}
