@@ -36,3 +36,4 @@
 {"index": "U+21CE", "entries": [{"character": "\u21ce", "name": "LEFT RIGHT DOUBLE ARROW WITH STROKE", "nfd": "\u21d4\u0338", "nfc": "\u21ce", "utf8_bytes": [3, 5]}]}
 {"index": "U+21CF", "entries": [{"character": "\u21cf", "name": "RIGHTWARDS DOUBLE ARROW WITH STROKE", "nfd": "\u21d2\u0338", "nfc": "\u21cf", "utf8_bytes": [3, 5]}]}
 {"index": "U+2204", "entries": [{"character": "\u2204", "name": "THERE DOES NOT EXIST", "nfd": "\u2203\u0338", "nfc": "\u2204", "utf8_bytes": [3, 5]}]}
+{"index": "U+2209", "entries": [{"character": "\u2209", "name": "NOT AN ELEMENT OF", "nfd": "\u2208\u0338", "nfc": "\u2209", "utf8_bytes": [3, 5]}]}
