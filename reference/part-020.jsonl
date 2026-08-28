@@ -13,3 +13,4 @@
 {"index": "U+30BE", "entries": [{"character": "\u30be", "name": "KATAKANA LETTER ZO", "nfd": "\u30bd\u3099", "nfc": "\u30be", "utf8_bytes": [3, 6]}]}
 {"index": "U+30C0", "entries": [{"character": "\u30c0", "name": "KATAKANA LETTER DA", "nfd": "\u30bf\u3099", "nfc": "\u30c0", "utf8_bytes": [3, 6]}]}
 {"index": "U+30C2", "entries": [{"character": "\u30c2", "name": "KATAKANA LETTER DI", "nfd": "\u30c1\u3099", "nfc": "\u30c2", "utf8_bytes": [3, 6]}]}
+{"index": "U+30C5", "entries": [{"character": "\u30c5", "name": "KATAKANA LETTER DU", "nfd": "\u30c4\u3099", "nfc": "\u30c5", "utf8_bytes": [3, 6]}]}
