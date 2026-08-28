@@ -47,3 +47,4 @@
 {"index": "U+2260", "entries": [{"character": "\u2260", "name": "NOT EQUAL TO", "nfd": "=\u0338", "nfc": "\u2260", "utf8_bytes": [3, 3]}]}
 {"index": "U+2262", "entries": [{"character": "\u2262", "name": "NOT IDENTICAL TO", "nfd": "\u2261\u0338", "nfc": "\u2262", "utf8_bytes": [3, 5]}]}
 {"index": "U+226D", "entries": [{"character": "\u226d", "name": "NOT EQUIVALENT TO", "nfd": "\u224d\u0338", "nfc": "\u226d", "utf8_bytes": [3, 5]}]}
+{"index": "U+226E", "entries": [{"character": "\u226e", "name": "NOT LESS-THAN", "nfd": "<\u0338", "nfc": "\u226e", "utf8_bytes": [3, 3]}]}
