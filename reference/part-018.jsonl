@@ -3,3 +3,4 @@
 {"index": "U+1FDD", "entries": [{"character": "\u1fdd", "name": "GREEK DASIA AND VARIA", "nfd": "\u1ffe\u0300", "nfc": "\u1fdd", "utf8_bytes": [3, 5]}]}
 {"index": "U+1FDE", "entries": [{"character": "\u1fde", "name": "GREEK DASIA AND OXIA", "nfd": "\u1ffe\u0301", "nfc": "\u1fde", "utf8_bytes": [3, 5]}]}
 {"index": "U+1FDF", "entries": [{"character": "\u1fdf", "name": "GREEK DASIA AND PERISPOMENI", "nfd": "\u1ffe\u0342", "nfc": "\u1fdf", "utf8_bytes": [3, 5]}]}
+{"index": "U+1FE0", "entries": [{"character": "\u1fe0", "name": "GREEK SMALL LETTER UPSILON WITH VRACHY", "nfd": "\u03c5\u0306", "nfc": "\u1fe0", "utf8_bytes": [3, 4]}]}
