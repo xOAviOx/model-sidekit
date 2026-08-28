@@ -30,3 +30,4 @@
 {"index": "U+1FFC", "entries": [{"character": "\u1ffc", "name": "GREEK CAPITAL LETTER OMEGA WITH PROSGEGRAMMENI", "nfd": "\u03a9\u0345", "nfc": "\u1ffc", "utf8_bytes": [3, 4]}]}
 {"index": "U+212B", "entries": [{"character": "\u212b", "name": "ANGSTROM SIGN", "nfd": "A\u030a", "nfc": "\u00c5", "utf8_bytes": [3, 3]}]}
 {"index": "U+219A", "entries": [{"character": "\u219a", "name": "LEFTWARDS ARROW WITH STROKE", "nfd": "\u2190\u0338", "nfc": "\u219a", "utf8_bytes": [3, 5]}]}
+{"index": "U+219B", "entries": [{"character": "\u219b", "name": "RIGHTWARDS ARROW WITH STROKE", "nfd": "\u2192\u0338", "nfc": "\u219b", "utf8_bytes": [3, 5]}]}
