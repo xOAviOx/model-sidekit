@@ -1,3 +1,4 @@
 {"index": "U+226F", "entries": [{"character": "\u226f", "name": "NOT GREATER-THAN", "nfd": ">\u0338", "nfc": "\u226f", "utf8_bytes": [3, 3]}]}
 {"index": "U+2270", "entries": [{"character": "\u2270", "name": "NEITHER LESS-THAN NOR EQUAL TO", "nfd": "\u2264\u0338", "nfc": "\u2270", "utf8_bytes": [3, 5]}]}
 {"index": "U+2271", "entries": [{"character": "\u2271", "name": "NEITHER GREATER-THAN NOR EQUAL TO", "nfd": "\u2265\u0338", "nfc": "\u2271", "utf8_bytes": [3, 5]}]}
+{"index": "U+2274", "entries": [{"character": "\u2274", "name": "NEITHER LESS-THAN NOR EQUIVALENT TO", "nfd": "\u2272\u0338", "nfc": "\u2274", "utf8_bytes": [3, 5]}]}
