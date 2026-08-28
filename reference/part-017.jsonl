@@ -31,3 +31,4 @@
 {"index": "U+1FC3", "entries": [{"character": "\u1fc3", "name": "GREEK SMALL LETTER ETA WITH YPOGEGRAMMENI", "nfd": "\u03b7\u0345", "nfc": "\u1fc3", "utf8_bytes": [3, 4]}]}
 {"index": "U+1FC4", "entries": [{"character": "\u1fc4", "name": "GREEK SMALL LETTER ETA WITH OXIA AND YPOGEGRAMMENI", "nfd": "\u03b7\u0301\u0345", "nfc": "\u1fc4", "utf8_bytes": [3, 6]}]}
 {"index": "U+1FC6", "entries": [{"character": "\u1fc6", "name": "GREEK SMALL LETTER ETA WITH PERISPOMENI", "nfd": "\u03b7\u0342", "nfc": "\u1fc6", "utf8_bytes": [3, 4]}]}
+{"index": "U+1FC7", "entries": [{"character": "\u1fc7", "name": "GREEK SMALL LETTER ETA WITH PERISPOMENI AND YPOGEGRAMMENI", "nfd": "\u03b7\u0342\u0345", "nfc": "\u1fc7", "utf8_bytes": [3, 6]}]}
