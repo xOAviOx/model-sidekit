@@ -32,3 +32,4 @@
 {"index": "U+219A", "entries": [{"character": "\u219a", "name": "LEFTWARDS ARROW WITH STROKE", "nfd": "\u2190\u0338", "nfc": "\u219a", "utf8_bytes": [3, 5]}]}
 {"index": "U+219B", "entries": [{"character": "\u219b", "name": "RIGHTWARDS ARROW WITH STROKE", "nfd": "\u2192\u0338", "nfc": "\u219b", "utf8_bytes": [3, 5]}]}
 {"index": "U+21AE", "entries": [{"character": "\u21ae", "name": "LEFT RIGHT ARROW WITH STROKE", "nfd": "\u2194\u0338", "nfc": "\u21ae", "utf8_bytes": [3, 5]}]}
+{"index": "U+21CD", "entries": [{"character": "\u21cd", "name": "LEFTWARDS DOUBLE ARROW WITH STROKE", "nfd": "\u21d0\u0338", "nfc": "\u21cd", "utf8_bytes": [3, 5]}]}
