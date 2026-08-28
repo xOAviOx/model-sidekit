@@ -16,3 +16,4 @@
 {"index": "U+22AE", "entries": [{"character": "\u22ae", "name": "DOES NOT FORCE", "nfd": "\u22a9\u0338", "nfc": "\u22ae", "utf8_bytes": [3, 5]}]}
 {"index": "U+22AF", "entries": [{"character": "\u22af", "name": "NEGATED DOUBLE VERTICAL BAR DOUBLE RIGHT TURNSTILE", "nfd": "\u22ab\u0338", "nfc": "\u22af", "utf8_bytes": [3, 5]}]}
 {"index": "U+22E0", "entries": [{"character": "\u22e0", "name": "DOES NOT PRECEDE OR EQUAL", "nfd": "\u227c\u0338", "nfc": "\u22e0", "utf8_bytes": [3, 5]}]}
+{"index": "U+22E1", "entries": [{"character": "\u22e1", "name": "DOES NOT SUCCEED OR EQUAL", "nfd": "\u227d\u0338", "nfc": "\u22e1", "utf8_bytes": [3, 5]}]}
