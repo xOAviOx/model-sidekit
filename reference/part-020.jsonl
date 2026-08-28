@@ -8,3 +8,4 @@
 {"index": "U+30B4", "entries": [{"character": "\u30b4", "name": "KATAKANA LETTER GO", "nfd": "\u30b3\u3099", "nfc": "\u30b4", "utf8_bytes": [3, 6]}]}
 {"index": "U+30B6", "entries": [{"character": "\u30b6", "name": "KATAKANA LETTER ZA", "nfd": "\u30b5\u3099", "nfc": "\u30b6", "utf8_bytes": [3, 6]}]}
 {"index": "U+30B8", "entries": [{"character": "\u30b8", "name": "KATAKANA LETTER ZI", "nfd": "\u30b7\u3099", "nfc": "\u30b8", "utf8_bytes": [3, 6]}]}
+{"index": "U+30BA", "entries": [{"character": "\u30ba", "name": "KATAKANA LETTER ZU", "nfd": "\u30b9\u3099", "nfc": "\u30ba", "utf8_bytes": [3, 6]}]}
