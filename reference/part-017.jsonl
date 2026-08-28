@@ -47,3 +47,4 @@
 {"index": "U+1FD6", "entries": [{"character": "\u1fd6", "name": "GREEK SMALL LETTER IOTA WITH PERISPOMENI", "nfd": "\u03b9\u0342", "nfc": "\u1fd6", "utf8_bytes": [3, 4]}]}
 {"index": "U+1FD7", "entries": [{"character": "\u1fd7", "name": "GREEK SMALL LETTER IOTA WITH DIALYTIKA AND PERISPOMENI", "nfd": "\u03b9\u0308\u0342", "nfc": "\u1fd7", "utf8_bytes": [3, 6]}]}
 {"index": "U+1FD8", "entries": [{"character": "\u1fd8", "name": "GREEK CAPITAL LETTER IOTA WITH VRACHY", "nfd": "\u0399\u0306", "nfc": "\u1fd8", "utf8_bytes": [3, 4]}]}
+{"index": "U+1FD9", "entries": [{"character": "\u1fd9", "name": "GREEK CAPITAL LETTER IOTA WITH MACRON", "nfd": "\u0399\u0304", "nfc": "\u1fd9", "utf8_bytes": [3, 4]}]}
