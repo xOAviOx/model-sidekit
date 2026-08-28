@@ -13,3 +13,15 @@ python3 run.py checkpoints best '[3,2,1,1.2,1.4]'
 ```json
 3
 ```
+
+## `stale`
+
+Count epochs since the best result.
+
+```sh
+python3 run.py checkpoints stale '[3,2,1,1.2,1.4]'
+```
+
+```json
+2
+```
