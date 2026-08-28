@@ -6,3 +6,4 @@
 {"index": "U+1FE0", "entries": [{"character": "\u1fe0", "name": "GREEK SMALL LETTER UPSILON WITH VRACHY", "nfd": "\u03c5\u0306", "nfc": "\u1fe0", "utf8_bytes": [3, 4]}]}
 {"index": "U+1FE1", "entries": [{"character": "\u1fe1", "name": "GREEK SMALL LETTER UPSILON WITH MACRON", "nfd": "\u03c5\u0304", "nfc": "\u1fe1", "utf8_bytes": [3, 4]}]}
 {"index": "U+1FE2", "entries": [{"character": "\u1fe2", "name": "GREEK SMALL LETTER UPSILON WITH DIALYTIKA AND VARIA", "nfd": "\u03c5\u0308\u0300", "nfc": "\u1fe2", "utf8_bytes": [3, 6]}]}
+{"index": "U+1FE3", "entries": [{"character": "\u1fe3", "name": "GREEK SMALL LETTER UPSILON WITH DIALYTIKA AND OXIA", "nfd": "\u03c5\u0308\u0301", "nfc": "\u03b0", "utf8_bytes": [3, 6]}]}
