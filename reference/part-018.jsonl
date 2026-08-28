@@ -42,3 +42,4 @@
 {"index": "U+2226", "entries": [{"character": "\u2226", "name": "NOT PARALLEL TO", "nfd": "\u2225\u0338", "nfc": "\u2226", "utf8_bytes": [3, 5]}]}
 {"index": "U+2241", "entries": [{"character": "\u2241", "name": "NOT TILDE", "nfd": "\u223c\u0338", "nfc": "\u2241", "utf8_bytes": [3, 5]}]}
 {"index": "U+2244", "entries": [{"character": "\u2244", "name": "NOT ASYMPTOTICALLY EQUAL TO", "nfd": "\u2243\u0338", "nfc": "\u2244", "utf8_bytes": [3, 5]}]}
+{"index": "U+2247", "entries": [{"character": "\u2247", "name": "NEITHER APPROXIMATELY NOR ACTUALLY EQUAL TO", "nfd": "\u2245\u0338", "nfc": "\u2247", "utf8_bytes": [3, 5]}]}
