@@ -19,3 +19,4 @@
 {"index": "U+1FB2", "entries": [{"character": "\u1fb2", "name": "GREEK SMALL LETTER ALPHA WITH VARIA AND YPOGEGRAMMENI", "nfd": "\u03b1\u0300\u0345", "nfc": "\u1fb2", "utf8_bytes": [3, 6]}]}
 {"index": "U+1FB3", "entries": [{"character": "\u1fb3", "name": "GREEK SMALL LETTER ALPHA WITH YPOGEGRAMMENI", "nfd": "\u03b1\u0345", "nfc": "\u1fb3", "utf8_bytes": [3, 4]}]}
 {"index": "U+1FB4", "entries": [{"character": "\u1fb4", "name": "GREEK SMALL LETTER ALPHA WITH OXIA AND YPOGEGRAMMENI", "nfd": "\u03b1\u0301\u0345", "nfc": "\u1fb4", "utf8_bytes": [3, 6]}]}
+{"index": "U+1FB6", "entries": [{"character": "\u1fb6", "name": "GREEK SMALL LETTER ALPHA WITH PERISPOMENI", "nfd": "\u03b1\u0342", "nfc": "\u1fb6", "utf8_bytes": [3, 4]}]}
