@@ -106,5 +106,15 @@
       "stale": 1,
       "drift": 0.19999999999999998
     }
+  },
+  "single": {
+    "input": [
+      1
+    ],
+    "output": {
+      "best": 1,
+      "stale": 0,
+      "drift": 0
+    }
   }
 }
