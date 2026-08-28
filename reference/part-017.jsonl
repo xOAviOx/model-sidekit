@@ -33,3 +33,4 @@
 {"index": "U+1FC6", "entries": [{"character": "\u1fc6", "name": "GREEK SMALL LETTER ETA WITH PERISPOMENI", "nfd": "\u03b7\u0342", "nfc": "\u1fc6", "utf8_bytes": [3, 4]}]}
 {"index": "U+1FC7", "entries": [{"character": "\u1fc7", "name": "GREEK SMALL LETTER ETA WITH PERISPOMENI AND YPOGEGRAMMENI", "nfd": "\u03b7\u0342\u0345", "nfc": "\u1fc7", "utf8_bytes": [3, 6]}]}
 {"index": "U+1FC8", "entries": [{"character": "\u1fc8", "name": "GREEK CAPITAL LETTER EPSILON WITH VARIA", "nfd": "\u0395\u0300", "nfc": "\u1fc8", "utf8_bytes": [3, 4]}]}
+{"index": "U+1FC9", "entries": [{"character": "\u1fc9", "name": "GREEK CAPITAL LETTER EPSILON WITH OXIA", "nfd": "\u0395\u0301", "nfc": "\u0388", "utf8_bytes": [3, 4]}]}
