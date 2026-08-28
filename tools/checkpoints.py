@@ -9,3 +9,8 @@ def best(losses):
 def stale(losses):
     """Count epochs since the best result."""
     return len(losses) - best(losses)
+
+
+def drift(losses):
+    """Measure loss increase from the best epoch."""
+    return losses[-1] - min(losses)
