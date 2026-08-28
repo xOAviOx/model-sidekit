@@ -22,3 +22,4 @@
 {"index": "U+1FF3", "entries": [{"character": "\u1ff3", "name": "GREEK SMALL LETTER OMEGA WITH YPOGEGRAMMENI", "nfd": "\u03c9\u0345", "nfc": "\u1ff3", "utf8_bytes": [3, 4]}]}
 {"index": "U+1FF4", "entries": [{"character": "\u1ff4", "name": "GREEK SMALL LETTER OMEGA WITH OXIA AND YPOGEGRAMMENI", "nfd": "\u03c9\u0301\u0345", "nfc": "\u1ff4", "utf8_bytes": [3, 6]}]}
 {"index": "U+1FF6", "entries": [{"character": "\u1ff6", "name": "GREEK SMALL LETTER OMEGA WITH PERISPOMENI", "nfd": "\u03c9\u0342", "nfc": "\u1ff6", "utf8_bytes": [3, 4]}]}
+{"index": "U+1FF7", "entries": [{"character": "\u1ff7", "name": "GREEK SMALL LETTER OMEGA WITH PERISPOMENI AND YPOGEGRAMMENI", "nfd": "\u03c9\u0342\u0345", "nfc": "\u1ff7", "utf8_bytes": [3, 6]}]}
