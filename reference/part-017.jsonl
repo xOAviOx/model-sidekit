@@ -38,3 +38,4 @@
 {"index": "U+1FCB", "entries": [{"character": "\u1fcb", "name": "GREEK CAPITAL LETTER ETA WITH OXIA", "nfd": "\u0397\u0301", "nfc": "\u0389", "utf8_bytes": [3, 4]}]}
 {"index": "U+1FCC", "entries": [{"character": "\u1fcc", "name": "GREEK CAPITAL LETTER ETA WITH PROSGEGRAMMENI", "nfd": "\u0397\u0345", "nfc": "\u1fcc", "utf8_bytes": [3, 4]}]}
 {"index": "U+1FCD", "entries": [{"character": "\u1fcd", "name": "GREEK PSILI AND VARIA", "nfd": "\u1fbf\u0300", "nfc": "\u1fcd", "utf8_bytes": [3, 5]}]}
+{"index": "U+1FCE", "entries": [{"character": "\u1fce", "name": "GREEK PSILI AND OXIA", "nfd": "\u1fbf\u0301", "nfc": "\u1fce", "utf8_bytes": [3, 5]}]}
