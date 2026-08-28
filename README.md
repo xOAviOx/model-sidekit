@@ -49,3 +49,4 @@ when the commits were created.
 | [context](guides/context.md) | Plan token budgets with measured counts |
 | [inference](guides/inference.md) | Estimate inference cost from per million token rates |
 | [training](guides/training.md) | Plan batches for a single worker |
+| [checkpoints](guides/checkpoints.md) | Choose checkpoints by validation loss |
