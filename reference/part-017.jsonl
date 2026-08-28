@@ -29,3 +29,4 @@
 {"index": "U+1FC1", "entries": [{"character": "\u1fc1", "name": "GREEK DIALYTIKA AND PERISPOMENI", "nfd": "\u00a8\u0342", "nfc": "\u1fc1", "utf8_bytes": [3, 4]}]}
 {"index": "U+1FC2", "entries": [{"character": "\u1fc2", "name": "GREEK SMALL LETTER ETA WITH VARIA AND YPOGEGRAMMENI", "nfd": "\u03b7\u0300\u0345", "nfc": "\u1fc2", "utf8_bytes": [3, 6]}]}
 {"index": "U+1FC3", "entries": [{"character": "\u1fc3", "name": "GREEK SMALL LETTER ETA WITH YPOGEGRAMMENI", "nfd": "\u03b7\u0345", "nfc": "\u1fc3", "utf8_bytes": [3, 4]}]}
+{"index": "U+1FC4", "entries": [{"character": "\u1fc4", "name": "GREEK SMALL LETTER ETA WITH OXIA AND YPOGEGRAMMENI", "nfd": "\u03b7\u0301\u0345", "nfc": "\u1fc4", "utf8_bytes": [3, 6]}]}
