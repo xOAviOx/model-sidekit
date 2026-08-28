@@ -9,3 +9,4 @@
 {"index": "U+1FE3", "entries": [{"character": "\u1fe3", "name": "GREEK SMALL LETTER UPSILON WITH DIALYTIKA AND OXIA", "nfd": "\u03c5\u0308\u0301", "nfc": "\u03b0", "utf8_bytes": [3, 6]}]}
 {"index": "U+1FE4", "entries": [{"character": "\u1fe4", "name": "GREEK SMALL LETTER RHO WITH PSILI", "nfd": "\u03c1\u0313", "nfc": "\u1fe4", "utf8_bytes": [3, 4]}]}
 {"index": "U+1FE5", "entries": [{"character": "\u1fe5", "name": "GREEK SMALL LETTER RHO WITH DASIA", "nfd": "\u03c1\u0314", "nfc": "\u1fe5", "utf8_bytes": [3, 4]}]}
+{"index": "U+1FE6", "entries": [{"character": "\u1fe6", "name": "GREEK SMALL LETTER UPSILON WITH PERISPOMENI", "nfd": "\u03c5\u0342", "nfc": "\u1fe6", "utf8_bytes": [3, 4]}]}
