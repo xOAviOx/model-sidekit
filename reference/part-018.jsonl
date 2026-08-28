@@ -40,3 +40,4 @@
 {"index": "U+220C", "entries": [{"character": "\u220c", "name": "DOES NOT CONTAIN AS MEMBER", "nfd": "\u220b\u0338", "nfc": "\u220c", "utf8_bytes": [3, 5]}]}
 {"index": "U+2224", "entries": [{"character": "\u2224", "name": "DOES NOT DIVIDE", "nfd": "\u2223\u0338", "nfc": "\u2224", "utf8_bytes": [3, 5]}]}
 {"index": "U+2226", "entries": [{"character": "\u2226", "name": "NOT PARALLEL TO", "nfd": "\u2225\u0338", "nfc": "\u2226", "utf8_bytes": [3, 5]}]}
+{"index": "U+2241", "entries": [{"character": "\u2241", "name": "NOT TILDE", "nfd": "\u223c\u0338", "nfc": "\u2241", "utf8_bytes": [3, 5]}]}
