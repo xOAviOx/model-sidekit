@@ -26,3 +26,4 @@
 {"index": "U+1FBA", "entries": [{"character": "\u1fba", "name": "GREEK CAPITAL LETTER ALPHA WITH VARIA", "nfd": "\u0391\u0300", "nfc": "\u1fba", "utf8_bytes": [3, 4]}]}
 {"index": "U+1FBB", "entries": [{"character": "\u1fbb", "name": "GREEK CAPITAL LETTER ALPHA WITH OXIA", "nfd": "\u0391\u0301", "nfc": "\u0386", "utf8_bytes": [3, 4]}]}
 {"index": "U+1FBC", "entries": [{"character": "\u1fbc", "name": "GREEK CAPITAL LETTER ALPHA WITH PROSGEGRAMMENI", "nfd": "\u0391\u0345", "nfc": "\u1fbc", "utf8_bytes": [3, 4]}]}
+{"index": "U+1FC1", "entries": [{"character": "\u1fc1", "name": "GREEK DIALYTIKA AND PERISPOMENI", "nfd": "\u00a8\u0342", "nfc": "\u1fc1", "utf8_bytes": [3, 4]}]}
