@@ -22,3 +22,4 @@
 {"index": "U+22EA", "entries": [{"character": "\u22ea", "name": "NOT NORMAL SUBGROUP OF", "nfd": "\u22b2\u0338", "nfc": "\u22ea", "utf8_bytes": [3, 5]}]}
 {"index": "U+22EB", "entries": [{"character": "\u22eb", "name": "DOES NOT CONTAIN AS NORMAL SUBGROUP", "nfd": "\u22b3\u0338", "nfc": "\u22eb", "utf8_bytes": [3, 5]}]}
 {"index": "U+22EC", "entries": [{"character": "\u22ec", "name": "NOT NORMAL SUBGROUP OF OR EQUAL TO", "nfd": "\u22b4\u0338", "nfc": "\u22ec", "utf8_bytes": [3, 5]}]}
+{"index": "U+22ED", "entries": [{"character": "\u22ed", "name": "DOES NOT CONTAIN AS NORMAL SUBGROUP OR EQUAL", "nfd": "\u22b5\u0338", "nfc": "\u22ed", "utf8_bytes": [3, 5]}]}
