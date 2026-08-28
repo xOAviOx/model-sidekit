@@ -38,3 +38,4 @@
 {"index": "U+3062", "entries": [{"character": "\u3062", "name": "HIRAGANA LETTER DI", "nfd": "\u3061\u3099", "nfc": "\u3062", "utf8_bytes": [3, 6]}]}
 {"index": "U+3065", "entries": [{"character": "\u3065", "name": "HIRAGANA LETTER DU", "nfd": "\u3064\u3099", "nfc": "\u3065", "utf8_bytes": [3, 6]}]}
 {"index": "U+3067", "entries": [{"character": "\u3067", "name": "HIRAGANA LETTER DE", "nfd": "\u3066\u3099", "nfc": "\u3067", "utf8_bytes": [3, 6]}]}
+{"index": "U+3069", "entries": [{"character": "\u3069", "name": "HIRAGANA LETTER DO", "nfd": "\u3068\u3099", "nfc": "\u3069", "utf8_bytes": [3, 6]}]}
