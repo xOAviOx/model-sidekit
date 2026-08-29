@@ -7,3 +7,4 @@
 {"index": "U+FB41", "entries": [{"character": "\ufb41", "name": "HEBREW LETTER SAMEKH WITH DAGESH", "nfd": "\u05e1\u05bc", "nfc": "\u05e1\u05bc", "utf8_bytes": [3, 4]}]}
 {"index": "U+FB43", "entries": [{"character": "\ufb43", "name": "HEBREW LETTER FINAL PE WITH DAGESH", "nfd": "\u05e3\u05bc", "nfc": "\u05e3\u05bc", "utf8_bytes": [3, 4]}]}
 {"index": "U+FB44", "entries": [{"character": "\ufb44", "name": "HEBREW LETTER PE WITH DAGESH", "nfd": "\u05e4\u05bc", "nfc": "\u05e4\u05bc", "utf8_bytes": [3, 4]}]}
+{"index": "U+FB46", "entries": [{"character": "\ufb46", "name": "HEBREW LETTER TSADI WITH DAGESH", "nfd": "\u05e6\u05bc", "nfc": "\u05e6\u05bc", "utf8_bytes": [3, 4]}]}
