@@ -1,2 +1,3 @@
 {"index": "U+FB39", "entries": [{"character": "\ufb39", "name": "HEBREW LETTER YOD WITH DAGESH", "nfd": "\u05d9\u05bc", "nfc": "\u05d9\u05bc", "utf8_bytes": [3, 4]}]}
 {"index": "U+FB3A", "entries": [{"character": "\ufb3a", "name": "HEBREW LETTER FINAL KAF WITH DAGESH", "nfd": "\u05da\u05bc", "nfc": "\u05da\u05bc", "utf8_bytes": [3, 4]}]}
+{"index": "U+FB3B", "entries": [{"character": "\ufb3b", "name": "HEBREW LETTER KAF WITH DAGESH", "nfd": "\u05db\u05bc", "nfc": "\u05db\u05bc", "utf8_bytes": [3, 4]}]}
