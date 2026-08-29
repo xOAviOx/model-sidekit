@@ -20,3 +20,4 @@
 {"index": "U+30D1", "entries": [{"character": "\u30d1", "name": "KATAKANA LETTER PA", "nfd": "\u30cf\u309a", "nfc": "\u30d1", "utf8_bytes": [3, 6]}]}
 {"index": "U+30D3", "entries": [{"character": "\u30d3", "name": "KATAKANA LETTER BI", "nfd": "\u30d2\u3099", "nfc": "\u30d3", "utf8_bytes": [3, 6]}]}
 {"index": "U+30D4", "entries": [{"character": "\u30d4", "name": "KATAKANA LETTER PI", "nfd": "\u30d2\u309a", "nfc": "\u30d4", "utf8_bytes": [3, 6]}]}
+{"index": "U+30D6", "entries": [{"character": "\u30d6", "name": "KATAKANA LETTER BU", "nfd": "\u30d5\u3099", "nfc": "\u30d6", "utf8_bytes": [3, 6]}]}
