@@ -40,3 +40,4 @@
 {"index": "U+FB2D", "entries": [{"character": "\ufb2d", "name": "HEBREW LETTER SHIN WITH DAGESH AND SIN DOT", "nfd": "\u05e9\u05bc\u05c2", "nfc": "\u05e9\u05bc\u05c2", "utf8_bytes": [3, 6]}]}
 {"index": "U+FB2E", "entries": [{"character": "\ufb2e", "name": "HEBREW LETTER ALEF WITH PATAH", "nfd": "\u05d0\u05b7", "nfc": "\u05d0\u05b7", "utf8_bytes": [3, 4]}]}
 {"index": "U+FB2F", "entries": [{"character": "\ufb2f", "name": "HEBREW LETTER ALEF WITH QAMATS", "nfd": "\u05d0\u05b8", "nfc": "\u05d0\u05b8", "utf8_bytes": [3, 4]}]}
+{"index": "U+FB30", "entries": [{"character": "\ufb30", "name": "HEBREW LETTER ALEF WITH MAPIQ", "nfd": "\u05d0\u05bc", "nfc": "\u05d0\u05bc", "utf8_bytes": [3, 4]}]}
