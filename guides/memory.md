@@ -25,3 +25,15 @@ python3 run.py memory gib '{"params":7000000000,"bits":4,"copies":2}'
 ```json
 3.259629011154175
 ```
+
+## `replicas`
+
+Project GiB across replicated weights.
+
+```sh
+python3 run.py memory replicas '{"params":7000000000,"bits":4,"copies":2}'
+```
+
+```json
+6.51925802230835
+```
