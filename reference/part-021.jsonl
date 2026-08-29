@@ -32,3 +32,4 @@
 {"index": "U+113C5", "entries": [{"character": "\ud804\udfc5", "name": "TULU-TIGALARI VOWEL SIGN AI", "nfd": "\ud804\udfc2\ud804\udfc2", "nfc": "\ud804\udfc5", "utf8_bytes": [4, 8]}]}
 {"index": "U+113C7", "entries": [{"character": "\ud804\udfc7", "name": "TULU-TIGALARI VOWEL SIGN OO", "nfd": "\ud804\udfc2\ud804\udfb8", "nfc": "\ud804\udfc7", "utf8_bytes": [4, 8]}]}
 {"index": "U+113C8", "entries": [{"character": "\ud804\udfc8", "name": "TULU-TIGALARI VOWEL SIGN AU", "nfd": "\ud804\udfc2\ud804\udfc9", "nfc": "\ud804\udfc8", "utf8_bytes": [4, 8]}]}
+{"index": "U+114BB", "entries": [{"character": "\ud805\udcbb", "name": "TIRHUTA VOWEL SIGN AI", "nfd": "\ud805\udcb9\ud805\udcba", "nfc": "\ud805\udcbb", "utf8_bytes": [4, 8]}]}
