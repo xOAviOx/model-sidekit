@@ -50,3 +50,4 @@ when the commits were created.
 | [inference](guides/inference.md) | Estimate inference cost from per million token rates |
 | [training](guides/training.md) | Plan batches for a single worker |
 | [checkpoints](guides/checkpoints.md) | Choose checkpoints by validation loss |
+| [memory](guides/memory.md) | Estimate dense model storage excluding overhead |

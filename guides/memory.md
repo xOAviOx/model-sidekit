@@ -1,0 +1,15 @@
+# Estimate dense model storage excluding overhead
+
+[All projects](../README.md) · [Source](../tools/memory.py) · [Tests](../tests/test_memory.py)
+
+## `packed`
+
+Compute bytes with final byte padding.
+
+```sh
+python3 run.py memory packed '{"params":7000000000,"bits":4,"copies":2}'
+```
+
+```json
+3500000000
+```
