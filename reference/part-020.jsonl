@@ -27,3 +27,4 @@
 {"index": "U+30DC", "entries": [{"character": "\u30dc", "name": "KATAKANA LETTER BO", "nfd": "\u30db\u3099", "nfc": "\u30dc", "utf8_bytes": [3, 6]}]}
 {"index": "U+30DD", "entries": [{"character": "\u30dd", "name": "KATAKANA LETTER PO", "nfd": "\u30db\u309a", "nfc": "\u30dd", "utf8_bytes": [3, 6]}]}
 {"index": "U+30F4", "entries": [{"character": "\u30f4", "name": "KATAKANA LETTER VU", "nfd": "\u30a6\u3099", "nfc": "\u30f4", "utf8_bytes": [3, 6]}]}
+{"index": "U+30F7", "entries": [{"character": "\u30f7", "name": "KATAKANA LETTER VA", "nfd": "\u30ef\u3099", "nfc": "\u30f7", "utf8_bytes": [3, 6]}]}
