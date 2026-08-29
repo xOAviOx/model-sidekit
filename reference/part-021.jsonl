@@ -12,3 +12,4 @@
 {"index": "U+FB48", "entries": [{"character": "\ufb48", "name": "HEBREW LETTER RESH WITH DAGESH", "nfd": "\u05e8\u05bc", "nfc": "\u05e8\u05bc", "utf8_bytes": [3, 4]}]}
 {"index": "U+FB49", "entries": [{"character": "\ufb49", "name": "HEBREW LETTER SHIN WITH DAGESH", "nfd": "\u05e9\u05bc", "nfc": "\u05e9\u05bc", "utf8_bytes": [3, 4]}]}
 {"index": "U+FB4A", "entries": [{"character": "\ufb4a", "name": "HEBREW LETTER TAV WITH DAGESH", "nfd": "\u05ea\u05bc", "nfc": "\u05ea\u05bc", "utf8_bytes": [3, 4]}]}
+{"index": "U+FB4B", "entries": [{"character": "\ufb4b", "name": "HEBREW LETTER VAV WITH HOLAM", "nfd": "\u05d5\u05b9", "nfc": "\u05d5\u05b9", "utf8_bytes": [3, 4]}]}
