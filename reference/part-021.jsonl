@@ -38,3 +38,4 @@
 {"index": "U+115BA", "entries": [{"character": "\ud805\uddba", "name": "SIDDHAM VOWEL SIGN O", "nfd": "\ud805\uddb8\ud805\uddaf", "nfc": "\ud805\uddba", "utf8_bytes": [4, 8]}]}
 {"index": "U+115BB", "entries": [{"character": "\ud805\uddbb", "name": "SIDDHAM VOWEL SIGN AU", "nfd": "\ud805\uddb9\ud805\uddaf", "nfc": "\ud805\uddbb", "utf8_bytes": [4, 8]}]}
 {"index": "U+11938", "entries": [{"character": "\ud806\udd38", "name": "DIVES AKURU VOWEL SIGN O", "nfd": "\ud806\udd35\ud806\udd30", "nfc": "\ud806\udd38", "utf8_bytes": [4, 8]}]}
+{"index": "U+16121", "entries": [{"character": "\ud818\udd21", "name": "GURUNG KHEMA VOWEL SIGN U", "nfd": "\ud818\udd1e\ud818\udd1e", "nfc": "\ud818\udd21", "utf8_bytes": [4, 8]}]}
