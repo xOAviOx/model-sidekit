@@ -32,3 +32,4 @@
 {"index": "U+30F9", "entries": [{"character": "\u30f9", "name": "KATAKANA LETTER VE", "nfd": "\u30f1\u3099", "nfc": "\u30f9", "utf8_bytes": [3, 6]}]}
 {"index": "U+30FA", "entries": [{"character": "\u30fa", "name": "KATAKANA LETTER VO", "nfd": "\u30f2\u3099", "nfc": "\u30fa", "utf8_bytes": [3, 6]}]}
 {"index": "U+30FE", "entries": [{"character": "\u30fe", "name": "KATAKANA VOICED ITERATION MARK", "nfd": "\u30fd\u3099", "nfc": "\u30fe", "utf8_bytes": [3, 6]}]}
+{"index": "U+FB1D", "entries": [{"character": "\ufb1d", "name": "HEBREW LETTER YOD WITH HIRIQ", "nfd": "\u05d9\u05b4", "nfc": "\u05d9\u05b4", "utf8_bytes": [3, 4]}]}
