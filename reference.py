@@ -21,7 +21,7 @@ def find(query):
     if not query:
         raise ValueError("Supply a search term")
     if query.upper().startswith("U+"):
-        query = chr(int(query[2:], 16))
+        query = chr(int(query.partition("+")[2], 16))
     if len(query) == 1 or len(unicodedata.normalize("NFC", query)) == 1:
         decomposed = unicodedata.normalize("NFD", query)
         yield from (r for r in records() if r["nfd"] == decomposed)
