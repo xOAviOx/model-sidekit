@@ -19,3 +19,4 @@
 {"index": "U+105C9", "entries": [{"character": "\ud801\uddc9", "name": "TODHRI LETTER EI", "nfd": "\ud801\uddd2\u0307", "nfc": "\ud801\uddc9", "utf8_bytes": [4, 6]}]}
 {"index": "U+105E4", "entries": [{"character": "\ud801\udde4", "name": "TODHRI LETTER U", "nfd": "\ud801\uddda\u0307", "nfc": "\ud801\udde4", "utf8_bytes": [4, 6]}]}
 {"index": "U+1109A", "entries": [{"character": "\ud804\udc9a", "name": "KAITHI LETTER DDDHA", "nfd": "\ud804\udc99\ud804\udcba", "nfc": "\ud804\udc9a", "utf8_bytes": [4, 8]}]}
+{"index": "U+1109C", "entries": [{"character": "\ud804\udc9c", "name": "KAITHI LETTER RHA", "nfd": "\ud804\udc9b\ud804\udcba", "nfc": "\ud804\udc9c", "utf8_bytes": [4, 8]}]}
