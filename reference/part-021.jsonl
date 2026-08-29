@@ -16,3 +16,4 @@
 {"index": "U+FB4C", "entries": [{"character": "\ufb4c", "name": "HEBREW LETTER BET WITH RAFE", "nfd": "\u05d1\u05bf", "nfc": "\u05d1\u05bf", "utf8_bytes": [3, 4]}]}
 {"index": "U+FB4D", "entries": [{"character": "\ufb4d", "name": "HEBREW LETTER KAF WITH RAFE", "nfd": "\u05db\u05bf", "nfc": "\u05db\u05bf", "utf8_bytes": [3, 4]}]}
 {"index": "U+FB4E", "entries": [{"character": "\ufb4e", "name": "HEBREW LETTER PE WITH RAFE", "nfd": "\u05e4\u05bf", "nfc": "\u05e4\u05bf", "utf8_bytes": [3, 4]}]}
+{"index": "U+105C9", "entries": [{"character": "\ud801\uddc9", "name": "TODHRI LETTER EI", "nfd": "\ud801\uddd2\u0307", "nfc": "\ud801\uddc9", "utf8_bytes": [4, 6]}]}
