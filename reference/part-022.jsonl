@@ -10,3 +10,4 @@
 {"index": "U+1D1BC", "entries": [{"character": "\ud834\uddbc", "name": "MUSICAL SYMBOL MINIMA BLACK", "nfd": "\ud834\uddba\ud834\udd65", "nfc": "\ud834\uddba\ud834\udd65", "utf8_bytes": [4, 8]}]}
 {"index": "U+1D1BD", "entries": [{"character": "\ud834\uddbd", "name": "MUSICAL SYMBOL SEMIMINIMA WHITE", "nfd": "\ud834\uddb9\ud834\udd65\ud834\udd6e", "nfc": "\ud834\uddb9\ud834\udd65\ud834\udd6e", "utf8_bytes": [4, 12]}]}
 {"index": "U+1D1BE", "entries": [{"character": "\ud834\uddbe", "name": "MUSICAL SYMBOL SEMIMINIMA BLACK", "nfd": "\ud834\uddba\ud834\udd65\ud834\udd6e", "nfc": "\ud834\uddba\ud834\udd65\ud834\udd6e", "utf8_bytes": [4, 12]}]}
+{"index": "U+1D1BF", "entries": [{"character": "\ud834\uddbf", "name": "MUSICAL SYMBOL FUSA WHITE", "nfd": "\ud834\uddb9\ud834\udd65\ud834\udd6f", "nfc": "\ud834\uddb9\ud834\udd65\ud834\udd6f", "utf8_bytes": [4, 12]}]}
