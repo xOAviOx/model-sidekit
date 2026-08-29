@@ -6,3 +6,4 @@
 {"index": "U+1D162", "entries": [{"character": "\ud834\udd62", "name": "MUSICAL SYMBOL THIRTY-SECOND NOTE", "nfd": "\ud834\udd58\ud834\udd65\ud834\udd70", "nfc": "\ud834\udd58\ud834\udd65\ud834\udd70", "utf8_bytes": [4, 12]}]}
 {"index": "U+1D163", "entries": [{"character": "\ud834\udd63", "name": "MUSICAL SYMBOL SIXTY-FOURTH NOTE", "nfd": "\ud834\udd58\ud834\udd65\ud834\udd71", "nfc": "\ud834\udd58\ud834\udd65\ud834\udd71", "utf8_bytes": [4, 12]}]}
 {"index": "U+1D164", "entries": [{"character": "\ud834\udd64", "name": "MUSICAL SYMBOL ONE HUNDRED TWENTY-EIGHTH NOTE", "nfd": "\ud834\udd58\ud834\udd65\ud834\udd72", "nfc": "\ud834\udd58\ud834\udd65\ud834\udd72", "utf8_bytes": [4, 12]}]}
+{"index": "U+1D1BB", "entries": [{"character": "\ud834\uddbb", "name": "MUSICAL SYMBOL MINIMA", "nfd": "\ud834\uddb9\ud834\udd65", "nfc": "\ud834\uddb9\ud834\udd65", "utf8_bytes": [4, 8]}]}
