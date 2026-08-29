@@ -22,3 +22,4 @@
 {"index": "U+1109C", "entries": [{"character": "\ud804\udc9c", "name": "KAITHI LETTER RHA", "nfd": "\ud804\udc9b\ud804\udcba", "nfc": "\ud804\udc9c", "utf8_bytes": [4, 8]}]}
 {"index": "U+110AB", "entries": [{"character": "\ud804\udcab", "name": "KAITHI LETTER VA", "nfd": "\ud804\udca5\ud804\udcba", "nfc": "\ud804\udcab", "utf8_bytes": [4, 8]}]}
 {"index": "U+1112E", "entries": [{"character": "\ud804\udd2e", "name": "CHAKMA VOWEL SIGN O", "nfd": "\ud804\udd31\ud804\udd27", "nfc": "\ud804\udd2e", "utf8_bytes": [4, 8]}]}
+{"index": "U+1112F", "entries": [{"character": "\ud804\udd2f", "name": "CHAKMA VOWEL SIGN AU", "nfd": "\ud804\udd32\ud804\udd27", "nfc": "\ud804\udd2f", "utf8_bytes": [4, 8]}]}
