@@ -35,3 +35,4 @@
 {"index": "U+FB1D", "entries": [{"character": "\ufb1d", "name": "HEBREW LETTER YOD WITH HIRIQ", "nfd": "\u05d9\u05b4", "nfc": "\u05d9\u05b4", "utf8_bytes": [3, 4]}]}
 {"index": "U+FB1F", "entries": [{"character": "\ufb1f", "name": "HEBREW LIGATURE YIDDISH YOD YOD PATAH", "nfd": "\u05f2\u05b7", "nfc": "\u05f2\u05b7", "utf8_bytes": [3, 4]}]}
 {"index": "U+FB2A", "entries": [{"character": "\ufb2a", "name": "HEBREW LETTER SHIN WITH SHIN DOT", "nfd": "\u05e9\u05c1", "nfc": "\u05e9\u05c1", "utf8_bytes": [3, 4]}]}
+{"index": "U+FB2B", "entries": [{"character": "\ufb2b", "name": "HEBREW LETTER SHIN WITH SIN DOT", "nfd": "\u05e9\u05c2", "nfc": "\u05e9\u05c2", "utf8_bytes": [3, 4]}]}
