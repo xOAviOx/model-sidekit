@@ -26,3 +26,4 @@
 {"index": "U+1134B", "entries": [{"character": "\ud804\udf4b", "name": "GRANTHA VOWEL SIGN OO", "nfd": "\ud804\udf47\ud804\udf3e", "nfc": "\ud804\udf4b", "utf8_bytes": [4, 8]}]}
 {"index": "U+1134C", "entries": [{"character": "\ud804\udf4c", "name": "GRANTHA VOWEL SIGN AU", "nfd": "\ud804\udf47\ud804\udf57", "nfc": "\ud804\udf4c", "utf8_bytes": [4, 8]}]}
 {"index": "U+11383", "entries": [{"character": "\ud804\udf83", "name": "TULU-TIGALARI LETTER II", "nfd": "\ud804\udf82\ud804\udfc9", "nfc": "\ud804\udf83", "utf8_bytes": [4, 8]}]}
+{"index": "U+11385", "entries": [{"character": "\ud804\udf85", "name": "TULU-TIGALARI LETTER UU", "nfd": "\ud804\udf84\ud804\udfbb", "nfc": "\ud804\udf85", "utf8_bytes": [4, 8]}]}
