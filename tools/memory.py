@@ -11,3 +11,8 @@ def packed(data):
 def gib(data):
     """Convert a single packed copy to GiB."""
     return packed(data) / 2**30
+
+
+def replicas(data):
+    """Project GiB across replicated weights."""
+    return gib(data) * data["copies"]
