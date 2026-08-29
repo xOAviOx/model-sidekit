@@ -10,3 +10,4 @@
 {"index": "U+FB46", "entries": [{"character": "\ufb46", "name": "HEBREW LETTER TSADI WITH DAGESH", "nfd": "\u05e6\u05bc", "nfc": "\u05e6\u05bc", "utf8_bytes": [3, 4]}]}
 {"index": "U+FB47", "entries": [{"character": "\ufb47", "name": "HEBREW LETTER QOF WITH DAGESH", "nfd": "\u05e7\u05bc", "nfc": "\u05e7\u05bc", "utf8_bytes": [3, 4]}]}
 {"index": "U+FB48", "entries": [{"character": "\ufb48", "name": "HEBREW LETTER RESH WITH DAGESH", "nfd": "\u05e8\u05bc", "nfc": "\u05e8\u05bc", "utf8_bytes": [3, 4]}]}
+{"index": "U+FB49", "entries": [{"character": "\ufb49", "name": "HEBREW LETTER SHIN WITH DAGESH", "nfd": "\u05e9\u05bc", "nfc": "\u05e9\u05bc", "utf8_bytes": [3, 4]}]}
