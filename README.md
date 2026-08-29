@@ -31,6 +31,32 @@ The [JSON fixtures](examples/) contain sample inputs and recorded outputs.
 The test suite replays these snapshots to catch changes in behavior. They
 supplement the independently specified unit tests.
 
+## Unicode normalization explorer
+
+Use these offline probes to check whether preprocessing changes the text
+or byte length sent to a tokenizer. Each entry includes the source character,
+NFC, NFD and two UTF-8 byte lengths in source and NFD order. Byte lengths
+and tokenizer token counts measure different things.
+
+```sh
+python3 reference.py 'é'
+python3 reference.py U+00E9
+python3 reference.py greek small tonos --limit 5
+```
+
+Search by code point, character, canonical equivalent or words in a Unicode
+name. The corpus covers 1,064 characters with multi-code-point canonical
+decompositions, excluding algorithmic Hangul syllables. It was generated with
+[Python unicodedata](https://docs.python.org/3/library/unicodedata.html)
+using Unicode 16.0.0. See [Unicode data terms](UNICODE-LICENSE).
+
+
+The reference is an automated batch import. Each data commit adds one
+indexed record to the JSON Lines collection. Author dates were deliberately
+spread across earlier calendar dates for the profile graph. These dates
+do not represent separate work sessions. The committer timestamps record
+the actual import date.
+
 ## History
 
 This collection was generated with Codex on December 17, 2026. Earlier Git author
