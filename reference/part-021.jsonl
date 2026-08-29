@@ -28,3 +28,4 @@
 {"index": "U+11383", "entries": [{"character": "\ud804\udf83", "name": "TULU-TIGALARI LETTER II", "nfd": "\ud804\udf82\ud804\udfc9", "nfc": "\ud804\udf83", "utf8_bytes": [4, 8]}]}
 {"index": "U+11385", "entries": [{"character": "\ud804\udf85", "name": "TULU-TIGALARI LETTER UU", "nfd": "\ud804\udf84\ud804\udfbb", "nfc": "\ud804\udf85", "utf8_bytes": [4, 8]}]}
 {"index": "U+1138E", "entries": [{"character": "\ud804\udf8e", "name": "TULU-TIGALARI LETTER AI", "nfd": "\ud804\udf8b\ud804\udfc2", "nfc": "\ud804\udf8e", "utf8_bytes": [4, 8]}]}
+{"index": "U+11391", "entries": [{"character": "\ud804\udf91", "name": "TULU-TIGALARI LETTER AU", "nfd": "\ud804\udf90\ud804\udfc9", "nfc": "\ud804\udf91", "utf8_bytes": [4, 8]}]}
