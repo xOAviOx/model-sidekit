@@ -5,3 +5,4 @@
 {"index": "U+1D161", "entries": [{"character": "\ud834\udd61", "name": "MUSICAL SYMBOL SIXTEENTH NOTE", "nfd": "\ud834\udd58\ud834\udd65\ud834\udd6f", "nfc": "\ud834\udd58\ud834\udd65\ud834\udd6f", "utf8_bytes": [4, 12]}]}
 {"index": "U+1D162", "entries": [{"character": "\ud834\udd62", "name": "MUSICAL SYMBOL THIRTY-SECOND NOTE", "nfd": "\ud834\udd58\ud834\udd65\ud834\udd70", "nfc": "\ud834\udd58\ud834\udd65\ud834\udd70", "utf8_bytes": [4, 12]}]}
 {"index": "U+1D163", "entries": [{"character": "\ud834\udd63", "name": "MUSICAL SYMBOL SIXTY-FOURTH NOTE", "nfd": "\ud834\udd58\ud834\udd65\ud834\udd71", "nfc": "\ud834\udd58\ud834\udd65\ud834\udd71", "utf8_bytes": [4, 12]}]}
+{"index": "U+1D164", "entries": [{"character": "\ud834\udd64", "name": "MUSICAL SYMBOL ONE HUNDRED TWENTY-EIGHTH NOTE", "nfd": "\ud834\udd58\ud834\udd65\ud834\udd72", "nfc": "\ud834\udd58\ud834\udd65\ud834\udd72", "utf8_bytes": [4, 12]}]}
