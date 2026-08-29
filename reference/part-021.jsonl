@@ -41,3 +41,4 @@
 {"index": "U+16121", "entries": [{"character": "\ud818\udd21", "name": "GURUNG KHEMA VOWEL SIGN U", "nfd": "\ud818\udd1e\ud818\udd1e", "nfc": "\ud818\udd21", "utf8_bytes": [4, 8]}]}
 {"index": "U+16122", "entries": [{"character": "\ud818\udd22", "name": "GURUNG KHEMA VOWEL SIGN UU", "nfd": "\ud818\udd1e\ud818\udd29", "nfc": "\ud818\udd22", "utf8_bytes": [4, 8]}]}
 {"index": "U+16123", "entries": [{"character": "\ud818\udd23", "name": "GURUNG KHEMA VOWEL SIGN E", "nfd": "\ud818\udd1e\ud818\udd1f", "nfc": "\ud818\udd23", "utf8_bytes": [4, 8]}]}
+{"index": "U+16124", "entries": [{"character": "\ud818\udd24", "name": "GURUNG KHEMA VOWEL SIGN EE", "nfd": "\ud818\udd29\ud818\udd1f", "nfc": "\ud818\udd24", "utf8_bytes": [4, 8]}]}
