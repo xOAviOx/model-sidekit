@@ -47,3 +47,4 @@
 {"index": "U+16127", "entries": [{"character": "\ud818\udd27", "name": "GURUNG KHEMA VOWEL SIGN OO", "nfd": "\ud818\udd1e\ud818\udd29\ud818\udd1f", "nfc": "\ud818\udd27", "utf8_bytes": [4, 12]}]}
 {"index": "U+16128", "entries": [{"character": "\ud818\udd28", "name": "GURUNG KHEMA VOWEL SIGN AU", "nfd": "\ud818\udd1e\ud818\udd1e\ud818\udd20", "nfc": "\ud818\udd28", "utf8_bytes": [4, 12]}]}
 {"index": "U+16D68", "entries": [{"character": "\ud81b\udd68", "name": "KIRAT RAI VOWEL SIGN AI", "nfd": "\ud81b\udd67\ud81b\udd67", "nfc": "\ud81b\udd68", "utf8_bytes": [4, 8]}]}
+{"index": "U+16D69", "entries": [{"character": "\ud81b\udd69", "name": "KIRAT RAI VOWEL SIGN O", "nfd": "\ud81b\udd63\ud81b\udd67", "nfc": "\ud81b\udd69", "utf8_bytes": [4, 8]}]}
