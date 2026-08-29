@@ -43,3 +43,4 @@
 {"index": "U+FB30", "entries": [{"character": "\ufb30", "name": "HEBREW LETTER ALEF WITH MAPIQ", "nfd": "\u05d0\u05bc", "nfc": "\u05d0\u05bc", "utf8_bytes": [3, 4]}]}
 {"index": "U+FB31", "entries": [{"character": "\ufb31", "name": "HEBREW LETTER BET WITH DAGESH", "nfd": "\u05d1\u05bc", "nfc": "\u05d1\u05bc", "utf8_bytes": [3, 4]}]}
 {"index": "U+FB32", "entries": [{"character": "\ufb32", "name": "HEBREW LETTER GIMEL WITH DAGESH", "nfd": "\u05d2\u05bc", "nfc": "\u05d2\u05bc", "utf8_bytes": [3, 4]}]}
+{"index": "U+FB33", "entries": [{"character": "\ufb33", "name": "HEBREW LETTER DALET WITH DAGESH", "nfd": "\u05d3\u05bc", "nfc": "\u05d3\u05bc", "utf8_bytes": [3, 4]}]}
