@@ -11,3 +11,7 @@ class TestMemory(unittest.TestCase):
     def test_gib(self):
         result = memory.gib({"params": 1073741824, "bits": 8, "copies": 3})
         self.assertEqual(result, 1)
+
+    def test_replicas(self):
+        result = memory.replicas({"params": 1073741824, "bits": 8, "copies": 3})
+        self.assertEqual(result, 3)
