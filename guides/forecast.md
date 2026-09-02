@@ -25,3 +25,15 @@ python3 run.py forecast trend '[3,5,4,7,6]'
 ```json
 6.75
 ```
+
+## `error`
+
+Measure historical one step persistence MAE.
+
+```sh
+python3 run.py forecast error '[3,5,4,7,6]'
+```
+
+```json
+1.75
+```
