@@ -51,3 +51,4 @@ when the commits were created.
 | [training](guides/training.md) | Plan batches for a single worker |
 | [checkpoints](guides/checkpoints.md) | Choose checkpoints by validation loss |
 | [memory](guides/memory.md) | Estimate dense model storage excluding overhead |
+| [forecast](guides/forecast.md) | Backtest simple time series baselines |
