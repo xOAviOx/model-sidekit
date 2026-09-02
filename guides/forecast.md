@@ -13,3 +13,15 @@ python3 run.py forecast naive '[3,5,4,7,6]'
 ```json
 6
 ```
+
+## `trend`
+
+Extrapolate average change per period.
+
+```sh
+python3 run.py forecast trend '[3,5,4,7,6]'
+```
+
+```json
+6.75
+```
