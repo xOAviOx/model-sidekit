@@ -11,3 +11,7 @@ class TestForecast(unittest.TestCase):
     def test_trend(self):
         result = forecast.trend([1, 3, 5])
         self.assertEqual(result, 7)
+
+    def test_error(self):
+        result = forecast.error([1, 3, 5])
+        self.assertEqual(result, 2)
